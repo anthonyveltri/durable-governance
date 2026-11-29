@@ -171,11 +171,11 @@
 
     <section id="enterprise-ai-case" aria-labelledby="ai-case-heading">
       <h2 id="ai-case-heading">Lead Durability Case: Authorizing Production Enterprise AI Use</h2>
-      <p>
+<p>
         Before an enterprise architecture, security, or procurement team authorizes regulated business records in an external AI workspace or API, the vendor typically points to a single headline commitment: <em>&ldquo;Customer data will never be used to train our models.&rdquo;</em>
       </p>
       <p>
-        Even when that model-training prohibition is backed by uncapped contractual liability (<span class="badge badge-high">Level 5A</span>) and archived workspace ciphertext is protected by customer-managed HSM keys (<span class="badge badge-high">Level 5B</span>), adjacent routes determine whether customer data actually stays under customer control. Below is the composite pre-production assessment from <a href="/durable-governance/examples/enterprise-ai-service-agreement-v1.json">enterprise-ai-service-agreement-v1.json</a> (assessment date <code>2026-11-26</code> ahead of a proposed <code>2026-12-15</code> production cutover through renewal on <code>2027-11-26</code>).
+        Even when that model-training prohibition sits in a bilateral Master Services Agreement (MSA) backed by uncapped contractual liability (<span class="badge badge-high">Level 5A</span>) and archived workspace ciphertext is protected by customer-managed keys in a buyer-controlled hardware security module (HSM, dedicated cryptographic hardware governing decryption access; <span class="badge badge-high">Level 5B</span>), adjacent routes determine whether customer data actually stays under customer control. An MSA locks only the clauses inside the signed contract body, and HSM keys guard only stored ciphertext at rest rather than live prompts in memory or URL-linked policies. Below is the composite pre-production assessment from <a href="/durable-governance/examples/enterprise-ai-service-agreement-v1.json">enterprise-ai-service-agreement-v1.json</a> (assessment date <code>2026-11-26</code> ahead of a proposed <code>2026-12-15</code> production cutover through renewal on <code>2027-11-26</code>).
       </p>
       <div class="callout-note">
         <strong>Evidentiary scope of this composite example:</strong> Public commercial terms and API retention documentation patterns establish the plausibility of each route. Actual findings on contract enforceability or technical controls for a named vendor always require inspecting the governing agreement, incorporated schedules, and live operating evidence.
