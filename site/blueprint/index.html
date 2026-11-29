@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidentiary Architecture and Practitioner Archive Blueprint</title>
+  <meta name="description" content="Tools for testing what a commitment delivers in practice and whether it will hold through change. Worksheets, worked cases, and JSON Schemas. Developed by Anthony Veltri.">
+  <meta name="author" content="Anthony Veltri">
+  <link rel="canonical" href="https://anthonyveltri.github.io/durable-governance/blueprint/">
+  <link rel="me" href="https://anthonyveltri.com/">
+  <link rel="me" href="https://orcid.org/0009-0009-8697-6103">
+  <link rel="me" href="https://github.com/anthonyveltri">
+  <link rel="stylesheet" href="/durable-governance/assets/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "Evidentiary Architecture and Practitioner Archive Blueprint",
+    "url": "https://anthonyveltri.github.io/durable-governance/blueprint/",
+    "author": {
+      "@type": "Person",
+      "@id": "https://anthonyveltri.com#person",
+      "name": "Anthony Veltri",
+      "url": "https://anthonyveltri.com/",
+      "sameAs": [
+        "https://orcid.org/0009-0009-8697-6103",
+        "https://github.com/anthonyveltri",
+        "https://scholar.google.com/citations?user=OX9BCIEAAAAJ&hl=en",
+        "https://www.linkedin.com/in/anthonyveltri/",
+        "https://eos.org/author/anthony-veltri",
+        "https://newhampshirebulletin.com/author/anthony-veltri/"
+      ]
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-block">
+        <a class="brand-title" href="/durable-governance/">Durable Governance</a>
+        <span class="brand-sub">Tools for testing commitment delivery, durability, and continuity</span>
+      </div>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="/durable-governance/">Overview</a>
+        <a href="/durable-governance/continuity-review/">Continuity Review</a>
+        <a href="/durable-governance/commitment-durability/">Commitment Durability</a>
+        <a href="/durable-governance/iso-42001-alignment/">ISO/IEC 42001 Evidence</a>
+        <a href="/durable-governance/blueprint/" aria-current="page">Blueprint</a>
+        <a href="https://github.com/anthonyveltri/durable-governance">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero-block" aria-labelledby="page-title">
+      <h1 id="page-title">Evidentiary Architecture and Practitioner Archive Blueprint</h1>
+      <p class="byline-bar">
+        <strong>Developed by Anthony Veltri</strong>
+        (<a href="https://anthonyveltri.com/">anthonyveltri.com</a> &middot;
+        <a href="https://orcid.org/0009-0009-8697-6103">ORCID 0009-0009-8697-6103</a> &middot;
+        <a href="https://github.com/anthonyveltri">github.com/anthonyveltri</a>)
+      </p>
+
+      <div class="contributions-box">
+        <p class="contributions-label">Core Methodological Contributions</p>
+        <ol class="contributions-list">
+          <li>Assessing institutional and vendor commitments route by route rather than as a single headline promise.</li>
+          <li>Testing whether an enforcement mechanism can intervene before a loss becomes irreversible.</li>
+          <li>Requiring a successor to demonstrate correct interpretation of selected records (operational readback) rather than merely attending a handoff meeting or signing an inventory sheet.</li>
+        </ol>
+      </div>
+
+      <p>
+        This blueprint documents the evidentiary discipline and portable data architecture behind <code>durable-governance</code> and <a href="https://anthonyveltri.com/">The Practitioner Archive</a>: how an independent practitioner turns operational experience into falsifiable claims, baseline delivery comparisons, living doctrine, and versioned governance standards while disambiguating authorship without university infrastructure. For the plain-language narrative behind this design, read <a href="https://anthonyveltri.com/durable-governance/">Field Note: Dimensional Lumber for the Next Guy (Why I Put Plain-Language Checklists Into JSON)</a>.
+      </p>
+    </section>
+
+    <section id="method-and-authorship" aria-labelledby="authorship-heading">
+      <h2 id="authorship-heading">1. Method and Authorship</h2>
+      <p>
+        Anthony Veltri, CISSP, draws on roughly two decades of federal and contractor work in mission systems, data stewardship, disaster response, and scientific infrastructure, including federated geospatial command-and-control architecture across federal, state, local, and tribal partners and enterprise governance roles at the U.S. Department of Homeland Security and U.S. Department of Agriculture Forest Service. He completed MIT Sloan executive coursework on artificial intelligence strategy in 2019; internal federal emerging-technology evaluations whose agency records are not publicly releasable are omitted here rather than cited without verifiable dates or public deliverables. Held professional credentials include CISSP, PMP, PMI-ACP, PMI-PBA, PSM I, PSM II, CompTIA Security+, and CompTIA Network+ (<a href="https://anthonyveltri.com/evaluators/">full evaluator orientation</a>).
+      </p>
+      <p>
+        The methodological rules implemented in this repository grew out of published work on federated observation networks, cross-boundary interface labs, and ecological research archives:
+      </p>
+      <ul>
+        <li>
+          <strong>Calibration-chain and cross-boundary interface stewardship:</strong> <a href="https://doi.org/10.1175/BAMS-D-26-0091.1"><em>Federation Cannot Replace Stewardship: Governing the Calibration Chain in Continental-Scale Observation Networks</em></a> (<em>Bulletin of the American Meteorological Society</em>, 2026) and <a href="https://anthonyveltri.com/federation-without-owners-interface-stewardship-lab/"><em>Federation Without Owners: An Interface Stewardship Lab for Cross-Boundary Ecosystems</em></a> demonstrate why federated systems degrade silently at unowned seams and why preserving raw digital feeds without unbroken calibration and site-history context breaks multi-decadal comparability, motivating the operational readback gate in <a href="/durable-governance/continuity-review/">Continuity Review Checklist Version 4</a>.
+        </li>
+        <li>
+          <strong>Translational accountability and the five stewardship layers:</strong> <a href="https://doi.org/10.1029/2026CN000346"><em>Governance of Long-Term Scientific Infrastructure: Public Value Does Not Protect Itself</em></a> (<em>Perspectives of Earth and Space Scientists</em>, 2026), <a href="https://doi.org/10.1029/2026EO260172"><em>The Governance Gap Threatening Long-Term Ecological Archives</em></a> (<em>Eos</em>, 2026), the <a href="https://issues.org/environmental-knowledge-commons-dosemagen-ottinger-forum/"><em>Issues in Science and Technology</em> Forum response</a>, and <a href="https://anthonyveltri.com/evidence-does-not-implement-itself-why-science-needs-stewards-at-the-policy-implementation-seam/"><em>Evidence Does Not Implement Itself</em></a> trace how capabilities fail when no named steward translates operational consequences into administrative decisions.
+        </li>
+        <li>
+          <strong>From research stewardship to enterprise AI procurement:</strong> Applying route-by-route coverage and pre-loss timing tests (<a href="https://newhampshirebulletin.com/2026/10/16/after-the-announcement-who-owns-the-promise/"><em>After the Announcement, Who Owns the Promise?</em></a>, <em>New Hampshire Bulletin</em>, October 16, 2026; <a href="https://anthonyveltri.com/guide/doctrine-18-companion-the-five-levels-of-commitment-durability/">Doctrine 18 Companion</a>) to commercial AI agreements (<a href="https://anthonyveltri.com/ai-as-an-agent-of-agents-federations-new-middle-layer/"><em>AI As an Agent of Agents</em></a>) is a deliberate cross-domain application of the same method: testing whether contractual clauses and technical keys actually restrain each route to data loss ahead of exposure.
+        </li>
+      </ul>
+      <div class="callout-note">
+        <strong>Governance and pilot boundary:</strong> Anthony Veltri authored these specifications, schemas, and worked cases. Any future institutional pilot findings will be reported only after collection and review. Adopting organizations retain sole authority for legal interpretation, operational cutover decisions, and risk acceptance.
+      </div>
+    </section>
+
+    <section id="rationale" aria-labelledby="rationale-heading">
+      <h2 id="rationale-heading">2. Why Instruments Instead of Memoir: Writing for the Next Steward and the Two-Sided Inquiry</h2>
+      <p>
+        Twenty years of operational experience is useful to another team only if they can inspect it and test it against a live decision. A memoir hands over a story; generic commentary hands over vocabulary. Neither states when it fails, so neither can be audited when a high-consequence change depends on it.
+      </p>
+      <p>
+        An instrument can fail. It states when it applies, when it breaks, and what two reviewers should observe if a safeguard is actually operating. The purpose behind writing these gates is answering in advance the operational questions a successor will face when the person who knew the context is no longer in the room.
+      </p>
+
+      <div class="evidence-card" id="two-sided-question">
+        <div class="evidence-header">
+          <h3>The Core Two-Sided Question</h3>
+          <span class="date-stamp">From Open Words to Inspectable Protections</span>
+        </div>
+        <p class="author-voice">
+          <strong>&ldquo;If budgets tighten, staff leave, or incentives change, what could someone remove while the same words stayed in force?&rdquo;</strong>
+        </p>
+        <p>
+          That question links baseline delivery comparison directly to durability and continuity engineering:
+        </p>
+        <ul>
+          <li>
+            <strong>Converting open gaps into inspectable protections:</strong> Every consequential answer to what could be removed while the written text stays satisfied converts into a concrete, verifiable safeguard: a <strong>named backup steward</strong> (preventing single-person attrition loss), a <strong>demonstrated operational readback</strong> during the real activity or archive transfer (confirming tacit context actually moved), or a <strong>dated review gate with an authorized decision owner</strong> ahead of the point of no return.
+          </li>
+          <li>
+            <strong>Plausible route to loss vs. evidence that someone took it:</strong> Identifying that an agency or vendor <em>could</em> withdraw lab staffing, retain API prompts for 30 days, or amend online supplemental terms while keeping a headline pledge intact establishes a <strong>plausible route to loss</strong> (a structural exposure in the commitment). It is <strong>not</strong> an allegation or evidence that anyone has taken that route or acted in bad faith. Holding concerns and reassurances to the same evidentiary bar keeps reviews objective across legal, engineering, and operational teams.
+          </li>
+        </ul>
+      </div>
+
+      <h3>The Organizational Seam</h3>
+      <p>
+        Across both public agencies and enterprise technology programs, two groups share the same risk while speaking incompatible languages:
+      </p>
+      <ul>
+        <li><strong>Executives and legal counsel</strong> write commitments in prose: policies, public assurances, Master Services Agreements. Prose alone carries no runtime check.</li>
+        <li><strong>Engineering, security, and risk teams</strong> implement technical controls and collect audit logs, yet rarely hold the mandate to challenge an illusory contract cap or declare that an institutional commitment has quietly lapsed.</li>
+      </ul>
+      <p>
+        Each instrument in <code>durable-governance</code> pairs a plain-language decision gate for the leader who signs with a Draft 2020-12 JSON Schema for the engineer or analyst who verifies completeness.
+      </p>
+
+      <h3 id="three-ai-camps">Failure Modes in Practice: The Three AI Camps</h3>
+      <p>
+        In enterprise AI governance and procurement, organizations repeatedly stall in one of three failure modes when they lack route-level decision gates:
+      </p>
+      <ol>
+        <li>
+          <strong>Unbounded evangelism (&ldquo;ship first, govern later&rdquo;):</strong> Treats agentic or foundation-model tooling as an automatic unifier across siloed systems, accepting a vendor&rsquo;s headline <em>&ldquo;no training on customer data&rdquo;</em> pledge without checking 30-day prompt retention defaults, contractor human review, or 15-day unilateral URL policy amendments.
+        </li>
+        <li>
+          <strong>Blanket prohibition or indefinite freeze:</strong> Blocks production use outright without providing a bounded <a href="https://anthonyveltri.com/guide/a-two-lane-system-protects-stability-and-enables-evolution/">two-lane system</a> that separates core regulated data from safe experimentation, driving operational staff into unmonitored personal accounts.
+        </li>
+        <li>
+          <strong>Checklist and badge theater:</strong> Collects high-level policy binders and uninspected third-party audit certificates without verifying whether reviewed controls cover active inference plaintext, whether liability caps are material, or whether internal stewards have tested their own revocation and exit runbooks ahead of first exposure.
+        </li>
+      </ol>
+      <p>
+        The instruments in this repository operationalize concrete pre-decision gates rather than competing with management-system standards. They are practitioner frameworks proposed for application and testing, not statistically validated predictive models.
+      </p>
+    </section>
+
+    <section id="when-schemas-earn-their-keep" aria-labelledby="schemas-keep-heading">
+      <h2 id="schemas-keep-heading">3. When Schemas Earn Their Keep: Complexity, Shared Context, and Risk</h2>
+      <p>
+        A fair question about this repository is why anyone would fill out a 26-field JSON record for something simple. Sometimes they should not: twenty-six fields are not always right, one field is not always right, and some tasks do not need JSON at all. Gordon Graham learned the risk-and-frequency matrix in 1975 and applies Gary Klein&rsquo;s research on <strong>Recognition-Primed Decision</strong> making when explaining why rare, high-consequence tasks are where good people make mistakes: for tasks you perform often, practiced pattern retrieval builds <strong>operational fluency</strong> (the working pattern recognition examined in <a href="https://anthonyveltri.com/pattern-matching-as-operational-knowledge-why-expertise-requires-documentation/">Pattern-Matching as Operational Knowledge: Why Expertise Requires Documentation</a>, rather than a static &ldquo;expert&rdquo; title), whereas unfamiliar or cross-boundary events outrun stored patterns unless key checks are written down.
+      </p>
+      <p>
+        Adapting that insight to decide how much record a handoff or commitment needs starts with two axes: <strong>operational complexity</strong> and <strong>how much shared context the people doing the work can rely on</strong>. Commitment and compliance can coexist in any of the four quadrants, while degraded or disconnected communications (<strong>DDIL</strong>: Denied, Degraded, Intermittent, and Limited) act as a separate operating condition narrowing which checks are feasible in the moment:
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Quadrant</th>
+              <th>Shared Context Available</th>
+              <th>Operational Complexity</th>
+              <th>Proportionate Structure</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. Side-by-Side Crew Work</strong></td>
+              <td>High shared context (same room, familiar tasks, immediate feedback)</td>
+              <td>Low complexity</td>
+              <td>Direct coordination and brief working notes. Heavy schema ceremony adds drag without adding safety.</td>
+            </tr>
+            <tr>
+              <td><strong>2. High-Fluency Teams</strong></td>
+              <td>High shared context (shared mental models, operational fluency from rehearsed drills)</td>
+              <td>High complexity</td>
+              <td>Fast movement backed by clear interface conventions and concise readbacks so operators do not step on hidden dependencies.</td>
+            </tr>
+            <tr>
+              <td><strong>3. Routine Cross-Boundary Transactions</strong></td>
+              <td>Thin shared context (shift changes, rotating aides, temporary details, unfamiliar counters; see <a href="https://anthonyveltri.com/field-note-the-gift-of-weaponized-compliance/">Field Note: The Gift of Weaponized Compliance</a>)</td>
+              <td>Low complexity</td>
+              <td>Standard numbered forms, permits, one-page checklists, and observable delivery checks that carry routine transactions reliably across strangers.</td>
+            </tr>
+            <tr>
+              <td><strong>4. Cross-Boundary &amp; Long-Horizon Governance</strong></td>
+              <td>Thin or decaying shared context (reorganizations, vendor AI agreements, multi-decade archives, automated AI pipelines)</td>
+              <td>High complexity</td>
+              <td>Explicit definitions, route profiles, delivery checks, readback verification, and machine-validated <code>breaks_when</code>, <code>uncertainty</code>, and <code>prohibited_claims</code> guardrails so meaning does not quietly drift apart.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout-note">
+        <strong>Shared context vs. trust at boundaries:</strong> Trust usually travels with shared context inside a crew, but the two split at boundaries: you can trust a vendor&rsquo;s intent and share none of its context. Shared context decides how much has to be written down. Trust decides how much of what&rsquo;s written gets checked.
+      </div>
+
+      <ul>
+        <li>
+          <strong>Two risk questions across every quadrant:</strong> Risk adds two questions to every cell of the map: <em>&ldquo;What could we lose if we get this wrong, and what could we lose by waiting?&rdquo;</em>
+        </li>
+        <li>
+          <strong>Positive example of structure under pressure (Fireline EMT and ICS-206 WF):</strong> Wildland fire emergency medical response shows that urgency does not make structure disappear. When someone is injured on a fire line, nobody delays patient care to complete a form; care comes first. Yet the <strong>Medical Incident Report</strong> (the eight numbered sections on the ICS-206 WF medical plan) is still transmitted over the radio, because the crew&rsquo;s shared context ends at the edge of the crew, and dispatch, flight crews, and receiving hospitals know only what that structured report carries. Urgency shortens structure and moves it to the exact handoff where the patient leaves the people who saw what happened.
+        </li>
+        <li>
+          <strong>Why <code>practitioner-claim-v1</code> has 6 required fields and 20 optional fields:</strong> A full 26-field record (<a href="/durable-governance/examples/practitioner-claim-assurance-qualifiers-v1.json">practitioner-claim-assurance-qualifiers-v1.json</a>, <code>CLM-2026-021</code>) is built for thin-context, high-consequence work when there is time to deliberate. The schema requires only <strong>6 core fields</strong> (<code>claim_statement</code>, <code>direct_experience</code>, <code>evidence_items</code>, <code>breaks_when</code>, <code>uncertainty</code>, and <code>prohibited_claims</code>) and leaves the remaining <strong>20 fields optional</strong> so teams pick up what the situation calls for and leave the rest in the box.
+        </li>
+        <li>
+          <strong>Dimensional lumber vs. standing timber, and the 1790s ladder test:</strong> As described in <a href="https://anthonyveltri.com/durable-governance/">Field Note: Dimensional Lumber for the Next Guy (Why I Put Plain-Language Checklists Into JSON)</a>, unmilled narrative prose is standing timber when what a team needs before dinner is shade: pre-cut worksheets, schemas, and <strong>Simpson Strong-Tie</strong> style brackets let teams build solid shade on the tools they already run without waiting two years to standardize every database table first. When a decision will outlive current staff, the standard returns to the post-and-beam repair test from <a href="https://anthonyveltri.com/field-note-the-1790-farmhouse-and-what-it-taught-me-about-stewardship/">Field Note: The 1790 Farmhouse and What It Taught Me About Stewardship</a>: <em>&ldquo;What will the next person need to know before they pull this pin?&rdquo;</em>
+        </li>
+      </ul>
+    </section>
+
+    <section id="baseline-delivery-configuration" aria-labelledby="bdc-config-heading">
+      <h2 id="bdc-config-heading">4. Portable Configuration Guide: Baseline Delivery Comparison</h2>
+      <p>
+        The companion fixture (<a href="/durable-governance/examples/required-baseline-delivery-comparison.json">examples/required-baseline-delivery-comparison.json</a>, rendered in plain language on <a href="/durable-governance/commitment-durability/#compare-delivery">Compare Delivery Before Assessing Durability</a>) can be implemented in a flat-file Git workflow, relational database, ticketing system, or structured content platform without custom vendor lock-in:
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Configuration Element</th>
+              <th>Portable Requirement</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Tool capabilities needed</strong></td>
+              <td>Structured record storage supporting repeating variant blocks, enumerated statement-basis tags (<code>observation</code>, <code>professional_judgment</code>, <code>illustrative_assumption</code>), explicit <code>null</code> representation for pending owner or review-date fields, and pre-publish validation that blocks empty strings.</td>
+            </tr>
+            <tr>
+              <td><strong>Evidence inputs</strong></td>
+              <td>(1) Text of the written plan, policy, or contract clause (<code>required_baseline</code>); (2) minimum artifact treated as compliance (<code>baseline_evidence</code>); (3) practical capability people count on (<code>intended_outcome</code>); (4) enumerated delivery choices left unspecified (<code>choices_left_open</code>); and (5) at least two fulfilling variants carrying both a <code>delivery_check</code> and an <code>evidence_limit</code>.</td>
+            </tr>
+            <tr>
+              <td><strong>Decision points</strong></td>
+              <td>Selecting which open delivery gap warrants an explicit operational safeguard, recording <code>decision_owner</code> (or keeping <code>null</code> while open), and setting <code>revisit_when</code> ahead of routine drift.</td>
+            </tr>
+            <tr>
+              <td><strong>Expected output</strong></td>
+              <td>A side-by-side comparison record ending with one plain-language question (<code>next_question_or_action</code>) for the decision meeting, plus candidate safeguards ready to score in a <a href="/durable-governance/commitment-durability/">Commitment Durability</a> route profile.</td>
+            </tr>
+            <tr>
+              <td><strong>How to check the setup</strong></td>
+              <td>Run <code>python3 scripts/validate_conformance.py</code> against both passing and negative companion fixtures (<code>bdc-fail-missing-evidence-limit</code>, <code>bdc-fail-missing-statement-basis</code>, and <code>bdc-fail-empty-delivery-check</code> in <code>tests/normative-test-cases-v1.json</code>) to confirm records lacking <code>evidence_limit</code> or statement-basis labels fail deterministically.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Environment-specific content schemas, search facets, and publishing hooks belong in separate per-environment runbooks rather than inside public governance standards, preserving resilient bilateral toolchain translation instead of brittle forced governance integration.
+      </p>
+
+      <div class="cite-box" id="software-agnostic">
+        <h3>Why These Guides Are Software-Agnostic</h3>
+        <p>
+          Naming a specific content management system, plugin bundle, or database stack inside a public governance specification answers the wrong question for teams that already run authorized platforms under enterprise change control. The live Practitioner Archive runs on a tuned publishing and verification stack documented in a separate internal runbook that I can reproduce end to end when a project calls for a turnkey setup. The blueprints and configuration guides in this repository are written in software-agnostic terms on purpose: most teams already have platforms they know how to run, and adopting a governance check should not require replacing working tools. Map the schemas, inputs, and verification steps onto your existing environment first, or get in touch through the <a href="https://anthonyveltri.com/introductions/">Introductions page</a> if you want to replicate the reference environment directly.
+        </p>
+      </div>
+    </section>
+
+    <section id="elicitation-protocol" aria-labelledby="protocol-heading">
+      <h2 id="protocol-heading">5. The Eight-Step Claim Elicitation Protocol</h2>
+      <p>
+        Every bounded claim in the archive moves through an adversarial elicitation loop between the <strong>Practitioner</strong> (who holds firsthand case context), the <strong>Elicitor</strong> (a human reviewer or constrained AI prompt whose job is to make claims smaller and better supported, never broader or smoother), and the <strong>Record</strong> (<a href="/durable-governance/schemas/practitioner-claim-v1.schema.json">practitioner-claim-v1.schema.json</a>):
+      </p>
+      <ol>
+        <li><strong>Capture the case:</strong> Record what happened in concrete narrative terms before generalizing.</li>
+        <li><strong>Isolate one falsifiable claim:</strong> State a single sentence that a reasonable practitioner could observe to be false. If its opposite is absurd, rewrite or discard it.</li>
+        <li><strong>Anchor to typed evidence:</strong> Separate firsthand <code>direct_experience</code> from individual <code>evidence_items</code> tagged as <code>observed</code>, <code>reported</code> (another person&rsquo;s published or cited account), <code>archival</code>, <code>inferred</code>, or <code>illustrative</code> (a constructed fixture), plus optional public <code>truth_anchors</code>.</li>
+        <li><strong>Name the mechanism:</strong> Explain why the failure or safeguard behaves that way; without a mechanism, keep it labeled as an observation.</li>
+        <li><strong>Test the boundaries:</strong> Populate required <code>breaks_when</code> alongside optional <code>applies_when</code>, <code>counterexample</code> (or explicit <code>none_identified</code>), <code>edge_case</code>, <code>positive_examples</code>, and <code>failure_modes</code> when thin-context stakes warrant them.</li>
+        <li><strong>Make it observable:</strong> Specify early warning <code>signals</code> and repeatable <code>tests</code> another team can run.</li>
+        <li><strong>Write mandatory guardrails before publication:</strong> Populate <code>uncertainty</code> (what the evidence does not establish) and <code>prohibited_claims</code> (generalizations, motive attributions, or causal leaps forbidden from this record).</li>
+        <li><strong>State the decision implication:</strong> Specify what an operator or executive changes in practice when the claim holds.</li>
+      </ol>
+
+      <h3>How the Protocol Blocks AI Inflation</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Predictable AI Distortion</th>
+              <th>Example</th>
+              <th>Protocol Countermeasure</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Hedges smoothed into universal laws</strong></td>
+              <td>&ldquo;Often&rdquo; rewritten as &ldquo;always&rdquo;</td>
+              <td>Every quantifier must trace to a specific evidence item or is downgraded.</td>
+            </tr>
+            <tr>
+              <td><strong>Single case generalized to all institutions</strong></td>
+              <td>One agency reorganization turned into &ldquo;organizations do X&rdquo;</td>
+              <td>Step 5 requires explicit <code>breaks_when</code> and supports <code>applies_when</code> and <code>counterexample</code> boundaries.</td>
+            </tr>
+            <tr>
+              <td><strong>Practitioner terms overwritten by buzzwords</strong></td>
+              <td><code>capacity exhaustion</code> changed to &ldquo;burnout&rdquo;; <code>useful interoperability</code> changed to &ldquo;minimum viable interoperability&rdquo;; <code>two-lane system</code> changed to &ldquo;two-lane operating model&rdquo;</td>
+              <td>The practitioner&rsquo;s exact operational term governs; ungrounded vocabulary with zero source matches is rejected.</td>
+            </tr>
+            <tr>
+              <td><strong>Plausible invented specifics</strong></td>
+              <td>Unverified word counts, dates, or institutional details</td>
+              <td>Model output is treated strictly as draft text, never evidence; unverified specifics are removed.</td>
+            </tr>
+            <tr>
+              <td><strong>Verification reported without inspection</strong></td>
+              <td>Marking a check &ldquo;confirmed&rdquo; from truncated logs</td>
+              <td>No state change or finding is called verified without a live readback check observed in the same step.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="applying-readback-gates-to-ai-agents" aria-labelledby="agent-readback-heading">
+      <h2 id="agent-readback-heading">6. Applying Readback Gates to AI Agents: First-Party Toolchain Case</h2>
+      <p>
+        The same operational readback rule required for human handoffs is enforced on AI coding and editorial agents maintaining <a href="https://anthonyveltri.com/">The Practitioner Archive</a>. During a November 2026 AI-assisted maintenance pass across the archive, operator review caught three instructive agent failure modes before and during execution:
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Stage of Gate</th>
+              <th>What Happened in the November 2026 First-Party Pass</th>
+              <th>Operator Conclusion &amp; Resulting Control</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. Intended change &amp; target check</strong></td>
+              <td>An automated audit proposed fixing an &ldquo;empty Annex C link&rdquo; on Doctrine 17 and adding descriptions containing industry phrases (such as &ldquo;minimum viable interoperability&rdquo; and &ldquo;burnout&rdquo;) that never appeared in the author&rsquo;s body prose.</td>
+              <td>Dry-run phrase searches against the specific target record returned <code>0</code> matches for the proposed terms, and inspecting Doctrine 17 showed both Annex C links already carried valid <code>href</code> targets (the unlinked reference was on a separate synthesis page). Ungrounded edits were rejected before write.</td>
+            </tr>
+            <tr>
+              <td><strong>2. Scoped diff &amp; two-sided verification</strong></td>
+              <td>When updating a specific broken citation or template string on a target page, relying on compressed tool summaries caused an agent to report edits as verified without inspecting post-write state, and a global string count alone could not prove whether text rendered properly on a specific surface.</td>
+              <td>Every approved write requires a scoped diff on the target record plus a two-sided check on that target: old defect string count equals <code>0</code> and intended replacement appears in the exact expected location. A global zero count across a corpus proves absence of a banned token, never correctness of a specific page.</td>
+            </tr>
+            <tr>
+              <td><strong>3. Rendered-page readback</strong></td>
+              <td>A static source scan flagged records as missing from a hub page when they were dynamically assembled at render time, and saved title templates (<code>{{title}} {{sitename}}</code>) produced unintended live suffixes only visible once computed output was fetched.</td>
+              <td>Before reporting a component missing or an update complete, fetch and inspect the rendered HTML output so saved source and computed live output agree.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        <strong>Resulting six-rule agent maintenance gate:</strong> (1) Approve a plain-language plan before any write; (2) allow read-only inspection freely while gating all writes; (3) verify every target edit with a scoped diff and target-specific before/after check; (4) inspect rendered HTML before claiming something is missing or fixed; (5) never mark an item verified without observing the check output in the same step; and (6) log before/after values with the live canonical URL.
+      </p>
+    </section>
+
+    <section id="relational-architecture" aria-labelledby="arch-heading">
+      <h2 id="arch-heading">7. Portable Relational Content Model and Archive Baseline</h2>
+      <p>
+        Each stage of the elicitation loop maps to a distinct record type in a portable relational model implementable in flat files, SQL, or any structured publishing environment. As of <strong>2026-11-29</strong>, <a href="https://anthonyveltri.com/">The Practitioner Archive</a> holds <strong>212 published narrative and guide records</strong> (including <a href="https://anthonyveltri.com/durable-governance/">Dimensional Lumber for the Next Guy</a> across field notes, synthesis articles, pages, doctrines, companions, and annexes) plus <strong>21 published Practitioner Claim Records</strong> (including <code>CLM-2026-021</code>). Unreviewed claim drafts are excluded from the active evidence count.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Elicitation Stage</th>
+              <th>Record Type</th>
+              <th>Role in the Knowledge Graph</th>
+              <th>Change Policy</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Step 1 (Case capture)</td><td><strong>Field Note</strong></td><td>Empirical case narrative supporting one or more Doctrines (many-to-many)</td><td>Living; revised in place</td></tr>
+            <tr><td>Steps 2 to 8 (Bounded claim)</td><td><strong>Practitioner Claim Record</strong></td><td>Single falsifiable claim with typed evidence, counterexamples, and guardrails</td><td>Explicitly versioned</td></tr>
+            <tr><td>Cross-case synthesis</td><td><strong>Doctrine</strong></td><td>Numbered structural principle (<a href="https://anthonyveltri.com/doctrine/">Doctrines 01 to 25</a>) across five domain categories</td><td>Living; permanent numbers and URLs</td></tr>
+            <tr><td>Deep dive / crosswalk</td><td><strong>Companion</strong></td><td>Extends exactly one Doctrine with detailed scoring rules or external framework mappings</td><td>Living</td></tr>
+            <tr><td>Reusable model</td><td><strong>Annex</strong></td><td>Lettered reference patterns (Annexes A to L: data contracts, ownership matrices, vocabulary crosswalks) shared across Doctrines</td><td>Living</td></tr>
+            <tr><td>Symptom-first navigation</td><td><strong>Route</strong> &amp; <strong>Scenario Diagnostic</strong></td><td>Entry pathways (Routes 01 to 08) and interactive scenario exercises (six numbered diagnostics)</td><td>Living</td></tr>
+            <tr><td>Frozen decision standard</td><td><strong>Specification + JSON Schema</strong></td><td>Immutable edition derived from a living source, paired with executable conformance tests and Zenodo DOI</td><td>Immutable per version (new file per breaking change)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="practitioner-claim-record" aria-labelledby="claim-schema-heading">
+      <h2 id="claim-schema-heading">8. Practitioner Claim Record Schema (v1.0: 6 Required + 20 Optional Fields)</h2>
+      <p>
+        The Draft 2020-12 schema (<a href="/durable-governance/schemas/practitioner-claim-v1.schema.json">practitioner-claim-v1.schema.json</a>; worked examples: <a href="/durable-governance/examples/practitioner-claim-assurance-qualifiers-v1.json">practitioner-claim-assurance-qualifiers-v1.json</a> [<code>CLM-2026-021</code>] and <a href="/durable-governance/examples/practitioner-claim-readback-gate-v1.json">practitioner-claim-readback-gate-v1.json</a>) defines <strong>26 top-level fields</strong>: <strong>6 required core fields</strong> (<code>claim_statement</code>, <code>direct_experience</code>, <code>evidence_items</code>, <code>breaks_when</code>, <code>uncertainty</code>, and <code>prohibited_claims</code>) and <strong>20 optional fields</strong> for thin-context, high-consequence work.
+      </p>
+      <ul>
+        <li><strong>Assertion-level evidence rules:</strong> Every item in <code>evidence_items</code> requires <code>statement</code> and <code>evidence_basis</code> (<code>observed</code>, <code>reported</code>, <code>archival</code>, <code>inferred</code>, or <code>illustrative</code>). Entries marked <code>reported</code> or <code>archival</code> require a non-empty <code>source_locator</code>; firsthand <code>observed</code> entries allow optional <code>source_locator</code> and optional <code>verification_visibility</code>.</li>
+        <li><strong>Redacted and restricted source transparency:</strong> When security or privacy obligations prevent publishing raw internal logs, setting <code>verification_visibility</code> to <code>"redacted"</code> or <code>"restricted"</code> requires a non-empty <code>verification_limit_note</code> so external evaluators know the exact boundary of public verification.</li>
+        <li><strong>Flexible guardrails and commercial separation:</strong> <code>prohibited_claims</code> accepts either a single non-empty string or a non-empty array of non-empty strings. Empty or whitespace-only guardrails fail validation, and promotional fields such as <code>related_offer</code> are rejected by <code>additionalProperties: false</code>. Schema checks prove structural completeness; human reviewers still judge whether cited sources support the claim and whether downstream AI summaries respected <code>prohibited_claims</code>.</li>
+      </ul>
+    </section>
+
+    <section id="identity-architecture" aria-labelledby="identity-heading">
+      <h2 id="identity-heading">9. Author Disambiguation Without Institutional Infrastructure</h2>
+      <p>
+        Independent practitioners outside universities lack automatic institutional repository bindings. This blueprint anchors authorship across four mutually cross-linked public nodes:
+      </p>
+      <ol>
+        <li><strong>Canonical Person URI (<code>https://anthonyveltri.com#person</code>):</strong> Published in JSON-LD on <a href="https://anthonyveltri.com/">anthonyveltri.com</a> and mirrored across <a href="/durable-governance/">anthonyveltri.github.io/durable-governance/</a> with full six-profile <code>sameAs</code> parity (ORCID, GitHub, Google Scholar, LinkedIn, Eos, and New Hampshire Bulletin).</li>
+        <li><strong>ORCID Record (<a href="https://orcid.org/0009-0009-8697-6103">0009-0009-8697-6103</a>):</strong> Links peer-reviewed AGU and AMS journal DOIs (<em>Bulletin of the American Meteorological Society</em> and <em>Perspectives of Earth and Space Scientists</em>), the <em>Eos</em> Opinion article (editorially reviewed), and Zenodo specification DOIs under one persistent researcher identifier.</li>
+        <li><strong>Zenodo Archival Deposits:</strong> Separates <strong>Concept DOIs</strong> (which resolve to the latest edition of an instrument) from immutable <strong>Version DOIs</strong> (such as <a href="https://doi.org/10.5281/zenodo.24571958">10.5281/zenodo.24571958</a> for Continuity Review Checklist Version 4).</li>
+        <li><strong>GitHub Schemas &amp; Conformance Suite (<a href="https://github.com/anthonyveltri/durable-governance">anthonyveltri/durable-governance</a>):</strong> Hosts versioned JSON Schema <code>$id</code> URIs, <code>CITATION.cff</code>, <code>release-manifest.json</code>, and <code>llms.txt</code> with direct crawlable links back to canonical sources.</li>
+      </ol>
+    </section>
+
+    <section class="pilot-box" id="pilot" aria-labelledby="pilot-heading">
+      <h2 id="pilot-heading">Discuss a Pilot or Implementation</h2>
+      <p>
+        I can lead a scoped pilot with your team. We will choose one pending decision, agree what evidence would change it, and run the review together. You leave with a completed decision record naming the owner for each open exposure, the specific evidence to obtain, the readiness deadline, and the explicit condition for proceeding or holding.
+      </p>
+      <ul>
+        <li><strong>Warm introductions (preferred):</strong> <a href="https://anthonyveltri.com/introductions/">anthonyveltri.com/introductions/</a></li>
+        <li><strong>Direct inquiries:</strong> <a href="https://anthonyveltri.com/contact/">anthonyveltri.com/contact/</a></li>
+        <li><strong>Evaluator orientation:</strong> <a href="https://anthonyveltri.com/evaluators/">anthonyveltri.com/evaluators/</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        Developed by <strong>Anthony Veltri</strong> (<a href="https://orcid.org/0009-0009-8697-6103">ORCID 0009-0009-8697-6103</a>).
+        Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> (blueprint, schemas, templates, worked cases, and companion fixtures) and MIT (validation scripts).
+      </div>
+      <div class="footer-links">
+        <a href="/durable-governance/">Overview</a>
+        <a href="https://anthonyveltri.com/">The Practitioner Archive</a>
+        <a href="https://anthonyveltri.com/durable-governance/">Companion Field Note</a>
+        <a href="https://anthonyveltri.com/evaluators/">For Evaluators</a>
+        <a href="/durable-governance/llms.txt">llms.txt</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

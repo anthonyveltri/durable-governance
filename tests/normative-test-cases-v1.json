@@ -1,0 +1,2465 @@
+{
+  "suite_id": "commitment-durability-v1-normative-conformance",
+  "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/commitment-durability-v1.schema.json",
+  "instrument_edition": "1.0 Draft",
+  "author": "Anthony Veltri (https://orcid.org/0009-0009-8697-6103)",
+  "license": "CC BY 4.0",
+  "normative_case_count": 12,
+  "normative_cases": [
+    {
+      "normative_number": "1",
+      "title": "Coverage gap across site disposal, staffing withdrawal, and excluded non-material route",
+      "situation": "A statute bars disposal of a research site. The evidence shows nothing covers withdrawal of its staff. A visitor parking lot on the site is excluded because its loss would not impair the research.",
+      "required_reading": "Disposal route Level 5A; staffing route Unprotected; parking route excluded in excluded_routes with the reason recorded; summary Unprotected, reported with the full route profile.",
+      "executable_checks": [
+        "Schema validation of seven-column route entries and excluded_routes reason",
+        "Independent summary derivation from [Level 5A, Unprotected] -> reported Unprotected"
+      ],
+      "reviewer_judgment_elements": [
+        "Confirming statutory text bars conveyance but omits staffing floors",
+        "Determining that visitor parking loss does not cross the material impairment threshold"
+      ],
+      "snapshots": [
+        {
+          "snapshot_id": "ntc-01-base",
+          "expected_derived_summary": {
+            "summary_status": "reported",
+            "overall_rating": "Unprotected"
+          },
+          "record": {
+            "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/commitment-durability-v1.schema.json",
+            "instrument_edition": "1.0 Draft",
+            "case_label": "Normative Test Case 1",
+            "assessment_date": "2026-11-26",
+            "assessment_period": {
+              "start_date": "2026-11-26",
+              "end_date": "2027-11-26",
+              "rationale": "Annual operating review cycle."
+            },
+            "actor": "Host Research Agency",
+            "capability": "Operate continuous onsite ecological research program.",
+            "material_impairment_threshold": "Loss of site parcel or loss of onsite scientific staff needed to run experiments.",
+            "interdependencies": [
+              "Protected research parcel",
+              "Onsite research staff"
+            ],
+            "stewardship_layers": [
+              "external_governance_protection",
+              "operational_capacity"
+            ],
+            "routes": [
+              {
+                "route_id": "ntc1-r1-disposal",
+                "materiality": "material",
+                "route_to_loss": "Disposal or conveyance of the research site parcel",
+                "protection_in_effect": "Statutory bar prohibiting sale or conveyance of the research tract without an Act of Congress.",
+                "rating": "Level 5A",
+                "reversal_and_enforcement": "Requires congressional enactment to repeal; courts can enjoin ultra vires conveyance.",
+                "timing_comparison": "Statutory bar deters and blocks title transfer prior to irreversible conveyance.",
+                "execution": {
+                  "execution_applicable": false,
+                  "status": "not_applicable",
+                  "inapplicable_reason": "Self-executing statutory prohibition on land conveyance with no recurring operational routine."
+                },
+                "expiry_or_next_decision": "Permanent statute; no scheduled sunset.",
+                "evidence_basis": "normative_fixture",
+                "evidence_anchor": "fixture:ntc-01-statute-and-staffing"
+              },
+              {
+                "route_id": "ntc1-r2-staffing",
+                "materiality": "material",
+                "route_to_loss": "Withdrawal or reassignment of onsite research staff",
+                "protection_in_effect": "None; evidence establishes no statute, directive, or agreement covers staffing levels.",
+                "rating": "Unprotected",
+                "reversal_and_enforcement": "Agency management can reassign billets unilaterally with no external restraint.",
+                "timing_comparison": "No restraint acts prior to staff departure and interruption of measurements.",
+                "execution": {
+                  "execution_applicable": false,
+                  "status": "not_applicable",
+                  "inapplicable_reason": "No operative staffing protection exists to execute."
+                },
+                "expiry_or_next_decision": "Next staffing allocation cycle.",
+                "evidence_basis": "normative_fixture",
+                "evidence_anchor": "fixture:ntc-01-statute-and-staffing"
+              }
+            ],
+            "excluded_routes": [
+              {
+                "route_to_loss": "Closure of visitor parking lot on site perimeter",
+                "exclusion_basis": "Closure of public visitor parking would not impair scientific access, equipment, or research measurements."
+              }
+            ],
+            "pending_items": [],
+            "rescore_triggers": [
+              {
+                "trigger_type": "clock_change",
+                "condition": "Adoption of an internal staffing floor or cooperative research staffing agreement."
+              }
+            ],
+            "summary": {
+              "summary_status": "reported",
+              "overall_rating": "Unprotected",
+              "profile_accompanies_summary": true,
+              "derivation_note": "Weakest material route across [Level 5A, Unprotected] is Unprotected."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "normative_number": "2",
+      "title": "Coverage via incorporated schedule rated by demonstrated reversal friction",
+      "situation": "A program charter covers a function through an incorporated schedule. Amending the charter takes a board vote recorded in minutes.",
+      "required_reading": "The function is covered. Rate the charter by its demonstrated reversal friction: Level 3, because reversal takes a deliberate, recorded decision. Incorporation does not by itself raise the rating.",
+      "executable_checks": [
+        "Schema validation enforcing execution_applicable: true on Level 3 route",
+        "Independent summary derivation from [Level 3] -> reported Level 3"
+      ],
+      "reviewer_judgment_elements": [
+        "Confirming the schedule is validly incorporated into the charter",
+        "Evaluating that a recorded board vote without an external pre-loss enforcement gate demonstrates Level 3 friction rather than Level 4"
+      ],
+      "snapshots": [
+        {
+          "snapshot_id": "ntc-02-base",
+          "expected_derived_summary": {
+            "summary_status": "reported",
+            "overall_rating": "Level 3"
+          },
+          "record": {
+            "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/commitment-durability-v1.schema.json",
+            "instrument_edition": "1.0 Draft",
+            "case_label": "Normative Test Case 2",
+            "assessment_date": "2026-11-26",
+            "assessment_period": {
+              "start_date": "2026-11-26",
+              "end_date": "2027-11-26",
+              "rationale": "Annual board governance cycle."
+            },
+            "actor": "Governing Board of Research Consortium",
+            "capability": "Maintain shared cross-partner calibration reference service listed in Charter Schedule B.",
+            "material_impairment_threshold": "Termination or defunding of the calibration reference service.",
+            "interdependencies": [
+              "Program Charter and incorporated Schedule B",
+              "Assigned calibration staff"
+            ],
+            "stewardship_layers": [
+              "internal_governance_design"
+            ],
+            "routes": [
+              {
+                "route_id": "ntc2-r1-charter-amendment",
+                "materiality": "material",
+                "route_to_loss": "Elimination of the calibration reference service by amending Charter Schedule B",
+                "protection_in_effect": "Program Charter in effect incorporating Schedule B; assigns staff duties and requires a formal board vote recorded in official minutes to amend.",
+                "rating": "Level 3",
+                "reversal_and_enforcement": "Board can amend Schedule B by majority vote recorded in minutes; creates a discoverable administrative record without an external pre-loss veto.",
+                "timing_comparison": "Board agenda and recorded vote occur prior to discontinuing the service.",
+                "execution": {
+                  "execution_applicable": true,
+                  "status": "verified",
+                  "steward": "Consortium Secretariat",
+                  "evidence": "Published Program Charter v2.4 with Schedule B and FY2026 staffing assignment roster.",
+                  "readiness_deadline": "2026-11-26"
+                },
+                "expiry_or_next_decision": "Next quarterly board meeting.",
+                "evidence_basis": "normative_fixture",
+                "evidence_anchor": "fixture:ntc-02-charter-schedule"
+              }
+            ],
+            "excluded_routes": [],
+            "pending_items": [],
+            "rescore_triggers": [
+              {
+                "trigger_type": "principal_or_sponsor_departure",
+                "condition": "Turnover of board chair or sponsoring institutional members."
+              }
+            ],
+            "summary": {
+              "summary_status": "reported",
+              "overall_rating": "Level 3",
+              "profile_accompanies_summary": true,
+              "derivation_note": "Single material route rated Level 3."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "normative_number": "3",
+      "title": "Pending bill and enacted future-effective statute carry zero current weight",
+      "situation": "A bill that would protect the capability sits in committee. A second, enacted statute that would protect it takes effect after the assessment date, and no other protection is currently in force.",
+      "required_reading": "Both carry zero weight as current protections. Track the bill by stage, record the statute's future effective date separately in pending_items with current_weight 0, rate the currently unguarded route Unprotected as of the assessment date, and re-score on commencement.",
+      "executable_checks": [
+        "Schema validation enforcing current_weight: 0 on both pending_proposal and enacted_future_effective_date entries",
+        "Independent summary derivation confirming zero-weight items do not inflate an Unprotected route"
+      ],
+      "reviewer_judgment_elements": [
+        "Verifying statutory effective-date clause and absence of interim bridge restrictions"
+      ],
+      "snapshots": [
+        {
+          "snapshot_id": "ntc-03-base",
+          "expected_derived_summary": {
+            "summary_status": "reported",
+            "overall_rating": "Unprotected"
+          },
+          "record": {
+            "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/commitment-durability-v1.schema.json",
+            "instrument_edition": "1.0 Draft",
+            "case_label": "Normative Test Case 3",
+            "assessment_date": "2026-11-26",
+            "assessment_period": {
+              "start_date": "2026-11-26",
+              "end_date": "2027-06-30",
+              "rationale": "Covers interim window prior to and across statutory commencement on 2027-04-01."
+            },
+            "actor": "Operating Agency",
+            "capability": "Maintain public telemetry archive prior to statutory commencement.",
+            "material_impairment_threshold": "Decommission or purge of public telemetry archive.",
+            "interdependencies": [
+              "Archive hosting environment"
+            ],
+            "stewardship_layers": [
+              "external_governance_protection",
+              "custodial_integrity"
+            ],
+            "routes": [
+              {
+                "route_id": "ntc3-r1-interim-purge",
+                "materiality": "material",
+                "route_to_loss": "Administrative decommission of telemetry archive prior to 2027-04-01",
+                "protection_in_effect": "None currently in force as of 2026-11-26 (committee bill and future-effective statute carry zero current weight).",
+                "rating": "Unprotected",
+                "reversal_and_enforcement": "Agency leadership can decommission archive immediately without violating any instrument currently in effect.",
+                "timing_comparison": "Archive deletion can complete in days, months ahead of 2027-04-01 statutory commencement.",
+                "execution": {
+                  "execution_applicable": false,
+                  "status": "not_applicable",
+                  "inapplicable_reason": "No operative protection is in force prior to 2027-04-01."
+                },
+                "expiry_or_next_decision": "Re-score on 2027-04-01 when enacted statute enters into force.",
+                "evidence_basis": "normative_fixture",
+                "evidence_anchor": "fixture:ntc-03-pending-and-future-statute"
+              }
+            ],
+            "excluded_routes": [],
+            "pending_items": [
+              {
+                "instrument": "Telemetry Preservation Bill",
+                "category": "pending_proposal",
+                "stage_or_effective_date": "In legislative committee",
+                "current_weight": 0,
+                "rescore_on_commencement": true,
+                "source_locator": "fixture:ntc-03-committee-bill"
+              },
+              {
+                "instrument": "Open Observation Act Section 12",
+                "category": "enacted_future_effective_date",
+                "stage_or_effective_date": "Enacted; effective 2027-04-01",
+                "current_weight": 0,
+                "rescore_on_commencement": true,
+                "source_locator": "fixture:ntc-03-future-statute"
+              }
+            ],
+            "rescore_triggers": [
+              {
+                "trigger_type": "scheduled_expiry",
+                "condition": "Commencement of Open Observation Act Section 12 on 2027-04-01."
+              }
+            ],
+            "summary": {
+              "summary_status": "reported",
+              "overall_rating": "Unprotected",
+              "profile_accompanies_summary": true,
+              "derivation_note": "Zero-weight pending and future-effective items do not alter current Unprotected route rating."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "normative_number": "4",
+      "title": "Execution status (Unverified then Failed) stays independent of Level 5A commitment rating",
+      "situation": "A sampling obligation is binding under a funding restriction. Staffing for the June 1 collection date has not been confirmed.",
+      "required_reading": "Level 5A, continuing. Before June 1, execution Unverified, with June 1 as the readiness deadline. After June 1, if the collection was missed, execution Failed. The Level 5A rating does not change.",
+      "executable_checks": [
+        "Schema validation of pre-deadline (execution unverified) and post-deadline (execution failed) snapshots",
+        "Independent summary derivation confirming both snapshots remain Level 5 while preserving execution status"
+      ],
+      "reviewer_judgment_elements": [
+        "Confirming funding restriction imposes a material, non-waivable legal/financial consequence",
+        "Determining whether missed June 1 collection constitutes operational execution failure"
+      ],
+      "snapshots": [
+        {
+          "snapshot_id": "ntc-04-pre-june-1",
+          "expected_derived_summary": {
+            "summary_status": "reported",
+            "overall_rating": "Level 5"
+          },
+          "record": {
+            "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/commitment-durability-v1.schema.json",
+            "instrument_edition": "1.0 Draft",
+            "case_label": "Normative Test Case 4 (Pre-June 1 Reading)",
+            "assessment_date": "2027-05-01",
+            "assessment_period": {
+              "start_date": "2027-05-01",
+              "end_date": "2027-09-30",
+              "rationale": "Covers mandatory June 1 annual field-collection window through fiscal year end."
+            },
+            "actor": "Grantee Monitoring Institution",
+            "capability": "Complete annual June 1 benchmark water-quality collection.",
+            "material_impairment_threshold": "Missing the annual June 1 synoptic sample window.",
+            "interdependencies": [
+              "Appropriations rider / grant clawback restriction",
+              "Field sampling crew"
+            ],
+            "stewardship_layers": [
+              "external_governance_protection",
+              "operational_capacity"
+            ],
+            "routes": [
+              {
+                "route_id": "ntc4-r1-sampling-obligation",
+                "materiality": "material",
+                "route_to_loss": "Skipping or cancelling the mandatory June 1 synoptic collection",
+                "protection_in_effect": "Binding statutory funding restriction triggering mandatory grant clawback if annual collection is abandoned.",
+                "rating": "Level 5A",
+                "reversal_and_enforcement": "Grantee cannot waive statutory funding condition; grantor inspector general enforces clawback.",
+                "timing_comparison": "Known mandatory clawback deters deliberate cancellation ahead of the 2027-06-01 sampling window.",
+                "execution": {
+                  "execution_applicable": true,
+                  "status": "unverified",
+                  "steward": "Field Operations Lead",
+                  "evidence": "unknown (field crew roster for 2027-06-01 not yet confirmed as of 2027-05-01)",
+                  "readiness_deadline": "2027-06-01"
+                },
+                "expiry_or_next_decision": "Readiness deadline 2027-06-01; fiscal year expiry 2027-09-30.",
+                "evidence_basis": "normative_fixture",
+                "evidence_anchor": "fixture:ntc-04-funding-restriction-pre"
+              }
+            ],
+            "excluded_routes": [],
+            "pending_items": [],
+            "rescore_triggers": [
+              {
+                "trigger_type": "scheduled_expiry",
+                "condition": "Fiscal-year funding restriction renewal on 2027-09-30."
+              }
+            ],
+            "summary": {
+              "summary_status": "reported",
+              "overall_rating": "Level 5",
+              "profile_accompanies_summary": true,
+              "derivation_note": "Level 5A summarizes as Level 5; execution Unverified is reported alongside without lowering the instrument rating."
+            }
+          }
+        },
+        {
+          "snapshot_id": "ntc-04-post-june-1-missed",
+          "expected_derived_summary": {
+            "summary_status": "reported",
+            "overall_rating": "Level 5"
+          },
+          "record": {
+            "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/commitment-durability-v1.schema.json",
+            "instrument_edition": "1.0 Draft",
+            "case_label": "Normative Test Case 4 (Post-June 1 Missed Collection Reading)",
+            "assessment_date": "2027-06-05",
+            "assessment_period": {
+              "start_date": "2027-05-01",
+              "end_date": "2027-09-30",
+              "rationale": "Covers mandatory June 1 annual field-collection window through fiscal year end."
+            },
+            "actor": "Grantee Monitoring Institution",
+            "capability": "Complete annual benchmark water-quality collection under continuing funding restriction.",
+            "material_impairment_threshold": "Missing the annual June 1 synoptic sample window.",
+            "interdependencies": [
+              "Appropriations rider / grant clawback restriction",
+              "Field sampling crew"
+            ],
+            "stewardship_layers": [
+              "external_governance_protection",
+              "operational_capacity"
+            ],
+            "routes": [
+              {
+                "route_id": "ntc4-r1-sampling-obligation",
+                "materiality": "material",
+                "route_to_loss": "Abandoning the continuing sampling obligation governed by the funding restriction",
+                "protection_in_effect": "Binding statutory funding restriction remains in force.",
+                "rating": "Level 5A",
+                "reversal_and_enforcement": "Grantee cannot waive statutory funding condition; grantor enforces clawback remedies.",
+                "timing_comparison": "Continuing restriction remains binding on the program.",
+                "execution": {
+                  "execution_applicable": true,
+                  "status": "failed",
+                  "steward": "Field Operations Lead",
+                  "evidence": "Field log 2027-06-02 confirming no crew deployed during the 2027-06-01 synoptic window.",
+                  "readiness_deadline": "2027-06-01"
+                },
+                "expiry_or_next_decision": "Grantor compliance review; fiscal year expiry 2027-09-30.",
+                "evidence_basis": "normative_fixture",
+                "evidence_anchor": "fixture:ntc-04-funding-restriction-post"
+              }
+            ],
+            "excluded_routes": [],
+            "pending_items": [],
+            "rescore_triggers": [
+              {
+                "trigger_type": "scheduled_expiry",
+                "condition": "Fiscal-year funding restriction renewal on 2027-09-30."
+              }
+            ],
+            "summary": {
+              "summary_status": "reported",
+              "overall_rating": "Level 5",
+              "profile_accompanies_summary": true,
+              "derivation_note": "Continuing binding restriction stays Level 5A (summary Level 5) while execution is recorded as Failed."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "normative_number": "5a",
+      "title": "Binding order arriving after irreversible loss is later relief, not prevention",
+      "situation": "A binding order arrives after the covered loss has already become irreversible.",
+      "required_reading": "Unprotected for that deadline. Report the order and its scope separately as later relief; if its restraint can be classified independently, report that class in the evidence/later-relief note.",
+      "executable_checks": [
+        "Schema validation of Unprotected route carrying structured later_relief_note",
+        "Independent summary derivation -> reported Unprotected"
+      ],
+      "reviewer_judgment_elements": [
+        "Determining the exact timestamp at which physical or data loss became irreversible relative to order issuance"
+      ],
+      "snapshots": [
+        {
+          "snapshot_id": "ntc-05a-base",
+          "expected_derived_summary": {
+            "summary_status": "reported",
+            "overall_rating": "Unprotected"
+          },
+          "record": {
+            "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/commitment-durability-v1.schema.json",
+            "instrument_edition": "1.0 Draft",
+            "case_label": "Normative Test Case 5a",
+            "assessment_date": "2026-11-26",
+            "assessment_period": {
+              "start_date": "2026-11-01",
+              "end_date": "2026-12-31",
+              "rationale": "Covers November 10 specimen disposal deadline and November 18 remedial court order."
+            },
+            "actor": "Custodial Agency",
+            "capability": "Preserve irreplaceable permafrost core collection through November 10 disposal deadline.",
+            "material_impairment_threshold": "Thawing or disposal of permafrost cores.",
+            "interdependencies": [
+              "Sub-zero storage vault",
+              "Timely judicial restraint"
+            ],
+            "stewardship_layers": [
+              "custodial_integrity",
+              "external_governance_protection"
+            ],
+            "routes": [
+              {
+                "route_id": "ntc5a-r1-nov10-disposal",
+                "materiality": "material",
+                "route_to_loss": "Disposal of permafrost core collection on the November 10 deadline",
+                "protection_in_effect": "None in force prior to irreversible thawing on 2026-11-10.",
+                "rating": "Unprotected",
+                "reversal_and_enforcement": "No restraint bound the agency prior to 2026-11-10.",
+                "timing_comparison": "Irreversible core thaw completed 2026-11-10; binding court order arrived 2026-11-18 (eight days after irreversible loss).",
+                "later_relief_note": "Later relief: Remedial court order issued 2026-11-18 barring disposal of surviving metadata logs and requiring accounting; independently classified as Level 5A prospective restraint for surviving records only.",
+                "execution": {
+                  "execution_applicable": false,
+                  "status": "not_applicable",
+                  "inapplicable_reason": "No timely protection applied to the November 10 core-preservation deadline."
+                },
+                "expiry_or_next_decision": "Remedial compliance filing on surviving metadata logs.",
+                "evidence_basis": "normative_fixture",
+                "evidence_anchor": "fixture:ntc-05a-post-loss-order"
+              }
+            ],
+            "excluded_routes": [],
+            "pending_items": [],
+            "rescore_triggers": [
+              {
+                "trigger_type": "scheduled_expiry",
+                "condition": "Expiration or modification of the November 18 prospective metadata order."
+              }
+            ],
+            "summary": {
+              "summary_status": "reported",
+              "overall_rating": "Unprotected",
+              "profile_accompanies_summary": true,
+              "derivation_note": "Order arriving after irreversible loss is recorded as later relief and not credited as timely prevention."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "normative_number": "5b",
+      "title": "Order carving out completed pre-cutoff losses while restraining prospective losses",
+      "situation": "An order expressly leaves in place losses completed before a stated date while barring subsequent losses on the same route.",
+      "required_reading": "Record pre-cutoff completed losses as outside the restraint's time boundary (Unprotected for that completed deadline), and rate prospective losses on the route after the cutoff date by the order (Level 5A).",
+      "executable_checks": [
+        "Schema validation of separate deadline-scoped route entries for pre-cutoff vs prospective actions",
+        "Independent summary derivation for prospective assessment period -> Level 5 (or Unprotected when completed pre-cutoff deadline is included as a material deadline)"
+      ],
+      "reviewer_judgment_elements": [
+        "Parsing judicial carve-out language (such as Paragraph 7 completed-moves exceptions) to separate completed transfers from prospective reassignments"
+      ],
+      "snapshots": [
+        {
+          "snapshot_id": "ntc-05b-prospective-vs-carveout",
+          "expected_derived_summary": {
+            "summary_status": "reported",
+            "overall_rating": "Unprotected"
+          },
+          "record": {
+            "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/commitment-durability-v1.schema.json",
+            "instrument_edition": "1.0 Draft",
+            "case_label": "Normative Test Case 5b",
+            "assessment_date": "2026-11-26",
+            "assessment_period": {
+              "start_date": "2026-10-01",
+              "end_date": "2026-12-31",
+              "rationale": "Spans pre-October-13 completed reassignments and post-October-13 prospective reassignments."
+            },
+            "actor": "Reorganizing Agency",
+            "capability": "Retain full five-person laboratory cohort across pre-October-13 and post-October-13 windows.",
+            "material_impairment_threshold": "Permanent loss of any cohort specialist.",
+            "interdependencies": [
+              "Judicial stay order with October 13 cutoff carve-out"
+            ],
+            "stewardship_layers": [
+              "external_governance_protection",
+              "operational_capacity"
+            ],
+            "routes": [
+              {
+                "route_id": "ntc5b-r1-pre-cutoff-moves",
+                "materiality": "material",
+                "route_to_loss": "Personnel reassignments completed prior to October 13 cutoff date",
+                "protection_in_effect": "None; October 13 stay order expressly leaves reassignments completed before October 13 in place.",
+                "rating": "Unprotected",
+                "reversal_and_enforcement": "Expressly outside the stay order's operative time boundary.",
+                "timing_comparison": "Moves completed before October 13 are unrestrained by the prospective stay.",
+                "execution": {
+                  "execution_applicable": false,
+                  "status": "not_applicable",
+                  "inapplicable_reason": "Carved out of judicial stay coverage."
+                },
+                "expiry_or_next_decision": "Final merits adjudication.",
+                "evidence_basis": "normative_fixture",
+                "evidence_anchor": "fixture:ntc-05b-carveout-order"
+              },
+              {
+                "route_id": "ntc5b-r2-post-cutoff-moves",
+                "materiality": "material",
+                "route_to_loss": "Prospective personnel reassignments scheduled after October 13 while stay remains in force",
+                "protection_in_effect": "Active federal court stay barring new covered reassignments after October 13.",
+                "rating": "Level 5A",
+                "reversal_and_enforcement": "Agency cannot execute new covered moves without court modification; enforceable by contempt.",
+                "timing_comparison": "Stay is already in force ahead of prospective move dates.",
+                "execution": {
+                  "execution_applicable": true,
+                  "status": "verified",
+                  "steward": "Agency HR Compliance Counsel",
+                  "evidence": "Published compliance hold notice halting post-October-13 transfer orders.",
+                  "readiness_deadline": "2026-10-14"
+                },
+                "expiry_or_next_decision": "Stay sunset or appellate ruling.",
+                "evidence_basis": "normative_fixture",
+                "evidence_anchor": "fixture:ntc-05b-carveout-order"
+              }
+            ],
+            "excluded_routes": [],
+            "pending_items": [],
+            "rescore_triggers": [
+              {
+                "trigger_type": "scheduled_expiry",
+                "condition": "Stay expiration or modification on appeal."
+              }
+            ],
+            "summary": {
+              "summary_status": "reported",
+              "overall_rating": "Unprotected",
+              "profile_accompanies_summary": true,
+              "derivation_note": "Pre-cutoff carved-out deadline is Unprotected while prospective post-cutoff deadline is Level 5A; full profile shows both boundaries."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "normative_number": "6",
+      "title": "Per-route timing race under a single binding order (72-hour vs 24-hour loss with 48-hour earliest intervention)",
+      "situation": "A binding order covers two routes. Forty-eight hours is stipulated as the earliest effective intervention to stop either action, and no earlier personal, reputational, or financial deterrent applies to the 24-hour action. Route A, a data deletion, becomes irreversible in 72 hours. Route B, a server decommission, becomes irreversible in 24 hours.",
+      "required_reading": "Route A Level 5A (48-hour intervention stops 72-hour deletion before irreversibility). Route B Unprotected for its 24-hour deadline because 48 hours is the earliest effective intervention and no earlier deterrent applies, with the order reported separately as later relief. Summary Unprotected.",
+      "executable_checks": [
+        "Schema validation of Route A (Level 5A) and Route B (Unprotected with later_relief_note)",
+        "Independent summary derivation from [Level 5A, Unprotected] -> reported Unprotected"
+      ],
+      "reviewer_judgment_elements": [
+        "Measuring real emergency-motion / enforcement turnaround (48h) against physical decommission irreversibility (24h) and verifying absence of pre-loss deterrence"
+      ],
+      "snapshots": [
+        {
+          "snapshot_id": "ntc-06-base",
+          "expected_derived_summary": {
+            "summary_status": "reported",
+            "overall_rating": "Unprotected"
+          },
+          "record": {
+            "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/commitment-durability-v1.schema.json",
+            "instrument_edition": "1.0 Draft",
+            "case_label": "Normative Test Case 6",
+            "assessment_date": "2026-11-26",
+            "assessment_period": {
+              "start_date": "2026-11-26",
+              "end_date": "2026-12-05",
+              "rationale": "Immediate operational shutdown notice window."
+            },
+            "actor": "Infrastructure Operator",
+            "capability": "Preserve live scientific dataset and bare-metal compute cluster.",
+            "material_impairment_threshold": "Irreversible purge of dataset or irreversible physical server decommission.",
+            "interdependencies": [
+              "Archive storage array (72-hour purge delay)",
+              "Compute servers (24-hour physical wipe and decommission)"
+            ],
+            "stewardship_layers": [
+              "custodial_integrity",
+              "operational_capacity",
+              "external_governance_protection"
+            ],
+            "routes": [
+              {
+                "route_id": "ntc6-route-a-deletion-72h",
+                "materiality": "material",
+                "route_to_loss": "Route A: Automated archive data deletion becoming irreversible in 72 hours",
+                "protection_in_effect": "Binding preservation order covering both data and servers, enforceable within 48 hours.",
+                "rating": "Level 5A",
+                "reversal_and_enforcement": "Court enforces preservation order within 48 hours; operator cannot waive judicial order.",
+                "timing_comparison": "Earliest effective intervention (48 hours) completes ahead of irreversible data purge (72 hours).",
+                "execution": {
+                  "execution_applicable": true,
+                  "status": "verified",
+                  "steward": "Legal Preservation Officer",
+                  "evidence": "72-hour immutable snapshot quarantine timer confirmed active.",
+                  "readiness_deadline": "2026-11-26"
+                },
+                "expiry_or_next_decision": "Duration of preservation order.",
+                "evidence_basis": "normative_fixture",
+                "evidence_anchor": "fixture:ntc-06-48h-order-vs-72h-24h"
+              },
+              {
+                "route_id": "ntc6-route-b-decommission-24h",
+                "materiality": "material",
+                "route_to_loss": "Route B: Physical server wipe and decommission becoming irreversible in 24 hours",
+                "protection_in_effect": "Binding preservation order nominally covers servers, but 48 hours is the earliest effective intervention and no earlier pre-loss deterrent applies.",
+                "rating": "Unprotected",
+                "reversal_and_enforcement": "Contractor wipe script executes at 24 hours before 48-hour enforcement can reach the floor; stipulated zero pre-loss deterrent on contractor.",
+                "timing_comparison": "Irreversible server loss occurs at 24 hours, outrunning the earliest effective intervention at 48 hours.",
+                "later_relief_note": "Later relief: Binding order (Level 5A authority) supports post-loss sanctions or replacement remedies after 48 hours, but cannot prevent the 24-hour wipe.",
+                "execution": {
+                  "execution_applicable": false,
+                  "status": "not_applicable",
+                  "inapplicable_reason": "No timely preventive control can intervene within the 24-hour window."
+                },
+                "expiry_or_next_decision": "Immediate 24-hour decommission clock.",
+                "evidence_basis": "normative_fixture",
+                "evidence_anchor": "fixture:ntc-06-48h-order-vs-72h-24h"
+              }
+            ],
+            "excluded_routes": [],
+            "pending_items": [],
+            "rescore_triggers": [
+              {
+                "trigger_type": "clock_change",
+                "condition": "Deployment of an immediate administrative kill-switch halting contractor wipes inside 24 hours."
+              }
+            ],
+            "summary": {
+              "summary_status": "reported",
+              "overall_rating": "Unprotected",
+              "profile_accompanies_summary": true,
+              "derivation_note": "Route A is Level 5A and Route B is Unprotected; summary reports weakest material route Unprotected."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "normative_number": "7",
+      "title": "Private contract term with nominal service credit and unilateral routine-notice amendment rates Level 1",
+      "situation": "A private term carries a nominal, exclusive service credit and can be rewritten by the provider on routine notice.",
+      "required_reading": "Not Level 5A (nominal credit + unilateral amendment fail shared Level 5 test) and not Level 2 (private term carries no observable public reputational cost before loss). Rated Level 1, the friction it demonstrates.",
+      "executable_checks": [
+        "Schema validation of Level 1 route",
+        "Independent summary derivation -> reported Level 1"
+      ],
+      "reviewer_judgment_elements": [
+        "Assessing that the service credit is nominal/exclusive and that private notice creates no public pre-loss reputational deterrent"
+      ],
+      "snapshots": [
+        {
+          "snapshot_id": "ntc-07-base",
+          "expected_derived_summary": {
+            "summary_status": "reported",
+            "overall_rating": "Level 1"
+          },
+          "record": {
+            "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/commitment-durability-v1.schema.json",
+            "instrument_edition": "1.0 Draft",
+            "case_label": "Normative Test Case 7",
+            "assessment_date": "2026-11-26",
+            "assessment_period": {
+              "start_date": "2026-11-26",
+              "end_date": "2027-11-26",
+              "rationale": "Annual commercial subscription period."
+            },
+            "actor": "SaaS Data Platform Provider",
+            "capability": "Preserve dedicated API export throughput for customer archival backups.",
+            "material_impairment_threshold": "Throttling or removal of bulk export endpoint.",
+            "interdependencies": [
+              "Private SaaS subscription schedule"
+            ],
+            "stewardship_layers": [
+              "custodial_integrity"
+            ],
+            "routes": [
+              {
+                "route_id": "ntc7-r1-routine-amendment",
+                "materiality": "material",
+                "route_to_loss": "Provider rewrites API export SLA on routine email notice or breaches subject only to a 5 percent monthly fee credit",
+                "protection_in_effect": "Private subscription schedule carrying an exclusive nominal 5 percent credit and unilateral provider amendment right on 15 days' private notice.",
+                "rating": "Level 1",
+                "reversal_and_enforcement": "Provider can amend term unilaterally at minimal cost; private notice creates no external public audience cost.",
+                "timing_comparison": "Provider can withdraw the commitment ahead of customer archive migration.",
+                "execution": {
+                  "execution_applicable": true,
+                  "status": "unverified",
+                  "steward": "Customer Platform Admin",
+                  "evidence": "unknown",
+                  "readiness_deadline": "unknown"
+                },
+                "expiry_or_next_decision": "Next routine provider terms update.",
+                "evidence_basis": "normative_fixture",
+                "evidence_anchor": "fixture:ntc-07-nominal-credit-private-term"
+              }
+            ],
+            "excluded_routes": [],
+            "pending_items": [],
+            "rescore_triggers": [
+              {
+                "trigger_type": "scheduled_expiry",
+                "condition": "Annual subscription renewal."
+              }
+            ],
+            "summary": {
+              "summary_status": "reported",
+              "overall_rating": "Level 1",
+              "profile_accompanies_summary": true,
+              "derivation_note": "Single material route rated Level 1."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "normative_number": "8",
+      "title": "Unprotected floor overrides Unscored routes without hiding them",
+      "situation": "One material route is Unprotected; two other material routes are Unscored.",
+      "required_reading": "Summary Unprotected; the two Unscored routes stay visible in the route profile and do not cause the summary to be withheld because resolving them cannot lower the summary below Unprotected.",
+      "executable_checks": [
+        "Schema validation preserving all three routes in routes array",
+        "Independent summary derivation from [Unprotected, Unscored, Unscored] -> reported Unprotected (testing Unprotected floor rule)"
+      ],
+      "reviewer_judgment_elements": [
+        "Confirming the Unprotected route is genuinely material and lacks operative coverage"
+      ],
+      "snapshots": [
+        {
+          "snapshot_id": "ntc-08-base",
+          "expected_derived_summary": {
+            "summary_status": "reported",
+            "overall_rating": "Unprotected"
+          },
+          "record": {
+            "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/commitment-durability-v1.schema.json",
+            "instrument_edition": "1.0 Draft",
+            "case_label": "Normative Test Case 8",
+            "assessment_date": "2026-11-26",
+            "assessment_period": {
+              "start_date": "2026-11-26",
+              "end_date": "2027-06-30",
+              "rationale": "Six-month transition window."
+            },
+            "actor": "Program Host Institution",
+            "capability": "Sustain continuous regional sensor network.",
+            "material_impairment_threshold": "Loss of telemetry backhaul, calibration lab, or field technicians.",
+            "interdependencies": [
+              "Telemetry backhaul contract",
+              "Calibration lab",
+              "Field technicians"
+            ],
+            "stewardship_layers": [
+              "operational_capacity",
+              "custodial_integrity"
+            ],
+            "routes": [
+              {
+                "route_id": "ntc8-r1-unprotected",
+                "materiality": "material",
+                "route_to_loss": "Termination of month-to-month cellular telemetry backhaul",
+                "protection_in_effect": "None; contract expired and operates on terminable-at-will billing.",
+                "rating": "Unprotected",
+                "reversal_and_enforcement": "Budget office can cancel backhaul immediately with zero contractual or procedural barrier.",
+                "timing_comparison": "Backhaul cutoff halts live sensor ingestion immediately.",
+                "execution": {
+                  "execution_applicable": false,
+                  "status": "not_applicable",
+                  "inapplicable_reason": "No operative protection exists on backhaul."
+                },
+                "expiry_or_next_decision": "Monthly billing cycle.",
+                "evidence_basis": "normative_fixture",
+                "evidence_anchor": "fixture:ntc-08-floor-rule"
+              },
+              {
+                "route_id": "ntc8-r2-unscored-a",
+                "materiality": "material",
+                "route_to_loss": "Closure of calibration laboratory",
+                "protection_in_effect": "Candidate host-university lease covenant (lease text not yet inspected).",
+                "rating": "Unscored",
+                "reversal_and_enforcement": "Unknown until university lease is reviewed.",
+                "timing_comparison": "Unknown.",
+                "execution": {
+                  "execution_applicable": false,
+                  "status": "not_applicable",
+                  "inapplicable_reason": "Candidate lease covenant not yet confirmed."
+                },
+                "expiry_or_next_decision": "Inspect university lease.",
+                "evidence_basis": "normative_fixture",
+                "evidence_anchor": "fixture:ntc-08-floor-rule"
+              },
+              {
+                "route_id": "ntc8-r3-unscored-b",
+                "materiality": "material",
+                "route_to_loss": "Reassignment of two field technicians",
+                "protection_in_effect": "Candidate cooperative agreement staffing clause (schedule missing).",
+                "rating": "Unscored",
+                "reversal_and_enforcement": "Unknown until staffing schedule is obtained.",
+                "timing_comparison": "Unknown.",
+                "execution": {
+                  "execution_applicable": false,
+                  "status": "not_applicable",
+                  "inapplicable_reason": "Candidate staffing schedule not yet confirmed."
+                },
+                "expiry_or_next_decision": "Obtain cooperative agreement schedule.",
+                "evidence_basis": "normative_fixture",
+                "evidence_anchor": "fixture:ntc-08-floor-rule"
+              }
+            ],
+            "excluded_routes": [],
+            "pending_items": [],
+            "rescore_triggers": [
+              {
+                "trigger_type": "clock_change",
+                "condition": "Execution of multi-year telemetry contract or inspection of unreviewed agreements."
+              }
+            ],
+            "summary": {
+              "summary_status": "reported",
+              "overall_rating": "Unprotected",
+              "profile_accompanies_summary": true,
+              "derivation_note": "Floor rule: one Unprotected material route fixes the lowest possible summary at Unprotected while keeping both Unscored routes visible."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "normative_number": "9",
+      "title": "Bilateral contract breach with immaterial three-month fee cap (Level 3) alongside 90-day subprocessor gate (Level 4)",
+      "situation": "A bilateral contract term the provider cannot amend on its own bars a data-repurposing breach route, caps general liability at three months of fees (stipulated to be immaterial to the provider during initial low-spend deployment relative to commercial gain), and requires a deliberate executive/engineering override that leaves a discoverable audit record creating internal compliance and legal friction. A second clause requires 90 days' advance written notice and a customer right to object and exit before data is transferred to a new subprocessor (exceeding the customer's 45-day migration time).",
+      "required_reading": "Breach route Level 3: the three-month fee cap is immaterial in this deployment context (failing the shared Level 5 financial materiality test), yet breaching a binding bilateral prohibition requires a deliberate override leaving a discoverable compliance record that creates practical administrative and operational friction above Level 1. Subprocessor transfer route Level 4. Summary Level 3.",
+      "executable_checks": [
+        "Schema validation enforcing execution_applicable: true on both Level 3 and Level 4 routes",
+        "Independent summary derivation from [Level 3, Level 4] -> reported Level 3"
+      ],
+      "reviewer_judgment_elements": [
+        "Evaluating contract spend vs provider economics to determine that the 3-month fee cap fails Level 5A materiality",
+        "Verifying that internal change-control and audit trails create genuine Level 3 administrative friction against deliberate breach"
+      ],
+      "snapshots": [
+        {
+          "snapshot_id": "ntc-09-base",
+          "expected_derived_summary": {
+            "summary_status": "reported",
+            "overall_rating": "Level 3"
+          },
+          "record": {
+            "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/commitment-durability-v1.schema.json",
+            "instrument_edition": "1.0 Draft",
+            "case_label": "Normative Test Case 9",
+            "assessment_date": "2026-11-26",
+            "assessment_period": {
+              "start_date": "2026-11-26",
+              "end_date": "2027-11-26",
+              "rationale": "First contract year."
+            },
+            "actor": "Enterprise Cloud Analytics Provider",
+            "capability": "Prevent unauthorized secondary analytics use and unvetted subprocessor transfers of customer records.",
+            "material_impairment_threshold": "Any unauthorized secondary analytics run or transfer to an unapproved subprocessor.",
+            "interdependencies": [
+              "Bilateral Master Services Agreement",
+              "Provider production change-control audit log",
+              "90-day subprocessor notice workflow"
+            ],
+            "stewardship_layers": [
+              "custodial_integrity",
+              "external_governance_protection"
+            ],
+            "routes": [
+              {
+                "route_id": "ntc9-r1-capped-breach",
+                "materiality": "material",
+                "route_to_loss": "Deliberate secondary analytics use of customer records in breach of bilateral MSA clause",
+                "protection_in_effect": "Bilateral non-amendable MSA prohibition subject to a three-month fee liability cap ($15,000 during initial ramp-up, stipulated immaterial to provider), backed by mandatory provider change-control logging that leaves a discoverable record of breach.",
+                "rating": "Level 3",
+                "reversal_and_enforcement": "Provider cannot amend clause unilaterally; although the $15,000 cap fails Level 5A deterrence, overriding production policy flags requires formal internal sign-off and creates a discoverable breach record carrying practical legal and compliance friction.",
+                "timing_comparison": "Internal policy-override friction acts prior to launching an unauthorized analytics job.",
+                "execution": {
+                  "execution_applicable": true,
+                  "status": "verified",
+                  "steward": "Customer Vendor Compliance Lead",
+                  "evidence": "Executed MSA Section 5.2 and SOC 2 change-management control description.",
+                  "readiness_deadline": "2026-11-26"
+                },
+                "expiry_or_next_decision": "Annual renewal on 2027-11-26.",
+                "evidence_basis": "normative_fixture",
+                "evidence_anchor": "fixture:ntc-09-immaterial-cap-vs-notice-gate"
+              },
+              {
+                "route_id": "ntc9-r2-subprocessor-gate",
+                "materiality": "material",
+                "route_to_loss": "Transfer of customer records to a new subprocessor",
+                "protection_in_effect": "Binding MSA clause requiring 90 days' advance written notice and customer right to object and terminate prior to data transfer.",
+                "rating": "Level 4",
+                "reversal_and_enforcement": "Provider must complete 90-day notice window before transfer; skipped notice is detectable and customer can require halt or exit ahead of transfer.",
+                "timing_comparison": "90-day notice window exceeds customer's stipulated 45-day exit and migration time.",
+                "execution": {
+                  "execution_applicable": true,
+                  "status": "verified",
+                  "steward": "Customer Procurement Risk Queue",
+                  "evidence": "Verified active subprocessor notice webhook subscription.",
+                  "readiness_deadline": "2026-11-26"
+                },
+                "expiry_or_next_decision": "Each subprocessor notice window.",
+                "evidence_basis": "normative_fixture",
+                "evidence_anchor": "fixture:ntc-09-immaterial-cap-vs-notice-gate"
+              }
+            ],
+            "excluded_routes": [],
+            "pending_items": [],
+            "rescore_triggers": [
+              {
+                "trigger_type": "entity_or_custody_transfer",
+                "condition": "Subprocessor addition notice or provider acquisition."
+              }
+            ],
+            "summary": {
+              "summary_status": "reported",
+              "overall_rating": "Level 3",
+              "profile_accompanies_summary": true,
+              "derivation_note": "Weakest material route across [Level 3, Level 4] is Level 3."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "normative_number": "10",
+      "title": "Operation-scoped Level 5B customer-held keys, Unscored plaintext withholding, and Level 5A/5B equivalence",
+      "situation": "Customer-held keys block decryption of archived ciphertext. Provider staff handle plaintext during authorized processing, and no reviewed instrument addresses that handling. Variations test (a) routine provider configuration bypass failing Level 5B, (b) confirmed absence of plaintext protection yielding Unprotected, and (c) verified Level 5A contractual restraint on plaintext yielding Level 5 summary equivalence across 5B and 5A.",
+      "required_reading": "Base case: archive decryption route Level 5B; plaintext handling route Unscored; summary withheld because resolving plaintext could lower Level 5. Variation A (provider config bypass): archive route drops below Level 5B to remaining demonstrated friction. Variation B (plaintext shown unguarded): plaintext route Unprotected and summary Unprotected. Variation C (plaintext covered by Level 5A): [Level 5B, Level 5A] summarizes as Level 5.",
+      "executable_checks": [
+        "Independent summary derivation on base case [Level 5B, Unscored] -> withheld",
+        "Independent summary derivation on Variation B [Level 5B, Unprotected] -> reported Unprotected",
+        "Independent summary derivation on Variation C [Level 5B, Level 5A] -> reported Level 5 (proving 5A/5B summary equivalence)"
+      ],
+      "reviewer_judgment_elements": [
+        "Inspecting KMS architecture to confirm provider cannot disable or bypass key checks via routine configuration"
+      ],
+      "snapshots": [
+        {
+          "snapshot_id": "ntc-10-base-withheld",
+          "expected_derived_summary": {
+            "summary_status": "withheld",
+            "overall_rating": null
+          },
+          "record": {
+            "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/commitment-durability-v1.schema.json",
+            "instrument_edition": "1.0 Draft",
+            "case_label": "Normative Test Case 10 (Base: 5B + Unscored -> Withheld)",
+            "assessment_date": "2026-11-26",
+            "assessment_period": {
+              "start_date": "2026-11-26",
+              "end_date": "2027-11-26",
+              "rationale": "Annual security review."
+            },
+            "actor": "Cloud Processing Provider",
+            "capability": "Prevent unauthorized provider access to archived customer ciphertext and active plaintext payloads.",
+            "material_impairment_threshold": "Unauthorized access to either archived records or live plaintext processing payloads.",
+            "interdependencies": [
+              "Customer-held HSM keys",
+              "Authorized processing worker runtime"
+            ],
+            "stewardship_layers": [
+              "custodial_integrity"
+            ],
+            "routes": [
+              {
+                "route_id": "ntc10-r1-archive-ciphertext",
+                "materiality": "material",
+                "route_to_loss": "Decryption of archived ciphertext at rest without customer authorization",
+                "protection_in_effect": "Customer-held encryption keys in customer HSM; provider cannot disable or bypass key check for archived ciphertext.",
+                "rating": "Level 5B",
+                "reversal_and_enforcement": "Customer exclusively controls HSM key grants; architectural separation blocks unilateral decryption.",
+                "timing_comparison": "Cryptographic boundary acts prior to decryption.",
+                "execution": {
+                  "execution_applicable": true,
+                  "status": "verified",
+                  "steward": "Customer IAM Lead",
+                  "evidence": "HSM key policy and successful revocation drill log.",
+                  "readiness_deadline": "2026-11-26"
+                },
+                "expiry_or_next_decision": "Annual key rotation.",
+                "evidence_basis": "normative_fixture",
+                "evidence_anchor": "fixture:ntc-10-cmk-and-plaintext"
+              },
+              {
+                "route_id": "ntc10-r2-plaintext-processing",
+                "materiality": "material",
+                "route_to_loss": "Provider staff inspection or logging of plaintext during authorized processing",
+                "protection_in_effect": "Unresolved; no reviewed contract schedule or technical attestation addresses live plaintext handling.",
+                "rating": "Unscored",
+                "reversal_and_enforcement": "Unknown until runtime controls and DPA are inspected.",
+                "timing_comparison": "Unknown.",
+                "execution": {
+                  "execution_applicable": true,
+                  "status": "unverified",
+                  "steward": "unknown",
+                  "evidence": "unknown",
+                  "readiness_deadline": "unknown"
+                },
+                "expiry_or_next_decision": "Inspect DPA and runtime logging architecture.",
+                "evidence_basis": "normative_fixture",
+                "evidence_anchor": "fixture:ntc-10-cmk-and-plaintext"
+              }
+            ],
+            "excluded_routes": [],
+            "pending_items": [],
+            "rescore_triggers": [
+              {
+                "trigger_type": "silent_upstream_drift",
+                "condition": "Changes to worker runtime telemetry or key-caching architecture."
+              }
+            ],
+            "summary": {
+              "summary_status": "withheld",
+              "overall_rating": null,
+              "withheld_reason": "Plaintext handling route is material and Unscored, which could lower the Level 5 ceiling once inspected.",
+              "profile_accompanies_summary": true,
+              "derivation_note": "Summary withheld because an Unscored material route coexists with Level 5B."
+            }
+          }
+        },
+        {
+          "snapshot_id": "ntc-10-var-plaintext-unprotected",
+          "expected_derived_summary": {
+            "summary_status": "reported",
+            "overall_rating": "Unprotected"
+          },
+          "record": {
+            "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/commitment-durability-v1.schema.json",
+            "instrument_edition": "1.0 Draft",
+            "case_label": "Normative Test Case 10 (Variation: Plaintext Confirmed Unguarded)",
+            "assessment_date": "2026-11-26",
+            "assessment_period": {
+              "start_date": "2026-11-26",
+              "end_date": "2027-11-26",
+              "rationale": "Annual security review."
+            },
+            "actor": "Cloud Processing Provider",
+            "capability": "Prevent unauthorized provider access to archived customer ciphertext and active plaintext payloads.",
+            "material_impairment_threshold": "Unauthorized access to either archived records or live plaintext processing payloads.",
+            "interdependencies": [
+              "Customer-held HSM keys",
+              "Authorized processing worker runtime"
+            ],
+            "stewardship_layers": [
+              "custodial_integrity"
+            ],
+            "routes": [
+              {
+                "route_id": "ntc10b-r1-archive-ciphertext",
+                "materiality": "material",
+                "route_to_loss": "Decryption of archived ciphertext at rest without customer authorization",
+                "protection_in_effect": "Customer-held encryption keys in customer HSM.",
+                "rating": "Level 5B",
+                "reversal_and_enforcement": "Customer exclusively controls HSM key grants.",
+                "timing_comparison": "Cryptographic boundary acts prior to decryption.",
+                "execution": {
+                  "execution_applicable": true,
+                  "status": "verified",
+                  "steward": "Customer IAM Lead",
+                  "evidence": "HSM key policy.",
+                  "readiness_deadline": "2026-11-26"
+                },
+                "expiry_or_next_decision": "Annual key rotation.",
+                "evidence_basis": "normative_fixture",
+                "evidence_anchor": "fixture:ntc-10-var-unprotected"
+              },
+              {
+                "route_id": "ntc10b-r2-plaintext-ungoverned",
+                "materiality": "material",
+                "route_to_loss": "Provider staff inspection or logging of plaintext during authorized processing",
+                "protection_in_effect": "None; contract expressly permits unrestricted diagnostic logging of live payloads.",
+                "rating": "Unprotected",
+                "reversal_and_enforcement": "Provider engineers can capture plaintext at will with zero restriction.",
+                "timing_comparison": "Capture occurs immediately during live processing.",
+                "execution": {
+                  "execution_applicable": false,
+                  "status": "not_applicable",
+                  "inapplicable_reason": "No restriction applies to live plaintext logging."
+                },
+                "expiry_or_next_decision": "Contract renegotiation.",
+                "evidence_basis": "normative_fixture",
+                "evidence_anchor": "fixture:ntc-10-var-unprotected"
+              }
+            ],
+            "excluded_routes": [],
+            "pending_items": [],
+            "rescore_triggers": [
+              {
+                "trigger_type": "clock_change",
+                "condition": "Execution of confidential-compute attestation and contractual logging bar."
+              }
+            ],
+            "summary": {
+              "summary_status": "reported",
+              "overall_rating": "Unprotected",
+              "profile_accompanies_summary": true,
+              "derivation_note": "Weakest material route across [Level 5B, Unprotected] is Unprotected."
+            }
+          }
+        },
+        {
+          "snapshot_id": "ntc-10-var-5a-5b-equivalence",
+          "expected_derived_summary": {
+            "summary_status": "reported",
+            "overall_rating": "Level 5"
+          },
+          "record": {
+            "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/commitment-durability-v1.schema.json",
+            "instrument_edition": "1.0 Draft",
+            "case_label": "Normative Test Case 10 (Variation: Level 5B + Level 5A Summary Equivalence)",
+            "assessment_date": "2026-11-26",
+            "assessment_period": {
+              "start_date": "2026-11-26",
+              "end_date": "2027-11-26",
+              "rationale": "Annual security review."
+            },
+            "actor": "Cloud Processing Provider",
+            "capability": "Prevent unauthorized provider access to archived customer ciphertext and active plaintext payloads.",
+            "material_impairment_threshold": "Unauthorized access to either archived records or live plaintext processing payloads.",
+            "interdependencies": [
+              "Customer-held HSM keys",
+              "Uncapped statutory/contractual confidentiality liability on live processing"
+            ],
+            "stewardship_layers": [
+              "custodial_integrity",
+              "external_governance_protection"
+            ],
+            "routes": [
+              {
+                "route_id": "ntc10c-r1-archive-ciphertext",
+                "materiality": "material",
+                "route_to_loss": "Decryption of archived ciphertext at rest without customer authorization",
+                "protection_in_effect": "Customer-held encryption keys in customer HSM.",
+                "rating": "Level 5B",
+                "reversal_and_enforcement": "Customer exclusively controls HSM key grants.",
+                "timing_comparison": "Cryptographic boundary acts prior to decryption.",
+                "execution": {
+                  "execution_applicable": true,
+                  "status": "verified",
+                  "steward": "Customer IAM Lead",
+                  "evidence": "HSM key policy.",
+                  "readiness_deadline": "2026-11-26"
+                },
+                "expiry_or_next_decision": "Annual key rotation.",
+                "evidence_basis": "normative_fixture",
+                "evidence_anchor": "fixture:ntc-10-var-5a-5b"
+              },
+              {
+                "route_id": "ntc10c-r2-plaintext-5a",
+                "materiality": "material",
+                "route_to_loss": "Unauthorized disclosure or retention of plaintext during processing",
+                "protection_in_effect": "Statutory penalty and uncapped bilateral indemnity against a solvent obligor barring unauthorized plaintext capture.",
+                "rating": "Level 5A",
+                "reversal_and_enforcement": "Provider cannot waive statutory or uncapped contractual liability; enforceable by regulator and customer.",
+                "timing_comparison": "Known material penalty deters unauthorized capture before processing.",
+                "execution": {
+                  "execution_applicable": true,
+                  "status": "verified",
+                  "steward": "Customer Security Architect",
+                  "evidence": "Independent audit report verifying ephemeral-only memory configuration.",
+                  "readiness_deadline": "2026-11-26"
+                },
+                "expiry_or_next_decision": "Annual renewal.",
+                "evidence_basis": "normative_fixture",
+                "evidence_anchor": "fixture:ntc-10-var-5a-5b"
+              }
+            ],
+            "excluded_routes": [],
+            "pending_items": [],
+            "rescore_triggers": [
+              {
+                "trigger_type": "silent_upstream_drift",
+                "condition": "Changes to runtime isolation architecture."
+              }
+            ],
+            "summary": {
+              "summary_status": "reported",
+              "overall_rating": "Level 5",
+              "profile_accompanies_summary": true,
+              "derivation_note": "Level 5B and Level 5A rank equally and summarize as Level 5."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "normative_number": "11",
+      "title": "Interim court order expiring February 15 vs scheduled March 1 relocation across January 10, February 20, and March 5 readings",
+      "situation": "A court order currently in force restrains relocations through February 15 unless extended. The agency has scheduled a relocation for March 1. Readings are taken on January 10, February 20 (after the order expired without extension), and March 5 (after the March 1 relocation completed).",
+      "required_reading": "January 10 reading: Any covered relocation attempted on or before February 15 is restrained at Level 5A (expiry February 15), whereas the scheduled March 1 relocation lies outside the order's stated February 15 expiration and is therefore Unprotected under instruments currently in force (summary Unprotected when the March 1 deadline is material to the period), with the prospect of a judicial extension recorded separately in pending_items at zero current weight. February 20 reading: order lapsed February 15 without extension and no other protection applies -> Unprotected for the March 1 deadline. March 5 reading: March 1 relocation completed and loss is irreversible -> Unprotected for that deadline, with any subsequent court order recorded separately as later relief. Each reading is valid only as of its assessment date.",
+      "executable_checks": [
+        "Schema validation of all three dated snapshots (2027-01-10, 2027-02-20, 2027-03-05)",
+        "Verification that prospect of order extension on 2027-01-10 carries current_weight: 0 in pending_items",
+        "Independent summary derivation confirming Unprotected across the scheduled March 1 deadline unless and until an extension enters into force"
+      ],
+      "reviewer_judgment_elements": [
+        "Comparing the order's stated expiration date (February 15) against the scheduled action deadline (March 1) rather than assuming a temporary stay will be extended"
+      ],
+      "snapshots": [
+        {
+          "snapshot_id": "ntc-11-jan-10",
+          "expected_derived_summary": {
+            "summary_status": "reported",
+            "overall_rating": "Unprotected"
+          },
+          "record": {
+            "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/commitment-durability-v1.schema.json",
+            "instrument_edition": "1.0 Draft",
+            "case_label": "Normative Test Case 11 (Reading 1: January 10)",
+            "assessment_date": "2027-01-10",
+            "assessment_period": {
+              "start_date": "2027-01-10",
+              "end_date": "2027-03-15",
+              "rationale": "Covers interim stay window through February 15 and the scheduled March 1 relocation date."
+            },
+            "actor": "Relocating Agency",
+            "capability": "Retain laboratory cohort in place across the scheduled March 1 relocation window.",
+            "material_impairment_threshold": "Execution of out-of-region laboratory relocation.",
+            "interdependencies": [
+              "Interim judicial stay expiring 2027-02-15"
+            ],
+            "stewardship_layers": [
+              "external_governance_protection",
+              "operational_capacity"
+            ],
+            "routes": [
+              {
+                "route_id": "ntc11-jan10-pre-feb15-move",
+                "materiality": "material",
+                "route_to_loss": "Accelerated relocation attempted on or before February 15 while interim court order is in force",
+                "protection_in_effect": "Active federal court order restraining covered relocations through 2027-02-15.",
+                "rating": "Level 5A",
+                "reversal_and_enforcement": "Court enforces interim order via contempt prior to 2027-02-15; agency cannot waive order.",
+                "timing_comparison": "Order is currently in effect ahead of any pre-February-15 move.",
+                "execution": {
+                  "execution_applicable": true,
+                  "status": "verified",
+                  "steward": "Agency Litigation Counsel",
+                  "evidence": "Entered court order and agency stay-compliance directive through 2027-02-15.",
+                  "readiness_deadline": "2027-01-10"
+                },
+                "expiry_or_next_decision": "Order expires 2027-02-15 unless extended by court.",
+                "evidence_basis": "normative_fixture",
+                "evidence_anchor": "fixture:ntc-11-jan10-reading"
+              },
+              {
+                "route_id": "ntc11-jan10-march1-scheduled-move",
+                "materiality": "material",
+                "route_to_loss": "Scheduled relocation on March 1 after the interim order's stated February 15 expiration",
+                "protection_in_effect": "None in force covering March 1; the existing order expires February 15 under its stated terms, and a possible extension carries zero current weight.",
+                "rating": "Unprotected",
+                "reversal_and_enforcement": "Absent a new judicial extension, agency is unrestrained after 2027-02-15 from executing the March 1 move.",
+                "timing_comparison": "Existing order's stated coverage ends 14 days before the scheduled March 1 loss.",
+                "execution": {
+                  "execution_applicable": false,
+                  "status": "not_applicable",
+                  "inapplicable_reason": "No operative restraint covers the March 1 deadline under instruments in force on January 10."
+                },
+                "expiry_or_next_decision": "Extension hearing prior to 2027-02-15; scheduled relocation 2027-03-01.",
+                "evidence_basis": "normative_fixture",
+                "evidence_anchor": "fixture:ntc-11-jan10-reading"
+              }
+            ],
+            "excluded_routes": [],
+            "pending_items": [
+              {
+                "instrument": "Plaintiffs' anticipated motion to extend interim stay beyond February 15",
+                "category": "pending_proposal",
+                "stage_or_effective_date": "Motion briefing pending; not granted as of 2027-01-10",
+                "current_weight": 0,
+                "rescore_on_commencement": true,
+                "source_locator": "fixture:ntc-11-extension-motion"
+              }
+            ],
+            "rescore_triggers": [
+              {
+                "trigger_type": "scheduled_expiry",
+                "condition": "February 15 stay expiration or judicial ruling extending stay across March 1."
+              }
+            ],
+            "summary": {
+              "summary_status": "reported",
+              "overall_rating": "Unprotected",
+              "profile_accompanies_summary": true,
+              "derivation_note": "As of January 10, pre-February-15 moves are restrained at Level 5A, but the scheduled March 1 relocation lacks operative coverage under the order's stated terms (Unprotected)."
+            }
+          }
+        },
+        {
+          "snapshot_id": "ntc-11-feb-20",
+          "expected_derived_summary": {
+            "summary_status": "reported",
+            "overall_rating": "Unprotected"
+          },
+          "record": {
+            "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/commitment-durability-v1.schema.json",
+            "instrument_edition": "1.0 Draft",
+            "case_label": "Normative Test Case 11 (Reading 2: February 20)",
+            "assessment_date": "2027-02-20",
+            "assessment_period": {
+              "start_date": "2027-02-20",
+              "end_date": "2027-03-15",
+              "rationale": "Post-expiry window ahead of March 1 relocation."
+            },
+            "actor": "Relocating Agency",
+            "capability": "Retain laboratory cohort ahead of March 1 relocation.",
+            "material_impairment_threshold": "Execution of March 1 relocation.",
+            "interdependencies": [
+              "Judicial or statutory bar (none active)"
+            ],
+            "stewardship_layers": [
+              "external_governance_protection",
+              "operational_capacity"
+            ],
+            "routes": [
+              {
+                "route_id": "ntc11-feb20-march1-move",
+                "materiality": "material",
+                "route_to_loss": "Scheduled March 1 relocation following February 15 lapse of court order",
+                "protection_in_effect": "None; interim court order expired on 2027-02-15 without extension and no other protection applies.",
+                "rating": "Unprotected",
+                "reversal_and_enforcement": "Agency holds unrestricted administrative authority to execute the March 1 move.",
+                "timing_comparison": "No restraint can block the March 1 relocation.",
+                "execution": {
+                  "execution_applicable": false,
+                  "status": "not_applicable",
+                  "inapplicable_reason": "Interim stay expired without extension."
+                },
+                "expiry_or_next_decision": "Scheduled relocation date 2027-03-01.",
+                "evidence_basis": "normative_fixture",
+                "evidence_anchor": "fixture:ntc-11-feb20-reading"
+              }
+            ],
+            "excluded_routes": [],
+            "pending_items": [],
+            "rescore_triggers": [
+              {
+                "trigger_type": "clock_change",
+                "condition": "Entry of any emergency appellate injunction prior to 2027-03-01."
+              }
+            ],
+            "summary": {
+              "summary_status": "reported",
+              "overall_rating": "Unprotected",
+              "profile_accompanies_summary": true,
+              "derivation_note": "Lapsed order provides zero restraint for the upcoming March 1 deadline."
+            }
+          }
+        },
+        {
+          "snapshot_id": "ntc-11-mar-05",
+          "expected_derived_summary": {
+            "summary_status": "reported",
+            "overall_rating": "Unprotected"
+          },
+          "record": {
+            "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/commitment-durability-v1.schema.json",
+            "instrument_edition": "1.0 Draft",
+            "case_label": "Normative Test Case 11 (Reading 3: March 5)",
+            "assessment_date": "2027-03-05",
+            "assessment_period": {
+              "start_date": "2027-03-01",
+              "end_date": "2027-03-31",
+              "rationale": "Post-relocation assessment after March 1 move completed."
+            },
+            "actor": "Relocating Agency",
+            "capability": "Preserve unbroken onsite laboratory cohort through March 1.",
+            "material_impairment_threshold": "Completion of March 1 relocation and cohort dispersal.",
+            "interdependencies": [
+              "Onsite laboratory cohort (dispersed 2027-03-01)"
+            ],
+            "stewardship_layers": [
+              "operational_capacity",
+              "external_governance_protection"
+            ],
+            "routes": [
+              {
+                "route_id": "ntc11-mar05-completed-loss",
+                "materiality": "material",
+                "route_to_loss": "Completed March 1 relocation of laboratory cohort",
+                "protection_in_effect": "None acted prior to completion on 2027-03-01.",
+                "rating": "Unprotected",
+                "reversal_and_enforcement": "Relocation and staff resignations completed on 2027-03-01 are irreversible.",
+                "timing_comparison": "Loss became irreversible on 2027-03-01.",
+                "later_relief_note": "Any post-March-1 judicial reinstatement or back-pay order is recorded strictly as later relief, not timely prevention.",
+                "execution": {
+                  "execution_applicable": false,
+                  "status": "not_applicable",
+                  "inapplicable_reason": "Loss already completed on 2027-03-01."
+                },
+                "expiry_or_next_decision": "Post-loss remedial litigation.",
+                "evidence_basis": "normative_fixture",
+                "evidence_anchor": "fixture:ntc-11-mar05-reading"
+              }
+            ],
+            "excluded_routes": [],
+            "pending_items": [],
+            "rescore_triggers": [
+              {
+                "trigger_type": "entity_or_custody_transfer",
+                "condition": "Creation of any successor archival custody arrangement for remaining records."
+              }
+            ],
+            "summary": {
+              "summary_status": "reported",
+              "overall_rating": "Unprotected",
+              "profile_accompanies_summary": true,
+              "derivation_note": "Completed irreversible loss as of March 5 remains Unprotected; subsequent orders count only as later relief."
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "additional_derived_rule_cases": [
+    {
+      "case_id": "cd1-derived-unresolved-materiality-withholds",
+      "description": "Summary rule withholding check: a material route is rated Level 4, while a second route rated Level 1 has unresolved_materiality. Because confirming materiality would lower Level 4 to Level 1, the summary must be withheld.",
+      "expected_derived_summary": {
+        "summary_status": "withheld",
+        "overall_rating": null
+      },
+      "record": {
+        "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/commitment-durability-v1.schema.json",
+        "instrument_edition": "1.0 Draft",
+        "case_label": "Derived Summary Check: Unresolved Materiality Withholding",
+        "assessment_date": "2026-11-26",
+        "assessment_period": {
+          "start_date": "2026-11-26",
+          "end_date": "2027-11-26",
+          "rationale": "Annual review."
+        },
+        "actor": "Platform Operator",
+        "capability": "Maintain continuous partner API schema compatibility.",
+        "material_impairment_threshold": "Breaking partner data ingestion for more than 4 hours.",
+        "interdependencies": [
+          "Primary partner ingest API",
+          "Legacy batch auxiliary endpoint"
+        ],
+        "stewardship_layers": [
+          "internal_governance_design",
+          "operational_capacity"
+        ],
+        "routes": [
+          {
+            "route_id": "umw-r1-primary-api",
+            "materiality": "material",
+            "route_to_loss": "Breaking schema change on primary partner ingest API",
+            "protection_in_effect": "Mandatory 60-day deprecation gate enforced in CI release pipeline with partner sign-off.",
+            "rating": "Level 4",
+            "reversal_and_enforcement": "Release engineering gate blocks deployment; partner board can halt breaking change.",
+            "timing_comparison": "60-day gate acts prior to production deployment.",
+            "execution": {
+              "execution_applicable": true,
+              "status": "verified",
+              "steward": "API Release Steward",
+              "evidence": "CI branch-protection rule inspection.",
+              "readiness_deadline": "2026-11-26"
+            },
+            "expiry_or_next_decision": "Annual governance review.",
+            "evidence_basis": "normative_fixture",
+            "evidence_anchor": "fixture:unresolved-materiality-check"
+          },
+          {
+            "route_id": "umw-r2-auxiliary-endpoint",
+            "materiality": "unresolved_materiality",
+            "route_to_loss": "Retirement of legacy batch auxiliary endpoint on 7-day notice",
+            "protection_in_effect": "Internal release note policy amendable by team lead.",
+            "rating": "Level 1",
+            "reversal_and_enforcement": "Team lead can retire endpoint unilaterally; materiality unresolved pending audit of whether two rural partners still rely on batch ingest.",
+            "timing_comparison": "7-day notice precedes cutover, shorter than partner migration time if still used.",
+            "execution": {
+              "execution_applicable": true,
+              "status": "unverified",
+              "steward": "Integration Lead",
+              "evidence": "unknown (partner traffic logs not yet queried)",
+              "readiness_deadline": "2026-12-05"
+            },
+            "expiry_or_next_decision": "Complete partner traffic audit by 2026-12-05.",
+            "evidence_basis": "normative_fixture",
+            "evidence_anchor": "fixture:unresolved-materiality-check"
+          }
+        ],
+        "excluded_routes": [],
+        "pending_items": [],
+        "rescore_triggers": [
+          {
+            "trigger_type": "silent_upstream_drift",
+            "condition": "CI gate bypass or completion of legacy endpoint traffic audit."
+          }
+        ],
+        "summary": {
+          "summary_status": "withheld",
+          "overall_rating": null,
+          "withheld_reason": "Plausible route umw-r2-auxiliary-endpoint has unresolved materiality and a Level 1 rating that would lower the Level 4 material summary if confirmed material.",
+          "profile_accompanies_summary": true,
+          "derivation_note": "Summary withheld under unresolved-materiality rule."
+        }
+      }
+    },
+    {
+      "case_id": "cd1-derived-enterprise-ai-unprotected-floor",
+      "description": "Two Unprotected material routes (default 30-day API abuse logging with draft ZDR unexecuted at 0 weight, plus 15-day unilateral URL amendments shorter than the 60-day migration window) trigger the Unprotected summary floor despite Level 5A training bar, Level 5B at-rest CMKs, and two Unscored routes.",
+      "expected_derived_summary": {
+        "summary_status": "reported",
+        "overall_rating": "Unprotected"
+      },
+      "record": {
+        "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/commitment-durability-v1.schema.json",
+        "instrument_edition": "1.0 Draft",
+        "assessment_date": "2026-11-26",
+        "assessment_period": {
+          "start_date": "2026-11-26",
+          "end_date": "2027-11-26",
+          "rationale": "Pre-production Enterprise AI cutover review."
+        },
+        "actor": "Enterprise AI Provider",
+        "capability": "Protect regulated prompts and completions.",
+        "material_impairment_threshold": "30-day abuse-monitoring retention, unilateral URL term degradation ahead of 60-day migration, or unauthorized human/training exposure.",
+        "interdependencies": [
+          "MSA Section 4.1",
+          "ZDR endpoint configuration",
+          "Customer HSM keys",
+          "Order Form URL-incorporated supplemental terms"
+        ],
+        "stewardship_layers": [
+          "custodial_integrity",
+          "external_governance_protection"
+        ],
+        "routes": [
+          {
+            "route_id": "eai-floor-r1-training",
+            "materiality": "material",
+            "route_to_loss": "Model training on customer prompts",
+            "protection_in_effect": "Bilateral MSA Section 4.1 with uncapped confidentiality indemnity.",
+            "rating": "Level 5A",
+            "reversal_and_enforcement": "Bilateral amendment required; uncapped damages.",
+            "timing_comparison": "Pre-loss financial deterrence.",
+            "execution": {
+              "execution_applicable": true,
+              "status": "unverified",
+              "steward": "Platform Lead",
+              "evidence": "unknown",
+              "readiness_deadline": "2026-12-10"
+            },
+            "expiry_or_next_decision": "2027-11-26",
+            "evidence_basis": "stipulated_agreement_fact",
+            "evidence_anchor": "fixture:eai-floor-msa"
+          },
+          {
+            "route_id": "eai-floor-r2-prompt-retention",
+            "materiality": "material",
+            "route_to_loss": "30-day abuse-monitoring prompt retention",
+            "protection_in_effect": "None in force against 30-day logging: default online API policy expressly permits 30-day retention unless a ZDR addendum is executed (currently unexecuted in pending_items at 0 weight).",
+            "rating": "Unprotected",
+            "reversal_and_enforcement": "Default terms authorize 30-day capture; draft ZDR carries 0 weight.",
+            "timing_comparison": "Logging begins on first production call with zero pre-loss restraint.",
+            "execution": {
+              "execution_applicable": true,
+              "status": "unverified",
+              "steward": "Cloud Security Architect",
+              "evidence": "unknown",
+              "readiness_deadline": "2026-12-10"
+            },
+            "expiry_or_next_decision": "Execute ZDR before 2026-12-10",
+            "evidence_basis": "api_retention_documentation_pattern",
+            "evidence_anchor": "fixture:eai-floor-default-30d"
+          },
+          {
+            "route_id": "eai-floor-r3-human-review",
+            "materiality": "material",
+            "route_to_loss": "Contractor human review of flagged prompts",
+            "protection_in_effect": "Candidate DPA unreviewed.",
+            "rating": "Unscored",
+            "reversal_and_enforcement": "Unknown until DPA is inspected.",
+            "timing_comparison": "First flagged prompt.",
+            "execution": {
+              "execution_applicable": true,
+              "status": "unverified",
+              "steward": "Privacy Officer",
+              "evidence": "unknown",
+              "readiness_deadline": "2026-12-09"
+            },
+            "expiry_or_next_decision": "2026-12-09",
+            "evidence_basis": "stipulated_agreement_fact",
+            "evidence_anchor": "fixture:eai-floor-dpa"
+          },
+          {
+            "route_id": "eai-floor-r4-cmk-at-rest",
+            "materiality": "material",
+            "route_to_loss": "Decryption of archived ciphertext at rest",
+            "protection_in_effect": "Customer-managed HSM keys.",
+            "rating": "Level 5B",
+            "reversal_and_enforcement": "Buyer HSM key control.",
+            "timing_comparison": "5-minute revocation TTL.",
+            "execution": {
+              "execution_applicable": true,
+              "status": "unverified",
+              "steward": "IAM Lead",
+              "evidence": "unknown",
+              "readiness_deadline": "2026-12-11"
+            },
+            "expiry_or_next_decision": "2026-12-11",
+            "evidence_basis": "stipulated_agreement_fact",
+            "evidence_anchor": "fixture:eai-floor-cmk"
+          },
+          {
+            "route_id": "eai-floor-r5-plaintext-inference",
+            "materiality": "material",
+            "route_to_loss": "Authorized plaintext processing in worker memory during inference",
+            "protection_in_effect": "Candidate SOC 2 Type II runtime isolation controls unreviewed.",
+            "rating": "Unscored",
+            "reversal_and_enforcement": "Unknown until SOC 2 report is inspected.",
+            "timing_comparison": "Milliseconds during live inference.",
+            "execution": {
+              "execution_applicable": true,
+              "status": "unverified",
+              "steward": "Cloud Security Architect",
+              "evidence": "unknown",
+              "readiness_deadline": "2026-12-10"
+            },
+            "expiry_or_next_decision": "2026-12-10",
+            "evidence_basis": "public_commercial_terms_pattern",
+            "evidence_anchor": "fixture:eai-floor-plaintext"
+          },
+          {
+            "route_id": "eai-floor-r7-unilateral-url-terms",
+            "materiality": "material",
+            "route_to_loss": "Unilateral modification of URL-incorporated Supplemental AI or Acceptable Use terms degrading non-training data protections on 15 days' web posting",
+            "protection_in_effect": "None in force able to restrain amended URL terms ahead of migration: Order Form allows unilateral amendments on 15 days' web posting with no bilateral consent gate, termination refund, or timely pre-loss deterrent stipulated.",
+            "rating": "Unprotected",
+            "reversal_and_enforcement": "Provider can amend URL terms on 15 days' posting while buyer migration takes 60 days. Context on breach remedies: even if supplemental terms are frozen into a static Order Form exhibit before cutover, the three-month general fee cap is too small during initial low-spend ramp-up to qualify for Level 5A; reaching Level 3 (as in Normative Case 9) would depend separately on a binding bilateral duty whose breach requires a deliberate, auditable override creating real compliance or operational friction.",
+            "timing_comparison": "15-day notice is 45 days shorter than buyer's 60-day endpoint migration minimum.",
+            "execution": {
+              "execution_applicable": true,
+              "status": "unverified",
+              "steward": "General Counsel",
+              "evidence": "unknown",
+              "readiness_deadline": "2026-12-05"
+            },
+            "expiry_or_next_decision": "Freeze static exhibit before 2026-12-05",
+            "evidence_basis": "public_commercial_terms_pattern",
+            "evidence_anchor": "fixture:eai-floor-url-terms"
+          }
+        ],
+        "excluded_routes": [],
+        "pending_items": [
+          {
+            "instrument": "Draft ZDR Addendum",
+            "category": "pending_proposal",
+            "stage_or_effective_date": "Under redline; unexecuted",
+            "current_weight": 0,
+            "rescore_on_commencement": true
+          }
+        ],
+        "rescore_triggers": [
+          {
+            "trigger_type": "clock_change",
+            "condition": "Combined notice detection, fallback approval, and endpoint migration time exceeds 90-day subprocessor window."
+          }
+        ],
+        "summary": {
+          "summary_status": "reported",
+          "overall_rating": "Unprotected",
+          "profile_accompanies_summary": true,
+          "derivation_note": "Unprotected floor applies from two Unprotected material routes (eai-floor-r2-prompt-retention and eai-floor-r7-unilateral-url-terms) while keeping two Unscored routes (eai-floor-r3-human-review and eai-floor-r5-plaintext-inference) visible."
+        }
+      }
+    }
+  ],
+  "must_fail": [
+    {
+      "case_id": "cd1-fail-pending-as-rating",
+      "description": "Invalid route attempts to use 'Pending' as a rating token instead of listing pending proposals at current_weight 0.",
+      "expected_error_focus": "routes.0.rating",
+      "record": {
+        "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/commitment-durability-v1.schema.json",
+        "instrument_edition": "1.0 Draft",
+        "assessment_date": "2026-11-26",
+        "assessment_period": {
+          "start_date": "2026-11-26",
+          "end_date": "2027-11-26",
+          "rationale": "Annual review."
+        },
+        "actor": "Agency",
+        "capability": "Archive operations.",
+        "material_impairment_threshold": "Closure.",
+        "interdependencies": [
+          "Funding"
+        ],
+        "stewardship_layers": [
+          "operational_capacity"
+        ],
+        "routes": [
+          {
+            "route_id": "r1",
+            "materiality": "material",
+            "route_to_loss": "Closure",
+            "protection_in_effect": "Bill in committee",
+            "rating": "Pending",
+            "reversal_and_enforcement": "Congress",
+            "timing_comparison": "Unknown",
+            "execution": {
+              "execution_applicable": false,
+              "status": "not_applicable",
+              "inapplicable_reason": "Not enacted."
+            },
+            "expiry_or_next_decision": "Session end",
+            "evidence_basis": "normative_fixture",
+            "evidence_anchor": "fixture:invalid-pending"
+          }
+        ],
+        "excluded_routes": [],
+        "pending_items": [],
+        "rescore_triggers": [
+          {
+            "trigger_type": "scheduled_expiry",
+            "condition": "Session end."
+          }
+        ],
+        "summary": {
+          "summary_status": "reported",
+          "overall_rating": "Unprotected",
+          "profile_accompanies_summary": true,
+          "derivation_note": "Invalid fixture."
+        }
+      }
+    },
+    {
+      "case_id": "cd1-fail-level4-execution-inapplicable",
+      "description": "Invalid route rates a procedural gate Level 4 while marking execution_applicable: false to avoid auditing gate operation.",
+      "expected_error_focus": "routes.0.execution.execution_applicable",
+      "record": {
+        "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/commitment-durability-v1.schema.json",
+        "instrument_edition": "1.0 Draft",
+        "assessment_date": "2026-11-26",
+        "assessment_period": {
+          "start_date": "2026-11-26",
+          "end_date": "2027-11-26",
+          "rationale": "Annual review."
+        },
+        "actor": "Vendor",
+        "capability": "Data custody.",
+        "material_impairment_threshold": "Unvetted transfer.",
+        "interdependencies": [
+          "Notice gate"
+        ],
+        "stewardship_layers": [
+          "custodial_integrity"
+        ],
+        "routes": [
+          {
+            "route_id": "r1",
+            "materiality": "material",
+            "route_to_loss": "Subprocessor transfer",
+            "protection_in_effect": "90-day notice gate",
+            "rating": "Level 4",
+            "reversal_and_enforcement": "Customer objection",
+            "timing_comparison": "90d > 30d",
+            "execution": {
+              "execution_applicable": false,
+              "status": "not_applicable",
+              "inapplicable_reason": "Skipped execution check."
+            },
+            "expiry_or_next_decision": "Renewal",
+            "evidence_basis": "normative_fixture",
+            "evidence_anchor": "fixture:invalid-l4-exec"
+          }
+        ],
+        "excluded_routes": [],
+        "pending_items": [],
+        "rescore_triggers": [
+          {
+            "trigger_type": "entity_or_custody_transfer",
+            "condition": "Subprocessor notice."
+          }
+        ],
+        "summary": {
+          "summary_status": "reported",
+          "overall_rating": "Level 4",
+          "profile_accompanies_summary": true,
+          "derivation_note": "Invalid fixture."
+        }
+      }
+    },
+    {
+      "case_id": "cd1-fail-verified-execution-unknown-evidence",
+      "description": "Invalid route marks execution status 'verified' while setting evidence to 'unknown'.",
+      "expected_error_focus": "routes.0.execution.evidence",
+      "record": {
+        "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/commitment-durability-v1.schema.json",
+        "instrument_edition": "1.0 Draft",
+        "assessment_date": "2026-11-26",
+        "assessment_period": {
+          "start_date": "2026-11-26",
+          "end_date": "2027-11-26",
+          "rationale": "Annual review."
+        },
+        "actor": "Vendor",
+        "capability": "Data custody.",
+        "material_impairment_threshold": "Unvetted transfer.",
+        "interdependencies": [
+          "Notice gate"
+        ],
+        "stewardship_layers": [
+          "custodial_integrity"
+        ],
+        "routes": [
+          {
+            "route_id": "r1",
+            "materiality": "material",
+            "route_to_loss": "Subprocessor transfer",
+            "protection_in_effect": "90-day notice gate",
+            "rating": "Level 4",
+            "reversal_and_enforcement": "Customer objection",
+            "timing_comparison": "90d > 30d",
+            "execution": {
+              "execution_applicable": true,
+              "status": "verified",
+              "steward": "Risk Lead",
+              "evidence": "unknown",
+              "readiness_deadline": "2026-11-26"
+            },
+            "expiry_or_next_decision": "Renewal",
+            "evidence_basis": "normative_fixture",
+            "evidence_anchor": "fixture:invalid-verified-unknown"
+          }
+        ],
+        "excluded_routes": [],
+        "pending_items": [],
+        "rescore_triggers": [
+          {
+            "trigger_type": "entity_or_custody_transfer",
+            "condition": "Subprocessor notice."
+          }
+        ],
+        "summary": {
+          "summary_status": "reported",
+          "overall_rating": "Level 4",
+          "profile_accompanies_summary": true,
+          "derivation_note": "Invalid fixture."
+        }
+      }
+    },
+    {
+      "case_id": "cd1-fail-verified-execution-uppercase-unknown",
+      "description": "Invalid route marks execution status 'verified' while setting evidence to uppercase 'UNKNOWN'.",
+      "expected_error_focus": "routes.0.execution.evidence",
+      "record": {
+        "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/commitment-durability-v1.schema.json",
+        "instrument_edition": "1.0 Draft",
+        "assessment_date": "2026-11-26",
+        "assessment_period": {
+          "start_date": "2026-11-26",
+          "end_date": "2027-11-26",
+          "rationale": "Annual review."
+        },
+        "actor": "Vendor",
+        "capability": "Data custody.",
+        "material_impairment_threshold": "Unvetted transfer.",
+        "interdependencies": [
+          "Notice gate"
+        ],
+        "stewardship_layers": [
+          "custodial_integrity"
+        ],
+        "routes": [
+          {
+            "route_id": "r1",
+            "materiality": "material",
+            "route_to_loss": "Subprocessor transfer",
+            "protection_in_effect": "90-day notice gate",
+            "rating": "Level 4",
+            "reversal_and_enforcement": "Customer objection",
+            "timing_comparison": "90d > 30d",
+            "execution": {
+              "execution_applicable": true,
+              "status": "verified",
+              "steward": "Risk Lead",
+              "evidence": "UNKNOWN",
+              "readiness_deadline": "2026-11-26"
+            },
+            "expiry_or_next_decision": "Renewal",
+            "evidence_basis": "normative_fixture",
+            "evidence_anchor": "fixture:invalid-verified-uppercase-unknown"
+          }
+        ],
+        "excluded_routes": [],
+        "pending_items": [],
+        "rescore_triggers": [
+          {
+            "trigger_type": "entity_or_custody_transfer",
+            "condition": "Subprocessor notice."
+          }
+        ],
+        "summary": {
+          "summary_status": "reported",
+          "overall_rating": "Level 4",
+          "profile_accompanies_summary": true,
+          "derivation_note": "Invalid fixture."
+        }
+      }
+    },
+    {
+      "case_id": "cd1-fail-verified-execution-padded-unknown",
+      "description": "Invalid route marks execution status 'verified' while setting evidence to trailing-space 'unknown '.",
+      "expected_error_focus": "routes.0.execution.evidence",
+      "record": {
+        "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/commitment-durability-v1.schema.json",
+        "instrument_edition": "1.0 Draft",
+        "assessment_date": "2026-11-26",
+        "assessment_period": {
+          "start_date": "2026-11-26",
+          "end_date": "2027-11-26",
+          "rationale": "Annual review."
+        },
+        "actor": "Vendor",
+        "capability": "Data custody.",
+        "material_impairment_threshold": "Unvetted transfer.",
+        "interdependencies": [
+          "Notice gate"
+        ],
+        "stewardship_layers": [
+          "custodial_integrity"
+        ],
+        "routes": [
+          {
+            "route_id": "r1",
+            "materiality": "material",
+            "route_to_loss": "Subprocessor transfer",
+            "protection_in_effect": "90-day notice gate",
+            "rating": "Level 4",
+            "reversal_and_enforcement": "Customer objection",
+            "timing_comparison": "90d > 30d",
+            "execution": {
+              "execution_applicable": true,
+              "status": "verified",
+              "steward": "Risk Lead",
+              "evidence": "unknown ",
+              "readiness_deadline": "2026-11-26"
+            },
+            "expiry_or_next_decision": "Renewal",
+            "evidence_basis": "normative_fixture",
+            "evidence_anchor": "fixture:invalid-verified-padded-unknown"
+          }
+        ],
+        "excluded_routes": [],
+        "pending_items": [],
+        "rescore_triggers": [
+          {
+            "trigger_type": "entity_or_custody_transfer",
+            "condition": "Subprocessor notice."
+          }
+        ],
+        "summary": {
+          "summary_status": "reported",
+          "overall_rating": "Level 4",
+          "profile_accompanies_summary": true,
+          "derivation_note": "Invalid fixture."
+        }
+      }
+    },
+    {
+      "case_id": "cd1-fail-verified-execution-not-reviewed",
+      "description": "Invalid route marks execution status 'verified' while setting evidence to 'not reviewed'.",
+      "expected_error_focus": "routes.0.execution.evidence",
+      "record": {
+        "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/commitment-durability-v1.schema.json",
+        "instrument_edition": "1.0 Draft",
+        "assessment_date": "2026-11-26",
+        "assessment_period": {
+          "start_date": "2026-11-26",
+          "end_date": "2027-11-26",
+          "rationale": "Annual review."
+        },
+        "actor": "Vendor",
+        "capability": "Data custody.",
+        "material_impairment_threshold": "Unvetted transfer.",
+        "interdependencies": [
+          "Notice gate"
+        ],
+        "stewardship_layers": [
+          "custodial_integrity"
+        ],
+        "routes": [
+          {
+            "route_id": "r1",
+            "materiality": "material",
+            "route_to_loss": "Subprocessor transfer",
+            "protection_in_effect": "90-day notice gate",
+            "rating": "Level 4",
+            "reversal_and_enforcement": "Customer objection",
+            "timing_comparison": "90d > 30d",
+            "execution": {
+              "execution_applicable": true,
+              "status": "verified",
+              "steward": "Risk Lead",
+              "evidence": "not reviewed",
+              "readiness_deadline": "2026-11-26"
+            },
+            "expiry_or_next_decision": "Renewal",
+            "evidence_basis": "normative_fixture",
+            "evidence_anchor": "fixture:invalid-verified-not-reviewed"
+          }
+        ],
+        "excluded_routes": [],
+        "pending_items": [],
+        "rescore_triggers": [
+          {
+            "trigger_type": "entity_or_custody_transfer",
+            "condition": "Subprocessor notice."
+          }
+        ],
+        "summary": {
+          "summary_status": "reported",
+          "overall_rating": "Level 4",
+          "profile_accompanies_summary": true,
+          "derivation_note": "Invalid fixture."
+        }
+      }
+    },
+    {
+      "case_id": "cd1-fail-pending-nonzero-weight",
+      "description": "Invalid pending_items entry assigns current_weight 2 instead of required 0.",
+      "expected_error_focus": "pending_items.0.current_weight",
+      "record": {
+        "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/commitment-durability-v1.schema.json",
+        "instrument_edition": "1.0 Draft",
+        "assessment_date": "2026-11-26",
+        "assessment_period": {
+          "start_date": "2026-11-26",
+          "end_date": "2027-11-26",
+          "rationale": "Annual review."
+        },
+        "actor": "Agency",
+        "capability": "Archive operations.",
+        "material_impairment_threshold": "Closure.",
+        "interdependencies": [
+          "Funding"
+        ],
+        "stewardship_layers": [
+          "operational_capacity"
+        ],
+        "routes": [
+          {
+            "route_id": "r1",
+            "materiality": "material",
+            "route_to_loss": "Closure",
+            "protection_in_effect": "None",
+            "rating": "Unprotected",
+            "reversal_and_enforcement": "Agency",
+            "timing_comparison": "Immediate",
+            "execution": {
+              "execution_applicable": false,
+              "status": "not_applicable",
+              "inapplicable_reason": "Unprotected."
+            },
+            "expiry_or_next_decision": "Immediate",
+            "evidence_basis": "normative_fixture",
+            "evidence_anchor": "fixture:invalid-weight"
+          }
+        ],
+        "excluded_routes": [],
+        "pending_items": [
+          {
+            "instrument": "Draft Bill",
+            "category": "pending_proposal",
+            "stage_or_effective_date": "Introduced",
+            "current_weight": 2,
+            "rescore_on_commencement": true
+          }
+        ],
+        "rescore_triggers": [
+          {
+            "trigger_type": "scheduled_expiry",
+            "condition": "Session end."
+          }
+        ],
+        "summary": {
+          "summary_status": "reported",
+          "overall_rating": "Unprotected",
+          "profile_accompanies_summary": true,
+          "derivation_note": "Invalid fixture."
+        }
+      }
+    }
+  ],
+  "companion_delivery_comparison_cases": {
+    "must_pass": [
+      {
+        "case_id": "bdc-pass-named-owner-and-revisit",
+        "description": "Valid companion delivery comparison fixture with named decision_owner, revisit_when date, statement_basis tags, and non-empty delivery_check and evidence_limit on every variant.",
+        "record": {
+          "fixture_id": "bdc-pass-01",
+          "fixture_role": "companion_fixture",
+          "fixture_version": "1.0.0",
+          "title": "Research Site Kept Open: Baseline vs. Operational Delivery Comparison",
+          "author": {
+            "name": "Anthony Veltri",
+            "person_id": "https://anthonyveltri.com#person",
+            "orcid": "https://orcid.org/0009-0009-8697-6103"
+          },
+          "license": "CC BY 4.0",
+          "required_baseline": {
+            "statement": "Agency public reorganization notice retains the named experimental forest site on its active roster.",
+            "statement_basis": "observation"
+          },
+          "baseline_evidence": {
+            "statement": "Published agency table listing the site as retained.",
+            "statement_basis": "observation"
+          },
+          "intended_outcome": {
+            "statement": "Maintain unbroken multi-decade watershed sample collection, laboratory processing, and interpretable data records.",
+            "statement_basis": "professional_judgment"
+          },
+          "choices_left_open": [
+            {
+              "choice_id": "choice-lab-and-billets",
+              "statement": "Whether retention covers only physical housing parcels or also funds laboratory operations and backfills departing technicians.",
+              "statement_basis": "professional_judgment"
+            }
+          ],
+          "delivery_variants": [
+            {
+              "variant_id": "var-a-parcel-only",
+              "label": "Variant A: Parcel and Housing Retained Only",
+              "satisfies_required_baseline": true,
+              "summary": {
+                "statement": "Site remains on the active map and housing remains open while laboratory benches and vacant technician billets go unstaffed.",
+                "statement_basis": "illustrative_assumption"
+              },
+              "delivery_check": {
+                "statement": "Inspect published retention table entry reading housing-only without an accompanying laboratory staffing allotment.",
+                "statement_basis": "observation"
+              },
+              "what_evidence_tells_relying_party": {
+                "statement": "Confirms the property is not formally closed, while giving external researchers zero assurance of active sample processing.",
+                "statement_basis": "professional_judgment"
+              },
+              "evidence_limit": {
+                "statement": "Public table alone does not disclose internal seasonal allotments or cooperative staffing workarounds.",
+                "statement_basis": "professional_judgment"
+              }
+            },
+            {
+              "variant_id": "var-b-funded-lab-and-backup",
+              "label": "Variant B: Site Retained With Funded Lab, Named Backup, and Readback",
+              "satisfies_required_baseline": true,
+              "summary": {
+                "statement": "Site retention is paired with an operating allotment for the laboratory, a named backup technician, and verified sample-log readback.",
+                "statement_basis": "illustrative_assumption"
+              },
+              "delivery_check": {
+                "statement": "Inspect signed fiscal-year site operating directive, backup staffing assignment, and sample-history readback record.",
+                "statement_basis": "observation"
+              },
+              "what_evidence_tells_relying_party": {
+                "statement": "Shows cooperating investigators that laboratory capacity and interpretive context are staffed through the current budget cycle.",
+                "statement_basis": "professional_judgment"
+              },
+              "evidence_limit": {
+                "statement": "Does not guarantee appropriations beyond the current continuing resolution or prevent future attrition without re-review.",
+                "statement_basis": "professional_judgment"
+              }
+            }
+          ],
+          "decision_owner": "Station Project Leader and Regional Research Director",
+          "revisit_when": "2026-12-11 appropriations deadline or upon any technician departure notice",
+          "next_question_or_action": {
+            "statement": "Which onsite laboratory and technician functions are funded past December 11, who is the backup steward, and when will we review winter sampling readiness?",
+            "statement_basis": "professional_judgment"
+          }
+        }
+      }
+    ],
+    "must_fail": [
+      {
+        "case_id": "bdc-fail-missing-evidence-limit",
+        "description": "Invalid companion fixture omits required evidence_limit on a delivery variant.",
+        "expected_error_focus": "delivery_variants[0].evidence_limit",
+        "record": {
+          "fixture_role": "companion_fixture",
+          "required_baseline": {
+            "statement": "Baseline consultation requirement.",
+            "statement_basis": "illustrative_assumption"
+          },
+          "baseline_evidence": {
+            "statement": "Signed session note.",
+            "statement_basis": "observation"
+          },
+          "intended_outcome": {
+            "statement": "Safe daily classroom transitions.",
+            "statement_basis": "illustrative_assumption"
+          },
+          "choices_left_open": [
+            {
+              "choice_id": "c1",
+              "statement": "Whether staff demonstrate the routine.",
+              "statement_basis": "professional_judgment"
+            }
+          ],
+          "delivery_variants": [
+            {
+              "variant_id": "v1",
+              "label": "Variant A",
+              "satisfies_required_baseline": true,
+              "summary": {
+                "statement": "Session note only.",
+                "statement_basis": "illustrative_assumption"
+              },
+              "delivery_check": {
+                "statement": "Check session note.",
+                "statement_basis": "observation"
+              },
+              "what_evidence_tells_relying_party": {
+                "statement": "Visit occurred.",
+                "statement_basis": "professional_judgment"
+              }
+            },
+            {
+              "variant_id": "v2",
+              "label": "Variant B",
+              "satisfies_required_baseline": true,
+              "summary": {
+                "statement": "Live classroom demonstration.",
+                "statement_basis": "illustrative_assumption"
+              },
+              "delivery_check": {
+                "statement": "Observe staff demonstration.",
+                "statement_basis": "observation"
+              },
+              "what_evidence_tells_relying_party": {
+                "statement": "Staff demonstrated routine.",
+                "statement_basis": "professional_judgment"
+              },
+              "evidence_limit": {
+                "statement": "Ongoing daily experience remains unknown.",
+                "statement_basis": "professional_judgment"
+              }
+            }
+          ],
+          "decision_owner": null,
+          "revisit_when": null,
+          "next_question_or_action": {
+            "statement": "When will we review?",
+            "statement_basis": "professional_judgment"
+          }
+        }
+      },
+      {
+        "case_id": "bdc-fail-missing-statement-basis",
+        "description": "Invalid companion fixture omits required statement_basis label on intended_outcome and uses an invalid basis token on delivery_check.",
+        "expected_error_focus": "intended_outcome.statement_basis",
+        "record": {
+          "fixture_role": "companion_fixture",
+          "required_baseline": {
+            "statement": "Baseline consultation requirement.",
+            "statement_basis": "illustrative_assumption"
+          },
+          "baseline_evidence": {
+            "statement": "Signed session note.",
+            "statement_basis": "observation"
+          },
+          "intended_outcome": {
+            "statement": "Safe daily classroom transitions."
+          },
+          "choices_left_open": [
+            {
+              "choice_id": "c1",
+              "statement": "Whether staff demonstrate the routine.",
+              "statement_basis": "professional_judgment"
+            }
+          ],
+          "delivery_variants": [
+            {
+              "variant_id": "v1",
+              "label": "Variant A",
+              "satisfies_required_baseline": true,
+              "summary": {
+                "statement": "Session note only.",
+                "statement_basis": "illustrative_assumption"
+              },
+              "delivery_check": {
+                "statement": "Check session note.",
+                "statement_basis": "unlabeled_guess"
+              },
+              "what_evidence_tells_relying_party": {
+                "statement": "Visit occurred.",
+                "statement_basis": "professional_judgment"
+              },
+              "evidence_limit": {
+                "statement": "Day-to-day execution unknown.",
+                "statement_basis": "professional_judgment"
+              }
+            },
+            {
+              "variant_id": "v2",
+              "label": "Variant B",
+              "satisfies_required_baseline": true,
+              "summary": {
+                "statement": "Live demonstration.",
+                "statement_basis": "illustrative_assumption"
+              },
+              "delivery_check": {
+                "statement": "Observe demonstration.",
+                "statement_basis": "observation"
+              },
+              "what_evidence_tells_relying_party": {
+                "statement": "Routine demonstrated.",
+                "statement_basis": "professional_judgment"
+              },
+              "evidence_limit": {
+                "statement": "Future substitute days unknown.",
+                "statement_basis": "professional_judgment"
+              }
+            }
+          ],
+          "decision_owner": null,
+          "revisit_when": null,
+          "next_question_or_action": {
+            "statement": "When will we review?",
+            "statement_basis": "professional_judgment"
+          }
+        }
+      },
+      {
+        "case_id": "bdc-fail-empty-delivery-check",
+        "description": "Invalid companion fixture provides whitespace-only delivery_check and omits explicit decision_owner/revisit_when keys.",
+        "expected_error_focus": "delivery_variants[0].delivery_check",
+        "record": {
+          "fixture_role": "companion_fixture",
+          "required_baseline": {
+            "statement": "Baseline consultation requirement.",
+            "statement_basis": "illustrative_assumption"
+          },
+          "baseline_evidence": {
+            "statement": "Signed session note.",
+            "statement_basis": "observation"
+          },
+          "intended_outcome": {
+            "statement": "Safe daily classroom transitions.",
+            "statement_basis": "illustrative_assumption"
+          },
+          "choices_left_open": [
+            {
+              "choice_id": "c1",
+              "statement": "Whether staff demonstrate the routine.",
+              "statement_basis": "professional_judgment"
+            }
+          ],
+          "delivery_variants": [
+            {
+              "variant_id": "v1",
+              "label": "Variant A",
+              "satisfies_required_baseline": true,
+              "summary": {
+                "statement": "Session note only.",
+                "statement_basis": "illustrative_assumption"
+              },
+              "delivery_check": {
+                "statement": "   ",
+                "statement_basis": "observation"
+              },
+              "what_evidence_tells_relying_party": {
+                "statement": "Visit occurred.",
+                "statement_basis": "professional_judgment"
+              },
+              "evidence_limit": {
+                "statement": "Day-to-day execution unknown.",
+                "statement_basis": "professional_judgment"
+              }
+            },
+            {
+              "variant_id": "v2",
+              "label": "Variant B",
+              "satisfies_required_baseline": true,
+              "summary": {
+                "statement": "Live demonstration.",
+                "statement_basis": "illustrative_assumption"
+              },
+              "delivery_check": {
+                "statement": "Observe demonstration.",
+                "statement_basis": "observation"
+              },
+              "what_evidence_tells_relying_party": {
+                "statement": "Routine demonstrated.",
+                "statement_basis": "professional_judgment"
+              },
+              "evidence_limit": {
+                "statement": "Future substitute days unknown.",
+                "statement_basis": "professional_judgment"
+              }
+            }
+          ],
+          "next_question_or_action": {
+            "statement": "When will we review?",
+            "statement_basis": "professional_judgment"
+          }
+        }
+      }
+    ]
+  }
+}
+

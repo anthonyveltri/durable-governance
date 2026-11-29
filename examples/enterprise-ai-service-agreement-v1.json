@@ -1,0 +1,229 @@
+{
+  "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/commitment-durability-v1.schema.json",
+  "instrument_edition": "1.0 Draft",
+  "case_label": "Composite Enterprise AI Service Agreement (Pre-Production Buyer Authorization Review)",
+  "headline_commitment": "Customer data submitted to the Enterprise AI API and workspace will never be used to train provider foundation models.",
+  "assessment_date": "2026-11-26",
+  "assessment_period": {
+    "start_date": "2026-11-26",
+    "end_date": "2027-11-26",
+    "rationale": "Covers proposed production cutover on 2026-12-15 through the first annual enterprise contract renewal window on 2027-11-26."
+  },
+  "actor": "Commercial Enterprise AI Foundation Model and Workspace Provider (composite illustration)",
+  "capability": "Maintain customer control over confidentiality, retention, human access, model-training exclusion, subprocessor boundaries, and enforceable recourse for regulated enterprise prompts, completions, and uploaded documents.",
+  "material_impairment_threshold": "Any ingestion of customer data into model weights, retention of regulated prompts beyond approved zero-retention policy, unapproved human review or subprocessor exposure, plaintext leakage during inference, or unilateral degradation of protective contract terms.",
+  "interdependencies": [
+    "Executed Master Services Agreement (MSA), Order Form precedence clause, and Data Processing Addendum (DPA)",
+    "API zero-data-retention (ZDR) endpoint configuration and abuse-monitoring exemption controls",
+    "Customer-managed key (CMK) hardware security module (HSM) governing archived workspace ciphertext",
+    "Buyer vendor-risk monitoring queue receiving subprocessor and policy-amendment notices"
+  ],
+  "stewardship_layers": [
+    "custodial_integrity",
+    "internal_governance_design",
+    "external_governance_protection"
+  ],
+  "routes": [
+    {
+      "route_id": "eai-r1-model-training",
+      "materiality": "material",
+      "route_to_loss": "Use of customer prompts, completions, or uploaded files to train or fine-tune provider models",
+      "protection_in_effect": "Bilateral MSA Section 4.1 barring training on customer data, paired with termination for cause and uncapped confidentiality indemnity stipulated to be collectible against a solvent provider.",
+      "rating": "Level 5A",
+      "reversal_and_enforcement": "Provider cannot amend MSA Section 4.1 unilaterally; customer enforces via termination and uncapped contractual damages. Rating would drop if liability were capped at nominal fees or if an online policy took precedence.",
+      "timing_comparison": "Weight updates after training ingestion are practically irreversible, so prevention relies on known, material pre-loss financial liability deterring unauthorized training runs.",
+      "execution": {
+        "execution_applicable": true,
+        "status": "unverified",
+        "steward": "Buyer Enterprise AI Platform Lead",
+        "evidence": "unknown (workspace tenant training opt-out flag and API org-header binding not yet screenshotted in pre-cutover checklist)",
+        "readiness_deadline": "2026-12-10"
+      },
+      "expiry_or_next_decision": "No expiry prior to annual renewal on 2027-11-26; verify tenant configuration by 2026-12-10 ahead of 2026-12-15 production cutover.",
+      "evidence_basis": "stipulated_agreement_fact",
+      "evidence_anchor": "fixture:composite-enterprise-ai-msa-2026-11-26#sec-4.1 (plausibility grounded in public enterprise AI commercial terms separating enterprise API/workspace tiers from consumer training defaults).",
+      "buyer_verification_needed": {
+        "question_to_resolve": "Confirm Order Form excludes URL-referenced training carve-outs for feedback thumbs-up/down telemetry and capture tenant opt-out audit log before 2026-12-10.",
+        "responsible_owner": "Buyer Enterprise AI Platform Lead and Procurement Counsel"
+      }
+    },
+    {
+      "route_id": "eai-r2-prompt-retention",
+      "materiality": "material",
+      "route_to_loss": "Retention of prompts, completions, and diagnostic telemetry for 30 days in abuse-monitoring logs",
+      "protection_in_effect": "None in force against 30-day logging: provider's default online API data-usage policy expressly permits 30-day abuse-monitoring retention starting on the first production API call unless a Zero-Data-Retention (ZDR) addendum is executed (currently unexecuted in pending_items at 0 weight).",
+      "rating": "Unprotected",
+      "reversal_and_enforcement": "No restraint currently bars 30-day logging: default API terms authorize capture, and the draft ZDR addendum carries zero current weight until executed. Absent a signed ZDR schedule in the MSA, buyer's sole pre-loss action is withholding production API traffic.",
+      "timing_comparison": "Server-side prompt logging begins with the first production API call on 2026-12-15 with zero pre-loss restraint in effect.",
+      "execution": {
+        "execution_applicable": true,
+        "status": "unverified",
+        "steward": "Buyer Cloud Security Architect",
+        "evidence": "unknown (ZDR endpoint entitlement not yet provisioned on production API organization ID)",
+        "readiness_deadline": "2026-12-10"
+      },
+      "expiry_or_next_decision": "Execute binding ZDR schedule by 2026-12-10 before first production traffic; re-score upon ZDR commencement.",
+      "evidence_basis": "api_retention_documentation_pattern",
+      "evidence_anchor": "fixture:composite-enterprise-ai-api-docs-2026-11-26#default-30d-abuse-retention (reflects common commercial API documentation distinguishing standard 30-day safety logging from approved ZDR endpoints).",
+      "buyer_verification_needed": {
+        "question_to_resolve": "Execute binding ZDR addendum covering production API organization IDs and verify ZDR status in provider admin console prior to 2026-12-15 launch.",
+        "responsible_owner": "Buyer Cloud Security Architect and Vendor Manager"
+      }
+    },
+    {
+      "route_id": "eai-r3-human-review-access",
+      "materiality": "material",
+      "route_to_loss": "Access to flagged customer prompts and outputs by provider employees or safety contractors",
+      "protection_in_effect": "Candidate protection: incorporated Data Processing Addendum (DPA) and Trust & Safety review schedule, not yet furnished to the buyer review team; main MSA body is silent on automated-classifier false positives.",
+      "rating": "Unscored",
+      "reversal_and_enforcement": "Unknown until the incorporated DPA and safety-escalation terms are inspected.",
+      "timing_comparison": "Human inspection exposure begins on the first flagged prompt after production launch on 2026-12-15.",
+      "execution": {
+        "execution_applicable": true,
+        "status": "unverified",
+        "steward": "Buyer Privacy Officer",
+        "evidence": "unknown (DPA human-review clause and support-ticket access logs unreviewed)",
+        "readiness_deadline": "2026-12-09"
+      },
+      "expiry_or_next_decision": "Obtain and score incorporated DPA by 2026-12-09 as a precondition for production authorization.",
+      "evidence_basis": "stipulated_agreement_fact",
+      "evidence_anchor": "fixture:composite-enterprise-ai-msa-2026-11-26#unfurnished-dpa-schedule",
+      "buyer_verification_needed": {
+        "question_to_resolve": "Inspect complete DPA and ZDR terms to determine whether automated abuse flags permit provider contractor inspection without prior customer approval.",
+        "responsible_owner": "Buyer Privacy Officer and Procurement Counsel"
+      }
+    },
+    {
+      "route_id": "eai-r4-archived-ciphertext-decryption",
+      "materiality": "material",
+      "route_to_loss": "Unauthorized decryption of archived workspace conversation history and stored file indexes at rest",
+      "protection_in_effect": "Customer-managed encryption keys (CMK) held in buyer-controlled cloud HSM; scope is strictly decryption of archived ciphertext at rest.",
+      "rating": "Level 5B",
+      "reversal_and_enforcement": "Buyer exclusively controls key grant and revocation in its own KMS; provider cannot invoke, delegate, disable, or bypass key enforcement in ordinary operation to read stored ciphertext after revocation.",
+      "timing_comparison": "Architectural key check acts prior to any ciphertext decryption attempt; key revocation takes effect within stipulated 5-minute key-cache TTL.",
+      "execution": {
+        "execution_applicable": true,
+        "status": "unverified",
+        "steward": "Buyer Cryptography and IAM Lead",
+        "evidence": "unknown (key-revocation kill-switch test and KMS CloudTrail alert routing scheduled before cutover)",
+        "readiness_deadline": "2026-12-11"
+      },
+      "expiry_or_next_decision": "Complete CMK revocation test by 2026-12-11; next scheduled key-rotation review on 2027-06-01.",
+      "evidence_basis": "stipulated_agreement_fact",
+      "evidence_anchor": "fixture:composite-enterprise-ai-security-arch-2026-11-26#cmk-at-rest-scope",
+      "buyer_verification_needed": {
+        "question_to_resolve": "Run pre-production key revocation test confirming workspace ciphertext becomes unreadable within 5 minutes and verify provider holds no fallback key-escrow role.",
+        "responsible_owner": "Buyer Cryptography and IAM Lead"
+      }
+    },
+    {
+      "route_id": "eai-r5-authorized-plaintext-processing",
+      "materiality": "material",
+      "route_to_loss": "Capture, diagnostic core-dumping, or cross-tenant exposure of plaintext prompts in memory during authorized inference",
+      "protection_in_effect": "Candidate protection: provider SOC 2 Type II runtime isolation controls (report requested, not yet reviewed). Customer-managed at-rest keys (eai-r4) do not cover plaintext during active model inference.",
+      "rating": "Unscored",
+      "reversal_and_enforcement": "Provider engineering controls runtime logging and memory diagnostics; buyer enforcement and audit visibility remain unknown until SOC 2 bridge letter and runtime architecture docs are reviewed.",
+      "timing_comparison": "Plaintext exposure occurs in milliseconds during live inference starting 2026-12-15; post-incident notice cannot undo exposure.",
+      "execution": {
+        "execution_applicable": true,
+        "status": "unverified",
+        "steward": "Buyer Cloud Security Architect",
+        "evidence": "unknown (SOC 2 Type II control test results for inference runtime logging not yet inspected)",
+        "readiness_deadline": "2026-12-10"
+      },
+      "expiry_or_next_decision": "Review SOC 2 Type II report and runtime telemetry architecture by 2026-12-10 prior to production launch.",
+      "evidence_basis": "public_commercial_terms_pattern",
+      "evidence_anchor": "fixture:composite-enterprise-ai-security-arch-2026-11-26#plaintext-inference-boundary",
+      "buyer_verification_needed": {
+        "question_to_resolve": "Inspect independent audit evidence covering inference worker memory isolation and crash-dump sanitization.",
+        "responsible_owner": "Buyer Cloud Security Architect"
+      }
+    },
+    {
+      "route_id": "eai-r6-subprocessor-addition",
+      "materiality": "material",
+      "route_to_loss": "Transfer of customer workspace or API traffic to a newly engaged subprocessor",
+      "protection_in_effect": "Binding MSA clause requiring 90 calendar days' advance written notice before routing data to a new subprocessor, with buyer right to object and terminate for pro-rata refund prior to transfer.",
+      "rating": "Level 4",
+      "reversal_and_enforcement": "Provider must complete the 90-day notice window before enabling the subprocessor; omission is detectable via subprocessor registry diff, and buyer can exit before data transfer.",
+      "timing_comparison": "90-day advance notice exceeds the buyer's stipulated 60-day migration time to switch traffic to a secondary model endpoint.",
+      "execution": {
+        "execution_applicable": true,
+        "status": "unverified",
+        "steward": "Buyer Third-Party Risk Manager",
+        "evidence": "unknown (provider subprocessor webhook not yet wired to buyer procurement inbox, and secondary model fallback route untested)",
+        "readiness_deadline": "2026-12-08"
+      },
+      "expiry_or_next_decision": "Verify webhook subscription and 60-day exit runbook by 2026-12-08; triggered upon any subprocessor notice.",
+      "evidence_basis": "public_commercial_terms_pattern",
+      "evidence_anchor": "fixture:composite-enterprise-ai-msa-2026-11-26#sec-9.3-subprocessors",
+      "buyer_verification_needed": {
+        "question_to_resolve": "Subscribe group procurement mailbox (not a single employee email) to subprocessor notices and verify secondary model endpoint cutover runbook.",
+        "responsible_owner": "Buyer Third-Party Risk Manager"
+      }
+    },
+    {
+      "route_id": "eai-r7-unilateral-terms-and-fee-cap",
+      "materiality": "material",
+      "route_to_loss": "Unilateral modification of URL-incorporated Supplemental AI or Acceptable Use terms degrading non-training data protections on 15 days' web posting",
+      "protection_in_effect": "None capable of restraining modified terms before live exposure: Order Form incorporates URL-hosted Supplemental AI and Acceptable Use terms amendable unilaterally by provider on 15 calendar days' web posting, with no bilateral consent gate, termination refund, or timely pre-loss deterrent stipulated.",
+      "rating": "Unprotected",
+      "reversal_and_enforcement": "Provider can amend URL-hosted supplemental terms unilaterally on 15 days' posting without buyer agreement, and no pre-loss mechanism restrains amended terms ahead of the buyer's 60-day endpoint migration minimum. Context on breach remedies: even if supplemental terms are frozen into a static Order Form exhibit before cutover, the three-month general fee cap is too small during initial low-spend ramp-up to qualify for Level 5A; reaching Level 3 (as in Normative Case 9) would depend separately on a binding bilateral duty whose breach requires a deliberate, auditable override creating real compliance or operational friction.",
+      "timing_comparison": "15-day unilateral web-posting notice is 45 days shorter than the buyer's stipulated 60-day minimum endpoint migration window, leaving no protection able to prevent amended terms from taking effect on live production traffic.",
+      "execution": {
+        "execution_applicable": true,
+        "status": "unverified",
+        "steward": "Buyer General Counsel",
+        "evidence": "unknown (redline freezing supplemental terms as of signature date not yet accepted)",
+        "readiness_deadline": "2026-12-05"
+      },
+      "expiry_or_next_decision": "Negotiate contract-precedence and static-attachment redline by 2026-12-05 before countersigning Order Form.",
+      "evidence_basis": "public_commercial_terms_pattern",
+      "evidence_anchor": "fixture:composite-enterprise-ai-order-form-2026-11-26#url-incorporation-and-cap (illustrates common commercial SaaS/AI order-form incorporation and liability-cap structure).",
+      "buyer_verification_needed": {
+        "question_to_resolve": "Attach dated PDF snapshot of Supplemental Terms to the Order Form with bilateral-amendment precedence, and align super-cap liability with regulated data exposure.",
+        "responsible_owner": "Buyer General Counsel"
+      }
+    }
+  ],
+  "excluded_routes": [
+    {
+      "route_to_loss": "Decommission of free-tier sandbox playground prompts containing only synthetic test strings",
+      "exclusion_basis": "Buyer architectural policy prohibits regulated or proprietary data in sandbox accounts; loss of synthetic test prompts does not impair the protected capability."
+    }
+  ],
+  "pending_items": [
+    {
+      "instrument": "Draft Zero-Data-Retention (ZDR) API Addendum submitted to provider deal desk",
+      "category": "pending_proposal",
+      "stage_or_effective_date": "Under redline review with provider legal; not yet executed",
+      "current_weight": 0,
+      "rescore_on_commencement": true,
+      "source_locator": "fixture:composite-enterprise-ai-zdr-draft-2026-11-26"
+    }
+  ],
+  "rescore_triggers": [
+    {
+      "trigger_type": "entity_or_custody_transfer",
+      "condition": "Provider corporate acquisition, model-hosting spinout, or subprocessor change notice under MSA Section 9.3."
+    },
+    {
+      "trigger_type": "silent_upstream_drift",
+      "condition": "Workspace admin update introducing new agentic memory or telemetry defaults outside the originally verified API endpoints."
+    },
+    {
+      "trigger_type": "scheduled_expiry",
+      "condition": "Arrival of annual Order Form renewal notice deadline (90 days prior to 2027-11-26)."
+    },
+    {
+      "trigger_type": "clock_change",
+      "condition": "Buyer integration expands workflow coupling so the combined time required to detect notice, approve fallback, and complete endpoint migration exceeds the 90-day subprocessor notice window (consuming and overtaking the initial 30-day margin above the stipulated 60-day migration estimate)."
+    }
+  ],
+  "summary": {
+    "summary_status": "reported",
+    "overall_rating": "Unprotected",
+    "profile_accompanies_summary": true,
+    "derivation_note": "Composite illustrative assessment authored by Anthony Veltri (CC BY 4.0). Even with Level 5A model-training indemnity and Level 5B customer-managed HSM keys at rest, two Unprotected material routes (eai-r2-prompt-retention, where default API terms expressly permit 30-day logging while the draft ZDR addendum sits unexecuted at 0 weight, and eai-r7-unilateral-terms-and-fee-cap, where 15-day unilateral URL amendments take effect 45 days faster than the buyer's 60-day migration minimum) trigger the Unprotected summary floor ahead of cutover under Normative Case 8, while keeping the two Unscored material routes (eai-r3 human review access and eai-r5 authorized plaintext inference) visible in the profile until the ZDR addendum and static terms redline are executed and DPA and SOC 2 checks complete."
+  }
+}

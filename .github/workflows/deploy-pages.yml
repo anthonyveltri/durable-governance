@@ -1,0 +1,66 @@
+name: Deploy GitHub Pages (Manual Release Gate)
+
+on:
+  workflow_dispatch:
+    inputs:
+      release_note:
+        description: "Optional note confirming owner review of Pages release"
+        required: false
+        default: "Manual deployment approved by repository owner"
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Validate and assemble static Pages bundle
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: "requirements-dev.txt"
+
+      - name: Install validation dependencies
+        run: python -m pip install --upgrade pip && pip install -r requirements-dev.txt
+
+      - name: Run full conformance validation before staging
+        run: python scripts/validate_conformance.py
+
+      - name: Assemble Pages artifact in _site/
+        run: |
+          rm -rf _site
+          mkdir -p _site
+          cp -R site/. _site/
+          cp -R schemas _site/schemas
+          cp -R templates _site/templates
+          cp -R examples _site/examples
+          cp CITATION.cff release-manifest.json LICENSE LICENSE-CC-BY-4.0.txt LICENSE-MIT.txt _site/
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "_site"
+
+  deploy:
+    name: Publish to GitHub Pages
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

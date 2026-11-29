@@ -1,0 +1,254 @@
+{
+  "suite_id": "practitioner-claim-v1-conformance",
+  "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/practitioner-claim-v1.schema.json",
+  "instrument_edition": "1.0",
+  "author": "Anthony Veltri (https://orcid.org/0009-0009-8697-6103)",
+  "license": "CC BY 4.0",
+  "must_pass": [
+    {
+      "case_id": "pc1-pass-six-required-fields-minimal",
+      "description": "Minimal valid claim exercising only the 6 required core fields, optional source_locator on observed evidence, and string form of prohibited_claims.",
+      "record": {
+        "claim_statement": "In multi-agency incident operations, defining narrow translation contracts across existing partner feeds achieves useful interoperability faster than mandating a single enterprise data model.",
+        "direct_experience": "Observed during multi-jurisdictional disaster response and geospatial coordination across federal, state, and local feeds.",
+        "evidence_items": [
+          {
+            "statement": "Autonomous agency feeds integrated within days via explicit schema translation adapters after months of stalled enterprise schema committees.",
+            "evidence_basis": "observed"
+          },
+          {
+            "statement": "Published field synthesis on Hurricane Katrina geospatial federation.",
+            "evidence_basis": "reported",
+            "source_locator": "https://anthonyveltri.com/when-you-cannot-force-compliance-icav-hurricane-katrina-and-lessons-in-federation/",
+            "verification_visibility": "public"
+          }
+        ],
+        "breaks_when": "A single executive owns budget, staffing, and lifecycle authority over all participating subsystems and latency tolerances forbid translation layers.",
+        "uncertainty": "Derived from public-sector federation programs; does not establish cost curves for greenfield single-company microservices.",
+        "prohibited_claims": "Do not claim that canonical enterprise schemas always fail or extrapolate speed improvements quantitatively without baseline metrics."
+      }
+    },
+    {
+      "case_id": "pc1-pass-extended-with-redacted-note-and-array-guardrails",
+      "description": "Valid claim exercising optional context fields, redacted source visibility note, archival evidence with source_locator, and non-empty array form of prohibited_claims.",
+      "record": {
+        "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/practitioner-claim-v1.schema.json",
+        "claim_id": "CLM-2026-TEST-002",
+        "version": "1.0.0",
+        "author": "https://anthonyveltri.com#person",
+        "license": "CC BY 4.0",
+        "last_updated": "2026-11-28",
+        "claim_statement": "Automated data replication across distributed repositories preserves bit-level availability without preserving cross-decade measurement comparability unless calibration stewardship is funded.",
+        "direct_experience": "Observed in cross-agency environmental data stewardship reviews; program logs redacted.",
+        "evidence_items": [
+          {
+            "statement": "Internal repository migration preserved raw files while omitting sensor-replacement offset tables.",
+            "evidence_basis": "observed",
+            "verification_visibility": "redacted",
+            "verification_limit_note": "Internal agency ticket identifiers are withheld; public readers can verify the published calibration synthesis."
+          },
+          {
+            "statement": "Peer-reviewed analysis of continental-scale observation networks documenting calibration-chain breaks despite intact digital archives.",
+            "evidence_basis": "archival",
+            "source_locator": "https://doi.org/10.1175/BAMS-D-26-0091.1",
+            "verification_visibility": "public"
+          }
+        ],
+        "applies_when": "Longitudinal physical or environmental time series span instrument replacements, site relocations, or lab method updates.",
+        "breaks_when": "Measurements are self-calibrating against primary physical constants verified inline on every sample.",
+        "counterexample": "none_identified",
+        "uncertainty": "Does not estimate the proportion of public environmental repositories currently missing calibration lineage.",
+        "prohibited_claims": [
+          "Do not assert that replicated cloud storage has zero value for disaster recovery.",
+          "Do not treat illustrative sensor-drift fixtures as empirical measurements from a named agency."
+        ]
+      }
+    }
+  ],
+  "must_fail": [
+    {
+      "case_id": "pc1-fail-missing-claim-statement",
+      "description": "Claim omits required core field 1 of 6 (claim_statement).",
+      "expected_error_focus": "claim_statement",
+      "record": {
+        "direct_experience": "Observed in agency reorganizations.",
+        "evidence_items": [
+          {
+            "statement": "Illustrative case.",
+            "evidence_basis": "illustrative"
+          }
+        ],
+        "breaks_when": "When processes are fully automated.",
+        "uncertainty": "Single illustrative model.",
+        "prohibited_claims": "Do not extrapolate quantitatively without baseline metrics."
+      }
+    },
+    {
+      "case_id": "pc1-fail-missing-direct-experience",
+      "description": "Claim omits required core field 2 of 6 (direct_experience).",
+      "expected_error_focus": "direct_experience",
+      "record": {
+        "claim_statement": "Dashboards conceal upstream feed failures when stale values are cached without timestamps.",
+        "evidence_items": [
+          {
+            "statement": "Saw cached green status persist for six hours after upstream feed dropped.",
+            "evidence_basis": "observed"
+          }
+        ],
+        "breaks_when": "UI enforces staleness TTL banners.",
+        "uncertainty": "Single operational architecture.",
+        "prohibited_claims": [
+          "Do not claim all executive dashboards hide outages."
+        ]
+      }
+    },
+    {
+      "case_id": "pc1-fail-missing-evidence-items",
+      "description": "Claim omits required core field 3 of 6 (evidence_items).",
+      "expected_error_focus": "evidence_items",
+      "record": {
+        "claim_statement": "Every reorganization without a named steward loses institutional memory.",
+        "direct_experience": "Observed in agency reorganizations.",
+        "breaks_when": "When processes are fully automated.",
+        "uncertainty": "Single illustrative model.",
+        "prohibited_claims": "Do not treat illustrative examples as audited incidence rates."
+      }
+    },
+    {
+      "case_id": "pc1-fail-missing-breaks-when",
+      "description": "Claim omits required core field 4 of 6 (breaks_when).",
+      "expected_error_focus": "breaks_when",
+      "record": {
+        "claim_statement": "Structured handoff checklists preserve operational qualifiers across temporary detail rotations.",
+        "direct_experience": "Observed in supervisory transitions.",
+        "evidence_items": [
+          {
+            "statement": "Outgoing and incoming supervisors completed readback on five active files.",
+            "evidence_basis": "observed"
+          }
+        ],
+        "uncertainty": "Small sample of transitions.",
+        "prohibited_claims": "Do not claim checklists replace domain training."
+      }
+    },
+    {
+      "case_id": "pc1-fail-missing-uncertainty",
+      "description": "Claim omits required core field 5 of 6 (uncertainty).",
+      "expected_error_focus": "uncertainty",
+      "record": {
+        "claim_statement": "Headline retention statements conceal facility-scope qualifiers unless table footnotes are carried forward.",
+        "direct_experience": "Observed in public infrastructure continuity reviews.",
+        "evidence_items": [
+          {
+            "statement": "Public table listed facility with '(housing only)' qualifier.",
+            "evidence_basis": "reported",
+            "source_locator": "https://www.fs.usda.gov/about-agency/reorganization"
+          }
+        ],
+        "breaks_when": "Primary tables and summaries carry identical qualifiers inline.",
+        "prohibited_claims": "Do not claim housing-only listings prove field plots have closed."
+      }
+    },
+    {
+      "case_id": "pc1-fail-missing-prohibited-claims",
+      "description": "Claim omits required core field 6 of 6 (prohibited_claims).",
+      "expected_error_focus": "prohibited_claims",
+      "record": {
+        "claim_statement": "Every reorganization without a named steward loses institutional memory.",
+        "direct_experience": "Observed in agency reorganizations.",
+        "evidence_items": [
+          {
+            "statement": "Illustrative case.",
+            "evidence_basis": "illustrative",
+            "source_locator": "fixture:case-01"
+          }
+        ],
+        "breaks_when": "When processes are fully automated.",
+        "uncertainty": "Single illustrative model."
+      }
+    },
+    {
+      "case_id": "pc1-fail-whitespace-only-guardrails",
+      "description": "Claim supplies whitespace-only strings for uncertainty and prohibited_claims.",
+      "expected_error_focus": "uncertainty",
+      "record": {
+        "claim_statement": "Contractual service credits rarely deter unilateral policy changes.",
+        "direct_experience": "Observed in commercial software procurement reviews.",
+        "evidence_items": [
+          {
+            "statement": "Illustrative SaaS contract fixture.",
+            "evidence_basis": "illustrative",
+            "source_locator": "fixture:saas-credit-01"
+          }
+        ],
+        "breaks_when": "Uncapped indemnity applies.",
+        "uncertainty": "    \t   ",
+        "prohibited_claims": [
+          "   "
+        ]
+      }
+    },
+    {
+      "case_id": "pc1-fail-reported-missing-source-locator",
+      "description": "Evidence item with evidence_basis 'reported' omits required source_locator.",
+      "expected_error_focus": "evidence_items.0.source_locator",
+      "record": {
+        "claim_statement": "Published audits show handoff omissions rise without structured receiver readback.",
+        "direct_experience": "Observed in operational shift turnovers.",
+        "evidence_items": [
+          {
+            "statement": "External clinical synthesis reported omission reductions.",
+            "evidence_basis": "reported"
+          }
+        ],
+        "breaks_when": "Stateless automated cutovers.",
+        "uncertainty": "Cross-domain comparison.",
+        "prohibited_claims": "Do not claim exact clinical error rates apply to IT operations."
+      }
+    },
+    {
+      "case_id": "pc1-fail-redacted-missing-limit-note",
+      "description": "Evidence item marks verification_visibility 'redacted' without explaining verification limits.",
+      "expected_error_focus": "verification_limit_note",
+      "record": {
+        "claim_statement": "Unfunded mandates shift manual reconciliation onto local analysts.",
+        "direct_experience": "Observed in cross-component reporting workflows.",
+        "evidence_items": [
+          {
+            "statement": "Analysts spent 12 hours weekly reconciling mismatched CSV exports.",
+            "evidence_basis": "observed",
+            "verification_visibility": "redacted"
+          }
+        ],
+        "breaks_when": "Automated schema adapters are funded.",
+        "uncertainty": "Limited sample of teams.",
+        "prohibited_claims": [
+          "Do not extrapolate exact labor hours across unrelated agencies."
+        ]
+      }
+    },
+    {
+      "case_id": "pc1-fail-banned-related-offer",
+      "description": "Claim injects commercial promotional field related_offer rejected by additionalProperties: false.",
+      "expected_error_focus": "related_offer",
+      "record": {
+        "claim_statement": "Two-lane governance separates baseline stability from rapid experimentation.",
+        "direct_experience": "Observed in enterprise architecture governance programs.",
+        "evidence_items": [
+          {
+            "statement": "Doctrine guide discussion of two-lane systems.",
+            "evidence_basis": "reported",
+            "source_locator": "https://anthonyveltri.com/guide/a-two-lane-system-protects-stability-and-enables-evolution/",
+            "verification_visibility": "public"
+          }
+        ],
+        "breaks_when": "Experimental lane shares unisolated credentials with production.",
+        "uncertainty": "Conceptual governance pattern.",
+        "prohibited_claims": [
+          "Do not treat lane separation as a substitute for access control."
+        ],
+        "related_offer": "Enterprise Architecture Retainer Package"
+      }
+    }
+  ]
+}

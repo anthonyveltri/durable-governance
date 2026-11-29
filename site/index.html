@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Durable Governance: Decision Gates for Commitment Delivery, Durability, and Continuity</title>
+  <meta name="description" content="Tools for testing what a commitment delivers in practice and whether it will hold through change. Worksheets, worked cases, and JSON Schemas. Developed by Anthony Veltri.">
+  <meta name="author" content="Anthony Veltri">
+  <link rel="canonical" href="https://anthonyveltri.github.io/durable-governance/">
+  <link rel="me" href="https://anthonyveltri.com/">
+  <link rel="me" href="https://orcid.org/0009-0009-8697-6103">
+  <link rel="me" href="https://github.com/anthonyveltri">
+  <link rel="stylesheet" href="/durable-governance/assets/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://anthonyveltri.com#person",
+        "name": "Anthony Veltri",
+        "url": "https://anthonyveltri.com/",
+        "jobTitle": "Federated Systems Enterprise Architect and Governance Practitioner",
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "New Hampshire",
+          "addressCountry": "US"
+        },
+        "sameAs": [
+          "https://orcid.org/0009-0009-8697-6103",
+          "https://github.com/anthonyveltri",
+          "https://scholar.google.com/citations?user=OX9BCIEAAAAJ&hl=en",
+          "https://www.linkedin.com/in/anthonyveltri/",
+          "https://eos.org/author/anthony-veltri",
+          "https://newhampshirebulletin.com/author/anthony-veltri/"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://anthonyveltri.github.io/durable-governance/#website",
+        "name": "Durable Governance",
+        "url": "https://anthonyveltri.github.io/durable-governance/",
+        "description": "Tools for testing what a commitment delivers in practice and whether it will hold through change. Worksheets, worked cases, and JSON Schemas. Developed by Anthony Veltri.",
+        "author": {
+          "@id": "https://anthonyveltri.com#person"
+        },
+        "license": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "@type": "CreativeWork",
+        "@id": "https://anthonyveltri.github.io/durable-governance/#instruments-and-schemas",
+        "name": "Durable Governance Specifications, JSON Schemas, Worksheets, and Worked Cases",
+        "url": "https://anthonyveltri.github.io/durable-governance/",
+        "version": "0.1.0",
+        "author": {
+          "@id": "https://anthonyveltri.com#person"
+        },
+        "license": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "@id": "https://github.com/anthonyveltri/durable-governance/tree/main/scripts",
+        "name": "durable-governance conformance validator (scripts/)",
+        "codeRepository": "https://github.com/anthonyveltri/durable-governance",
+        "url": "https://anthonyveltri.github.io/durable-governance/",
+        "version": "0.1.0",
+        "author": {
+          "@id": "https://anthonyveltri.com#person"
+        },
+        "license": "https://opensource.org/licenses/MIT"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-block">
+        <a class="brand-title" href="/durable-governance/">Durable Governance</a>
+        <span class="brand-sub">Tools for testing commitment delivery, durability, and continuity</span>
+      </div>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="/durable-governance/" aria-current="page">Overview</a>
+        <a href="/durable-governance/continuity-review/">Continuity Review</a>
+        <a href="/durable-governance/commitment-durability/">Commitment Durability</a>
+        <a href="/durable-governance/iso-42001-alignment/">ISO/IEC 42001 Evidence</a>
+        <a href="/durable-governance/blueprint/">Blueprint</a>
+        <a href="https://github.com/anthonyveltri/durable-governance">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero-block" aria-labelledby="page-title">
+      <h1 id="page-title">Durable Governance</h1>
+      <p class="byline-bar">
+        <strong>Developed by Anthony Veltri</strong>
+        (<a href="https://anthonyveltri.com/">anthonyveltri.com</a> &middot;
+        <a href="https://orcid.org/0009-0009-8697-6103">ORCID 0009-0009-8697-6103</a> &middot;
+        <a href="https://github.com/anthonyveltri/durable-governance">GitHub Repository</a>)
+      </p>
+
+      <p>
+        A requirement can be met while the outcome it was meant to protect remains exposed. If two ways of delivering a commitment satisfy the same written requirement, what does each one actually make possible for the people who rely on it? Durable Governance helps you compare those choices, identify what would demonstrate delivery, and decide what to make explicit before circumstances change.
+      </p>
+
+      <div class="contributions-box">
+        <p class="contributions-label">Core Methodological Contributions</p>
+        <ol class="contributions-list">
+          <li>Assessing institutional and vendor commitments route by route rather than as a single headline promise.</li>
+          <li>Testing whether an enforcement mechanism can intervene before a loss becomes irreversible.</li>
+          <li>Requiring a successor to demonstrate correct interpretation of selected records (operational readback) rather than merely attending a handoff meeting or signing an inventory sheet.</li>
+        </ol>
+      </div>
+
+      <p class="author-voice">
+        &ldquo;I developed these instruments to ask what a commitment leaves open. I want the people who depend on it to be able to see those choices, test what is actually delivered, and make the protections they need explicit.&rdquo;
+      </p>
+    </section>
+
+    <section id="decisions" aria-labelledby="decisions-heading">
+      <h2 id="decisions-heading">Sequence Your Review: Delivery First, Then Durability, Then Continuity</h2>
+      <p>
+        Testing whether an obligation holds starts by asking what fulfilling the written words actually delivers to the people who depend on the outcome, then checking whether explicit protections hold across routes to loss and organizational handoffs. Each worksheet fits inside an existing procurement review, change approval, or handoff meeting without new software or an extra committee, adding JSON Schemas only when teams want consistent validation across tools or over time. Evidence across this repository spans four distinct tiers: the dated public-record Bartlett snapshot (<code>2026-11-26</code>), synthetic and composite decision fixtures, first-party operational use gating AI maintenance on <a href="https://anthonyveltri.com/">The Practitioner Archive</a>, and executable conformance tests (which verify rule consistency, not field-trial efficacy).
+      </p>
+
+      <div class="decision-grid">
+        <article class="card">
+          <h3>1. Comparing Ways to Fulfill a Written Requirement</h3>
+          <p>
+            Two ways of fulfilling the same plan, retention notice, or contract clause can satisfy every written word while leaving daily execution very different. Compare what each variant delivers, what observable check distinguishes them, and what still remains unknown (<code>evidence_limit</code>) so you know what to ask for explicitly.
+          </p>
+          <p>
+            <strong>Companion Walkthrough &amp; Fixture:</strong> <a href="/durable-governance/commitment-durability/#compare-delivery">Compare Delivery Before Assessing Durability</a>
+          </p>
+          <div class="meta-row">
+            <a class="btn-link" href="/durable-governance/commitment-durability/#compare-delivery">Read Delivery Comparison</a>
+            <a class="btn-link btn-secondary" href="/durable-governance/examples/required-baseline-delivery-comparison.json">Companion Fixture JSON</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>2. Reviewing a Vendor Contract, AI Pledge, or Public Assurance</h3>
+          <p>
+            Once you know which protections matter, check each material route to loss, who can amend or waive the restriction, which exceptions or liability caps apply, and whether anyone can intervene before irreversible harm occurs. Separates reversal friction from current operational execution.
+          </p>
+          <p>
+            <strong>Instrument:</strong> <a href="/durable-governance/commitment-durability/">Commitment Durability Assessment (1.0 Draft)</a>
+          </p>
+          <div class="meta-row">
+            <a class="btn-link" href="/durable-governance/commitment-durability/">Open Specification &amp; AI Case</a>
+            <a class="btn-link btn-secondary" href="/durable-governance/templates/commitment-durability-v1.md">Markdown Worksheet</a>
+            <a class="btn-link btn-secondary" href="/durable-governance/templates/commitment-durability-v1.csv">CSV Template</a>
+            <a class="btn-link btn-secondary" href="/durable-governance/schemas/commitment-durability-v1.schema.json">JSON Schema</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>3. Approving a Reorganization, Facility/System Move, or Handoff</h3>
+          <p>
+            Before a reorganization, consolidation, facility move, or vendor offboarding, verify that the operational or scientific capability and the tacit context needed to run it can continue. Designed for two people together as a first-pass gate with a 30-minute target.
+          </p>
+          <p>
+            <strong>Instrument:</strong> <a href="/durable-governance/continuity-review/">Continuity Review Checklist (Version 4)</a>
+          </p>
+          <div class="meta-row">
+            <a class="btn-link" href="/durable-governance/continuity-review/">Open Checklist Guide</a>
+            <a class="btn-link btn-secondary" href="/durable-governance/templates/continuity-review-v4.md">Markdown Worksheet</a>
+            <a class="btn-link btn-secondary" href="/durable-governance/templates/continuity-review-v4.csv">CSV Template</a>
+            <a class="btn-link btn-secondary" href="/durable-governance/schemas/continuity-review-v4.schema.json">JSON Schema</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="bartlett-evidence" aria-labelledby="bartlett-heading">
+      <h2 id="bartlett-heading">Why Headline Promises Require Delivery and Route Testing</h2>
+      <article class="evidence-card">
+        <div class="evidence-header">
+          <h3>Public-Record Case: Bartlett Experimental Forest, New Hampshire</h3>
+          <span class="date-stamp">Frozen Public-Record Snapshot: 2026-11-26</span>
+        </div>
+        <p>
+          When an institution states publicly that a research site will be &ldquo;kept open,&rdquo; a headline reading treats the scientific capability as safe. Asking what that baseline leaves open separates public site retention from legal stay boundaries and day-to-day research operations.
+        </p>
+        <ul>
+          <li>
+            <strong>Public retention pledge (<span class="badge badge-mid">Level 2</span> on formal site closure):</strong>
+            The USDA Forest Service <a href="https://www.fs.usda.gov/about-agency/reorganization">reorganization page and retained-locations table</a> state that no experimental forests will be shut down, while listing the retained New Hampshire entry specifically as <code>&ldquo;Bartlett (housing only)&rdquo;</code>. Active oversight during 2026 (including <a href="https://indepthnh.org/2026/06/02/forest-experts-meet-with-goodlander-hoping-to-save-imperiled-bartlett-experimental-forest/">June 2026 onsite review at Bartlett with Rep. Maggie Goodlander and more than 50 forest experts and supporters</a>, <a href="https://goodlander.house.gov/media/press-releases/goodlander-pappas-introduce-bill-to-protect-forest-service-research-facilities-from-closure/">subsequent congressional research-facility protection announcements</a>, Sen. Jeanne Shaheen <a href="https://www.shaheen.senate.gov/news/press/shaheen-raises-concerns-about-usda-rural-development-reorganization">pressing USDA Secretary Brooke Rollins on Bartlett staffing and facilities</a>, securing a commitment to review plans and provide an answer while leaving staffing and facility protection open, and <a href="https://www.shaheen.senate.gov/news/press/shaheen-receives-award-at-new-hampshire-hospital-association-annual-meeting-visits-bartlett-experimental-forest-to-hear-updates-from-usda">visiting Bartlett for USDA updates</a>, alongside ongoing reporting in <a href="https://www.nhpr.org/nh-news/2026-10-25/bartlett-experimental-forest-still-faces-uncertainty-nh-usda">NHPR</a> and <a href="https://newhampshirebulletin.com/2026/10/16/after-the-announcement-who-owns-the-promise/"><em>New Hampshire Bulletin</em></a>) is already in place; reviewer judgment is that this active monitoring makes an unannounced formal site decommissioning unlikely to escape pre-loss reputational scrutiny, yet keeping housing on a retention list does not establish laboratory staffing, sample handling, or uninterrupted field measurements.
+          </li>
+          <li>
+            <strong>Judicial stay scope and carve-outs (<span class="badge badge-neutral">Unscored</span> at site level without internal records):</strong>
+            In <em>AFGE v. USDA</em>, No. 3:26-cv-09976-VC (N.D. Cal.), Paragraph 2 of the October 13, 2026 Section 705 stay order (<a href="https://www.fs.usda.gov/sites/default/files/107-order-granting-705-stay.pdf">Dkt. No. 107</a>; denial of request to lift or stay pending appeal reported <a href="https://www.govexec.com/management/2026/11/usdas-request-lift-stay-employee-relocations-denied-federal-judge/417087/">November 6, 2026</a>) supplies <span class="badge badge-high">Level 5A</span> restraint where it applies, staying covered USDA component office closures (including the Forest Service, excluding offices empty of staff on the applicable notification date) and out-of-area employee relocations/reassignments (excluding moves inside the National Capital Region), while Paragraph 7 leaves in place moves of employees who had already begun work at their new duty stations before September 14, 2026. On the public record alone, how Paragraph 2 interacts with <code>&ldquo;Bartlett (housing only)&rdquo;</code> for non-housing laboratories and specific support billets is unresolved.
+          </li>
+          <li>
+            <strong>Attrition, December 11 appropriations cutoff, and reviewed docket scope:</strong>
+            The stay does not govern voluntary departures, retirements, or site-level budget allotments. December 11, 2026 is the scheduled expiration of the continuing-resolution appropriations restrictions (<code>Pub. L. 119-103</code>) underlying the stay&rsquo;s statutory analysis (<code>Dkt. No. 107</code> carries no automatic end date of its own, though lapse or modification of the spending riders would let USDA move to lift or narrow the stay). Introduced legislation (<a href="https://www.govinfo.gov/app/details/BILLS-119hr9464ih">H.R. 9464</a>) is recorded separately by stage at <strong>zero current weight</strong> until enacted.
+          </li>
+        </ul>
+        <p>
+          <strong>Assessment finding as of 2026-11-26:</strong> No capability-wide summary rating is reported (<strong>Summary Withheld</strong>) because five material routes (property conveyance, laboratory facilities, personnel reassignments, unreplaced attrition, and site-level funding) remain <code>Unscored</code> on the public record and could lower the <code>Level 2</code> ceiling. October 13, 2026 Section 705 stay order (<code>Dkt. No. 107</code>) reviewed in full text; subsequent district-court denial of USDA&rsquo;s request to lift or stay the order pending appeal confirmed through contemporaneous reporting (<em>Government Executive</em>, November 6, 2026); later docket filings not reviewed in full text sit outside this <code>2026-11-26</code> snapshot.
+          Inspect the full <a href="/durable-governance/commitment-durability/#bartlett-case">seven-column Bartlett profile</a> or download <a href="/durable-governance/examples/bartlett-experimental-forest-v1.json">bartlett-experimental-forest-v1.json</a>.
+        </p>
+      </article>
+    </section>
+
+    <section id="companion-guides" aria-labelledby="guides-heading">
+      <h2 id="guides-heading">Standards Crosswalk and Software-Agnostic Blueprint</h2>
+      <div class="decision-grid">
+        <article class="card">
+          <h3>ISO/IEC 42001:2023 Operational Evidence Guide</h3>
+          <p>
+            Informative mapping showing where completed Continuity Reviews, Commitment Durability route profiles (such as pre-production Enterprise AI agreement reviews), and Practitioner Claim Records can supply operational decision evidence alongside an organization&rsquo;s AI Management System (AIMS) processes and Statement of Applicability.
+          </p>
+          <div class="meta-row">
+            <a class="btn-link btn-secondary" href="/durable-governance/iso-42001-alignment/">View ISO/IEC 42001 Crosswalk</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Evidentiary Architecture &amp; Archive Blueprint</h3>
+          <p>
+            Documents how <a href="https://anthonyveltri.com/">The Practitioner Archive</a> structures falsifiable <a href="/durable-governance/schemas/practitioner-claim-v1.schema.json">Practitioner Claim Records</a>, when schemas earn their keep across complexity and shared context, and AI agent readback gates. Paired with <a href="https://anthonyveltri.com/durable-governance/">Companion Field Note: Dimensional Lumber for the Next Guy (Why I Put Plain-Language Checklists Into JSON)</a>.
+          </p>
+          <div class="meta-row">
+            <a class="btn-link btn-secondary" href="/durable-governance/blueprint/">Read the Blueprint</a>
+            <a class="btn-link btn-secondary" href="https://anthonyveltri.com/durable-governance/">Companion Field Note</a>
+            <a class="btn-link btn-secondary" href="/durable-governance/examples/practitioner-claim-assurance-qualifiers-v1.json">Claim CLM-2026-021 JSON</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="citations" aria-labelledby="citations-heading">
+      <h2 id="citations-heading">Editions, Schemas, and How to Cite</h2>
+      <p>
+        Repository release versions (currently <code>0.1.0</code>; see <a href="/durable-governance/CITATION.cff">CITATION.cff</a> and <a href="/durable-governance/release-manifest.json">release-manifest.json</a>) track the combined repository bundle; use the <a href="https://github.com/anthonyveltri/durable-governance/tree/v0.1.0"><code>v0.1.0</code> tag permalink</a> to reproduce exact Release <code>0.1.0</code> contents when citing pre-Zenodo <code>1.0 Draft</code> artifacts (GitHub Release <code>v0.1.0</code> also records the full 40-character commit SHA permalink). When citing an instrument in a governance review, procurement memo, or publication, cite that instrument&rsquo;s specific edition and DOI:
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Instrument</th>
+              <th>Public Edition</th>
+              <th>JSON Schema (Draft 2020-12)</th>
+              <th>Citation &amp; Canonical Source</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong><a href="/durable-governance/continuity-review/">Continuity Review Checklist</a></strong></td>
+              <td><code>Version 4</code><br><small>(machine alias <code>4.0</code>)</small></td>
+              <td><a href="/durable-governance/schemas/continuity-review-v4.schema.json">continuity-review-v4.schema.json</a></td>
+              <td>
+                Version DOI: <a href="https://doi.org/10.5281/zenodo.24571958">10.5281/zenodo.24571958</a><br>
+                Concept DOI: <a href="https://doi.org/10.5281/zenodo.24571957">10.5281/zenodo.24571957</a><br>
+                Canonical page: <a href="https://anthonyveltri.com/continuity-review-checklist/">anthonyveltri.com/continuity-review-checklist/</a>
+              </td>
+            </tr>
+            <tr>
+              <td><strong><a href="/durable-governance/commitment-durability/">Commitment Durability Assessment: Specification</a></strong></td>
+              <td><code>1.0 Draft</code><br><small>(pre-Zenodo preview from internal <code>1.02</code>)</small></td>
+              <td><a href="/durable-governance/schemas/commitment-durability-v1.schema.json">commitment-durability-v1.schema.json</a><br><small>(I intend to keep this <code>1.0 Draft</code> schema available at its published URL)</small></td>
+              <td>
+                Zenodo v1.0 deposit pending (cite with <a href="https://github.com/anthonyveltri/durable-governance/tree/v0.1.0"><code>v0.1.0</code> tag permalink</a>).<br>
+                Diagnostic tool: <a href="https://anthonyveltri.com/commitment-durability-diagnostic/">anthonyveltri.com/commitment-durability-diagnostic/</a><br>
+                Living source: <a href="https://anthonyveltri.com/guide/doctrine-18-companion-the-five-levels-of-commitment-durability/">Doctrine 18 Companion</a>
+              </td>
+            </tr>
+            <tr>
+              <td><strong><a href="/durable-governance/blueprint/#practitioner-claim-record">Practitioner Claim Record</a></strong></td>
+              <td><code>1.0</code></td>
+              <td><a href="/durable-governance/schemas/practitioner-claim-v1.schema.json">practitioner-claim-v1.schema.json</a></td>
+              <td>
+                Concept overview: <a href="https://anthonyveltri.com/concepts/what-is-a-practitioner-archive/">What Is a Practitioner Archive?</a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="pilot-box" id="pilot" aria-labelledby="pilot-heading">
+      <h2 id="pilot-heading">Discuss a Pilot or Implementation</h2>
+      <p>
+        I can lead a scoped pilot with your team. We will choose one pending decision, agree what evidence would change it, and run the review together. You leave with a completed decision record naming the owner for each open exposure, the specific evidence to obtain, the readiness deadline, and the explicit condition for proceeding or holding.
+      </p>
+      <ul>
+        <li><strong>Warm introductions (preferred):</strong> <a href="https://anthonyveltri.com/introductions/">anthonyveltri.com/introductions/</a></li>
+        <li><strong>Direct project or evaluation inquiries:</strong> <a href="https://anthonyveltri.com/contact/">anthonyveltri.com/contact/</a></li>
+        <li><strong>Evaluator and editor orientation (3-minute overview):</strong> <a href="https://anthonyveltri.com/evaluators/">anthonyveltri.com/evaluators/</a></li>
+      </ul>
+      <p>
+        <small>Authorship and governance boundary: Anthony Veltri developed these instruments and can lead or review their application. Adopting organizations retain sole authority for operational decisions, legal counsel, and risk acceptance.</small>
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        Developed by <strong>Anthony Veltri</strong> (<a href="https://orcid.org/0009-0009-8697-6103">ORCID 0009-0009-8697-6103</a>).
+        Specifications, schemas, worksheets, worked examples, companion fixtures, and documentation are licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; validation scripts are licensed under the MIT License.
+      </div>
+      <div class="footer-links">
+        <a href="https://anthonyveltri.com/">The Practitioner Archive</a>
+        <a href="https://anthonyveltri.com/evaluators/">For Evaluators</a>
+        <a href="https://github.com/anthonyveltri/durable-governance">GitHub Repository</a>
+        <a href="/durable-governance/CITATION.cff">CITATION.cff</a>
+        <a href="/durable-governance/release-manifest.json">release-manifest.json</a>
+        <a href="/durable-governance/llms.txt">llms.txt</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

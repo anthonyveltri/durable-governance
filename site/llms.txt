@@ -1,0 +1,74 @@
+# Durable Governance
+
+> Tools for testing what a commitment delivers in practice and whether it will hold through change. Worksheets, worked cases, and JSON Schemas. Developed by Anthony Veltri (ORCID 0009-0009-8697-6103).
+
+Author: Anthony Veltri (`https://anthonyveltri.com#person`)
+Canonical Archive: https://anthonyveltri.com/
+ORCID: https://orcid.org/0009-0009-8697-6103
+Google Scholar: https://scholar.google.com/citations?user=OX9BCIEAAAAJ&hl=en
+GitHub Repository: https://github.com/anthonyveltri/durable-governance
+License: CC BY 4.0 for specifications, schemas, worksheets, worked examples, companion fixtures, and documentation; MIT for validation scripts.
+
+## Opening Premise and Methodological Contributions
+
+A requirement can be met while the outcome it was meant to protect remains exposed. If two ways of delivering a commitment satisfy the same written requirement, what does each one actually make possible for the people who rely on it? Durable Governance helps you compare those choices, identify what would demonstrate delivery, and decide what to make explicit before circumstances change.
+
+1. Assessing institutional and vendor commitments route by route rather than as a single headline promise.
+2. Testing whether an enforcement mechanism can intervene before a loss becomes irreversible.
+3. Requiring a successor to demonstrate correct interpretation of selected records (operational readback) rather than merely attending a handoff meeting or signing an inventory sheet.
+
+## Documentation Pages
+
+- [Durable Governance Overview](https://anthonyveltri.github.io/durable-governance/): Sequenced workflow (delivery comparison -> commitment durability -> continuity review), dated Bartlett Experimental Forest public-record card, and pilot pathway.
+- [Commitment Durability Assessment: Specification (1.0 Draft)](https://anthonyveltri.github.io/durable-governance/commitment-durability/): Opens with Compare Delivery Before Assessing Durability (synthetic school PT consultation + infrastructure parallel + 4-part Usability Acceptance Check), Enterprise AI buyer authorization case, full 1.0 Draft specification, 12 normative test cases, and Bartlett worked case.
+- [Continuity Review Checklist (Version 4)](https://anthonyveltri.github.io/durable-governance/continuity-review/): First-pass 30-minute review gate before reorganizations, closures, transfers, or offboarding (Zenodo Version DOI: 10.5281/zenodo.24571958; Concept DOI: 10.5281/zenodo.24571957).
+- [Examples of Operational Evidence for Selected ISO/IEC 42001:2023 Requirements and Controls](https://anthonyveltri.github.io/durable-governance/iso-42001-alignment/): Informative crosswalk mapping repository decision records alongside AI Management System (AIMS) clauses and Annex A controls.
+- [Evidentiary Architecture and Practitioner Archive Blueprint](https://anthonyveltri.github.io/durable-governance/blueprint/): Method and authorship, two-sided route inquiry, When Schemas Earn Their Keep (complexity, shared context, DDIL, and risk), portable Baseline Delivery Comparison configuration guide, software-agnostic design note, eight-step claim elicitation loop, first-party AI agent readback gates, and portable relational data model.
+
+## JSON Schemas (Draft 2020-12) and Release Metadata
+
+- [Continuity Review Checklist v4 Schema](https://anthonyveltri.github.io/durable-governance/schemas/continuity-review-v4.schema.json): Enforces six-section structure, verified-layer evidence references, and Mitigate transfer holds.
+- [Commitment Durability Assessment v1 Schema](https://anthonyveltri.github.io/durable-governance/schemas/commitment-durability-v1.schema.json): Enforces seven-column route profile, zero-weight pending items, independent execution status, and summary withholding rules.
+- [Practitioner Claim Record v1 Schema](https://anthonyveltri.github.io/durable-governance/schemas/practitioner-claim-v1.schema.json): Defines 26 fields (6 required core fields: claim_statement, direct_experience, evidence_items, breaks_when, uncertainty, prohibited_claims; plus 20 optional fields for thin-context, high-consequence work).
+- [Release Manifest](https://anthonyveltri.github.io/durable-governance/release-manifest.json): Machine-readable map separating instrument editions, companion fixtures, schema versions, and DOI status.
+- [Citation Metadata (CFF 1.2.0)](https://anthonyveltri.github.io/durable-governance/CITATION.cff): Repository and instrument citation metadata.
+
+## Portable Worksheets, Worked JSON Examples, and Companion Fixture
+
+- [Companion Fixture: Required Baseline vs. Delivered Support Comparison (JSON)](https://anthonyveltri.github.io/durable-governance/examples/required-baseline-delivery-comparison.json): Compares delivery variants under a shared requirement with statement-basis labels, delivery checks, and evidence limits.
+- [Continuity Review Worksheet (Markdown)](https://anthonyveltri.github.io/durable-governance/templates/continuity-review-v4.md)
+- [Continuity Review Worksheet (CSV)](https://anthonyveltri.github.io/durable-governance/templates/continuity-review-v4.csv)
+- [Commitment Durability Worksheet (Markdown)](https://anthonyveltri.github.io/durable-governance/templates/commitment-durability-v1.md)
+- [Commitment Durability Worksheet (CSV)](https://anthonyveltri.github.io/durable-governance/templates/commitment-durability-v1.csv)
+- [Worked Case: Field Station 40-Year Sample Archive Transfer (JSON)](https://anthonyveltri.github.io/durable-governance/examples/continuity-review-field-station-v4.json)
+- [Worked Case: Bartlett Experimental Forest Public-Record Snapshot 2026-11-26 (JSON)](https://anthonyveltri.github.io/durable-governance/examples/bartlett-experimental-forest-v1.json)
+- [Worked Case: Composite Enterprise AI Service Agreement (JSON)](https://anthonyveltri.github.io/durable-governance/examples/enterprise-ai-service-agreement-v1.json)
+- [Worked Case: Practitioner Claim Record CLM-2026-021 on Headline Assurances Without Operational Qualifiers (JSON)](https://anthonyveltri.github.io/durable-governance/examples/practitioner-claim-assurance-qualifiers-v1.json)
+- [Worked Case: Practitioner Claim Record on Operational Readback (JSON)](https://anthonyveltri.github.io/durable-governance/examples/practitioner-claim-readback-gate-v1.json)
+
+## Canonical Sources on The Practitioner Archive (anthonyveltri.com)
+
+- [Companion Field Note: Dimensional Lumber for the Next Guy (Why I Put Plain-Language Checklists Into JSON)](https://anthonyveltri.com/durable-governance/): Plain-language companion essay explaining why and when plain-language worksheets and JSON Schemas earn their keep.
+- [Evaluators & Editors Start Here](https://anthonyveltri.com/evaluators/): Structured orientation connecting capabilities, peer-reviewed publications, and operational evidence.
+- [Continuity Review Checklist (Canonical Tool Page)](https://anthonyveltri.com/continuity-review-checklist/): AGU26 open-access worksheet overview and downloadable PDF.
+- [Commitment Durability Diagnostic (Canonical Tool Page)](https://anthonyveltri.com/commitment-durability-diagnostic/): Standalone diagnostic and practice scenarios.
+- [Doctrine 18 Companion: The Five Levels of Commitment Durability](https://anthonyveltri.com/guide/doctrine-18-companion-the-five-levels-of-commitment-durability/): Living explanatory source and notes for Commitment Durability rules.
+- [Doctrine 25: The Five Stewardship Layers](https://anthonyveltri.com/guide/doctrine-25-the-five-stewardship-layers-a-diagnostic-taxonomy/): Diagnostic taxonomy across operational capacity, custodial integrity, internal governance, external protection, and translational accountability.
+- [Doctrine 24: Stewardship Places the Burden on the Steward, Not the Parties](https://anthonyveltri.com/guide/doctrine-24-stewardship-places-the-burden-on-the-steward-not-the-parties/): Interface stewardship responsibility in federated systems.
+- [Federation Without Owners: An Interface Stewardship Lab for Cross-Boundary Ecosystems](https://anthonyveltri.com/federation-without-owners-interface-stewardship-lab/): Applied laboratory for cross-boundary coordination without centralized authority.
+- [Pattern-Matching as Operational Knowledge: Why Expertise Requires Documentation](https://anthonyveltri.com/pattern-matching-as-operational-knowledge-why-expertise-requires-documentation/): Why practiced pattern retrieval (operational fluency) requires explicit documentation across handoffs and unfamiliar boundaries.
+- [Field Note: The Gift of Weaponized Compliance](https://anthonyveltri.com/field-note-the-gift-of-weaponized-compliance/): How ambiguous tasking and temporary detail rotations expose unstated operational parameters and lost Use Books.
+- [Field Note: The 1790 Farmhouse and What It Taught Me About Stewardship](https://anthonyveltri.com/field-note-the-1790-farmhouse-and-what-it-taught-me-about-stewardship/): Inferring load-bearing intent before pulling an oak pin in inherited infrastructure.
+- [AI As an Agent of Agents: Federation's New Middle Layer](https://anthonyveltri.com/ai-as-an-agent-of-agents-federations-new-middle-layer/): Placing agentic coordination at cross-system interfaces without forced centralization.
+- [Evidence Does Not Implement Itself: Why Science Needs Stewards at the Policy-Implementation Seam](https://anthonyveltri.com/evidence-does-not-implement-itself-why-science-needs-stewards-at-the-policy-implementation-seam/): Translational stewardship across the science-policy seam.
+- [Field Note: Loosely Coupled Power Grabs](https://anthonyveltri.com/field-note-loosely-coupled-power-grabs/): Origin of the constraint clock and ratchet clock distinction.
+- [Start Here: Introductions](https://anthonyveltri.com/introductions/) and [Contact](https://anthonyveltri.com/contact/): Pathways to discuss a scoped pilot, implementation, or reference stack replication.
+
+## Peer-Reviewed Journal Publications, Opinion Articles, and Public Commentaries
+
+- [Federation Cannot Replace Stewardship: Governing the Calibration Chain in Continental-Scale Observation Networks](https://doi.org/10.1175/BAMS-D-26-0091.1) (*Bulletin of the American Meteorological Society*, peer-reviewed AMS journal article, 2026)
+- [Governance of Long-Term Scientific Infrastructure: Public Value Does Not Protect Itself](https://doi.org/10.1029/2026CN000346) (*Perspectives of Earth and Space Scientists*, peer-reviewed AGU journal article, 2026)
+- [The Governance Gap Threatening Long-Term Ecological Archives](https://doi.org/10.1029/2026EO260172) (*Eos* Opinion article, editorially reviewed, 2026)
+- [Forum Response in Building a Knowledge Commons](https://issues.org/environmental-knowledge-commons-dosemagen-ottinger-forum/) (*Issues in Science and Technology*, 2026)
+- [After the Announcement, Who Owns the Promise?](https://newhampshirebulletin.com/2026/10/16/after-the-announcement-who-owns-the-promise/) (*New Hampshire Bulletin*, October 16, 2026)
+- [The Governance Failure at Hubbard Brook: Why New Hampshire Must Demand a Transition Plan](https://newhampshirebulletin.com/2026/04/08/the-governance-failure-at-hubbard-brook-why-new-hampshire-must-demand-a-transition-plan/) (*New Hampshire Bulletin*, April 8, 2026)

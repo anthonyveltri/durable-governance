@@ -1,0 +1,46 @@
+{
+  "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/practitioner-claim-v1.schema.json",
+  "claim_id": "CLM-2026-021",
+  "version": "1.0.0",
+  "author": "https://anthonyveltri.com#person",
+  "license": "CC BY 4.0",
+  "last_updated": "2026-11-28",
+  "diagnostic_pattern": "Headline Assurance Without Operational Qualifiers",
+  "claim_statement": "When an institution or vendor states that a capability or requirement has been kept, narrative assurances alone fail to establish what the next operator or relying party can still do unless paired with observable delivery checks, traceable authority, and explicit records of qualifiers, uncertainty, and break conditions.",
+  "direct_experience": "Observed across federal enterprise programs, Forest Service policy and Federal Register coordination, supervisory and operational handoffs, wildland fire training and Fireline EMT certification, and maintaining 1790s post-and-beam infrastructure.",
+  "evidence_items": [
+    {
+      "statement": "The USDA Forest Service reorganization page listed 'Bartlett (housing only)' among retained research facilities in the September 2026 decision, on the same page stating that all experimental forests and ranges remain open and operational. The listing establishes retained housing space while leaving plot access, sample processing, and long-term research continuity open to verification.",
+      "evidence_basis": "reported",
+      "source_locator": "https://www.fs.usda.gov/about-agency/reorganization"
+    },
+    {
+      "statement": "In a 2010 Willamette Valley supervisory transition, a retiring union steward showed how ambiguous tasking ('store this data') pushes five unstated decisions back to the supervisor; the later departure into a succession of temporary details left no named successor to receive that context or the office's early edition of the Use Book.",
+      "evidence_basis": "observed",
+      "source_locator": "https://anthonyveltri.com/field-note-the-gift-of-weaponized-compliance/"
+    },
+    {
+      "statement": "Serving as Forest Service Federal Register Notice Officer showed that valid public forms trace through statute, regulation, and Manual or Handbook directives, separating enforceable authority from both uncodified supervisor preferences and informal local workarounds.",
+      "evidence_basis": "observed",
+      "source_locator": "https://anthonyveltri.com/durable-governance/"
+    },
+    {
+      "statement": "Repairing 1790s post-and-beam framing and maintaining pre-grid hand tools without written records forces successors to infer load-bearing intent and tool preparation (such as peening versus honing a scythe blade) before altering existing structure.",
+      "evidence_basis": "observed",
+      "source_locator": "https://anthonyveltri.com/field-note-the-1790-farmhouse-and-what-it-taught-me-about-stewardship/"
+    }
+  ],
+  "mechanism": "Headline assurances and shared daily context hide which dependencies carry the load; once budgets tighten, staff rotate through temporary details, or AI workflows summarize documents, reassuring labels persist while qualifiers, unverified operational routes, and tacit constraints drop out.",
+  "applies_when": "Commitments, reorganizations, or operational handoffs cross organizational boundaries, carry high consequence of error, outlive current staff, or pass through automated AI retrieval and summarization tools.",
+  "breaks_when": "In high-shared-context, low-complexity, low-consequence work where people coordinate face to face, multi-field records add friction without improving outcomes. When there is no time to deliberate, the record shrinks to a short structure trained in beforehand rather than a long-form record.",
+  "counterexample": "When a rural district counter ran out of printed Christmas tree tags, a recorded fee, a receipt, and a radio call to patrol let a family proceed: a narrative assurance plus shared local context established what the family could do, at low stakes and for one afternoon, without a formal record of authority. This account is reported, not witnessed.",
+  "edge_case": "A retiring union steward's spoken advice transferred real operational context to one successor in one conversation, then did not survive the next transition, when the position passed through temporary details. Narrative handoff held between two people in a room and failed across a chain.",
+  "positive_examples": "In a wildland fire medical emergency, care is not delayed to complete a form, yet the Medical Incident Report (eight numbered sections on the ICS-206 WF medical plan) is still transmitted, because the crew's shared context ends at the edge of the crew and dispatch, flight crews, and hospitals receive only what the structured report carries.",
+  "uncertainty": "Schema validation confirms only that sources, qualifiers, delivery checks, uncertainties, and prohibited claims were recorded; it does not establish that an underlying laboratory, plot network, or vendor safeguard is funded, staffed, or operating in practice.",
+  "prohibited_claims": [
+    "Do not claim that schema validation proves real-world continuity.",
+    "Do not claim that 'Bartlett (housing only)' by itself proves field research has ended.",
+    "Do not claim that informal local workarounds carry formal regulatory authority.",
+    "Do not claim that every team requires a full archive schema."
+  ]
+}

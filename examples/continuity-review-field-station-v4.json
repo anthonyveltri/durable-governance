@@ -1,0 +1,110 @@
+{
+  "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/continuity-review-v4.schema.json",
+  "instrument_edition": "4.0",
+  "evidence_context": "hypothetical_worked_case",
+  "header": {
+    "capability_under_review": "40-year watershed soil and water sample archive and analytical context",
+    "pending_action": "Close field station laboratory and relocate physical sample archive to regional repository",
+    "reviewer": "Field Station Lead Scientist and Regional Research Program Officer",
+    "action_date": "2027-09-01"
+  },
+  "what_must_continue": {
+    "capability_one_sentence": "Preserve retrievable physical watershed samples alongside the calibration, batch-compromise, and method-change history required for valid multi-decade chemical reanalysis.",
+    "who_relies_and_what_depends": "Station hydrologists, three external university biogeochemistry groups, and regional water-quality baseline assessments.",
+    "consulted_status": "Internal station staff and receiving repository director consulted; external university investigators and regional water-quality users not yet consulted."
+  },
+  "exposure_layers": {
+    "translation": {
+      "status": "unresolved",
+      "notes": "Draft laboratory closure memorandum budgets box transport only and does not mention the sample log, storage temperature history, or method notes."
+    },
+    "external_protection": {
+      "status": "verified",
+      "evidence_reference": "Cooperative Watershed Research Agreement Section 6.2 (2022-2029), requiring 90-day partner notice before restricting archive access.",
+      "notes": "Written notice to external university research groups has not yet been sent under Section 6.2 (which applies before restricting archive access), and no owner has confirmed whether transit and intake suspension trigger that notice requirement ahead of a latest 2027-06-03 deadline (90 days before 2027-09-01)."
+    },
+    "internal_governance": {
+      "status": "unresolved",
+      "notes": "No transfer acceptance gate existed prior to this review; closure approval assumed physical delivery equaled continuity."
+    },
+    "custody": {
+      "status": "unresolved",
+      "notes": "Regional repository agreed to shelve boxes, but no role has accepted custody of sample ledger notebooks, freezer excursion logs, or method-change annotations."
+    },
+    "operations": {
+      "status": "unresolved",
+      "notes": "Senior laboratory technician holding tacit method-change history retires in month 8 (2027-07-31); receiving repository has not assigned an intake specialist."
+    }
+  },
+  "dependencies": {
+    "people": {
+      "current_holder": "Senior laboratory technician (retiring 2027-07-31) and station principal investigator",
+      "action_weakens_it": "Yes; laboratory closure eliminates the technician billet and separates sample boxes from station staff.",
+      "fallback_if_lost": "No trained backup currently able to reconcile legacy sample codes against pre-2008 ledger notebooks."
+    },
+    "facilities_and_equipment": {
+      "current_holder": "Field station climate-controlled archive room and cold-storage units",
+      "action_weakens_it": "Yes; decommissions station storage and requires refrigerated transit to regional repository.",
+      "fallback_if_lost": "Regional repository Vault B has sufficient capacity once shelf allocation and temperature logging are confirmed."
+    },
+    "agreements_and_permits": {
+      "current_holder": "Station administration under Cooperative Watershed Research Agreement (2022-2029)",
+      "action_weakens_it": "Yes; inter-unit custody memorandum currently covers physical crate storage only, omitting metadata curation and external researcher loan terms.",
+      "fallback_if_lost": "Amend inter-unit custody memorandum before shipment."
+    },
+    "funding": {
+      "current_holder": "Field station operating line item",
+      "action_weakens_it": "Yes; station laboratory operating funds terminate at closure with only one-time moving funds allocated.",
+      "fallback_if_lost": "Regional repository core curation budget must explicitly absorb ongoing storage and retrieval labor."
+    },
+    "interpretive_context": {
+      "current_holder": "Paper sample logs, freezer excursion sheets, and tacit batch-anomaly knowledge held by retiring technician",
+      "action_weakens_it": "Yes; shipping boxes without verified ledger reconciliation and successor readback severs usability of pre-2008 samples.",
+      "fallback_if_lost": "None once technician departs without structured documentation and verified successor readback."
+    }
+  },
+  "record_and_context": {
+    "data_and_samples_survival": {
+      "planned": true,
+      "verified": false,
+      "notes": "Regional repository Vault B space reserved; continuous transit temperature plan pending verification."
+    },
+    "method_and_calibration_history_documented": {
+      "planned": true,
+      "verified": false,
+      "notes": "Digitization and annotation of 1987-2026 method changes, acid-wash protocol shifts, and compromised storm-event batches scheduled before month 6."
+    },
+    "successor_demonstrated_interpretation": {
+      "planned": true,
+      "verified": false,
+      "notes": "Receiving curation specialist must independently reconstruct provenance, method caveats, and batch exclusions for three blinded sample series before 2027-07-15."
+    }
+  },
+  "last_recoverable_decision_point": {
+    "readiness_deadline": "2027-07-15 (two weeks prior to senior technician retirement on 2027-07-31, month 8)",
+    "readiness_deadline_date": "2027-07-15",
+    "irreversible_exposure": "Crate shipment or technician departure on 2027-07-31 without reconciled sample logs and demonstrated successor interpretation renders compromised batches indistinguishable from valid baseline samples.",
+    "accountable_role_through_transfer": "Regional Repository Curator",
+    "acknowledged_on": "2026-11-28",
+    "latest_mitigation_authorization_date": "2027-02-01"
+  },
+  "decision_gate": {
+    "decision_status": "recorded",
+    "selected_exit": "mitigate",
+    "escalation_triggered": false,
+    "readiness_finding_withheld": false,
+    "transfer_clearance_claimed": false,
+    "mitigation_action": "Preparation is approved, but physical archive shipment holds until (1) station administration and counsel confirm Section 6.2 notice applicability for transit/intake suspension and issue written partner notice to external university research groups no later than 2027-06-03 (at least 90 days before the 2027-09-01 move), (2) custody memorandum is amended to include sample logs, storage history, and external researcher access, (3) repository verifies physical box inventory against the master sample log, and (4) designated successor passes blinded operational readback on three historical sample series.",
+    "mitigation_owner": "Regional Repository Curator and Field Station Lead Scientist",
+    "verified_complete_target_date": "2027-07-15",
+    "transfer_hold_until_verified": true,
+    "specification_or_acceptance_criteria_reference": "Archive Transfer Acceptance Protocol FS-ARC-2027-04 (100 percent crate-to-ledger reconciliation plus 3-of-3 blinded sample history readbacks verified by retiring technician).",
+    "approving_role_and_date": {
+      "approving_role": "Regional Research Director",
+      "approval_date": "2026-11-28"
+    },
+    "escalation_route_if_unresolved": "Associate Deputy Director for Research Operations if mitigation milestones slip past 2027-05-15.",
+    "revisit_when": "2027-05-15 midpoint check, 2027-07-15 verification gate, or immediately if technician departure date advances.",
+    "gate_notes": "Adapted from the hypothetical worked case in Continuity Review Checklist Version 4 by Anthony Veltri (https://doi.org/10.5281/zenodo.24571958, CC BY 4.0). The review did not stop the laboratory closure; it changed what had to be true before the archive move counted as complete."
+  }
+}

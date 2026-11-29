@@ -1,0 +1,77 @@
+{
+  "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/practitioner-claim-v1.schema.json",
+  "claim_id": "claim-handoff-operational-readback-001",
+  "version": "1.0.0",
+  "author": "https://anthonyveltri.com#person",
+  "license": "CC BY 4.0",
+  "last_updated": "2026-11-28",
+  "domain_type": "resilience_and_operations",
+  "diagnostic_pattern": "Boxes Moved, Context Lost",
+  "claim_statement": "During an operational or archival handoff, requiring the receiving steward to interpret selected historical records unassisted exposes tacit-context gaps that inventory sign-off and passive walkthrough meetings miss.",
+  "claim_body": "Standard transition checklists verify that files, credentials, or physical sample boxes arrived at the destination and that a briefing call occurred. Neither check tests whether the receiver can distinguish valid historical records from known anomalies, calibration shifts, or undocumented workarounds. Operational readback reverses the direction of proof: the outgoing holder selects representative complex records and observes whether the successor reaches sound operational interpretations without coaching.",
+  "direct_experience": "Observed across federal mission-system transitions, disaster-response shift turnovers, and scientific data-stewardship reviews where outgoing leads conducted live record walkthroughs; operational agency identifiers and internal system names are omitted so the procedural lesson travels without sensitive program details.",
+  "evidence_items": [
+    {
+      "statement": "In multi-agency geospatial and operational transitions, passive turnover briefings routinely closed with green checklist status while incoming operators could not identify which upstream feeds carried unflagged latency or legacy schema exceptions until tested on live records.",
+      "evidence_basis": "observed",
+      "source_locator": "restricted:redacted-federal-transition-notes-2006-2024",
+      "verification_visibility": "redacted",
+      "verification_limit_note": "Program-specific system names and agency transition logs are withheld; outside readers can evaluate the procedural test directly rather than auditing the historical federal tickets."
+    },
+    {
+      "statement": "Air traffic control readback/hearback procedures treat controller-pilot acknowledgment as mutual verification rather than passive receipt, catching misheard clearances before execution.",
+      "evidence_basis": "reported",
+      "source_locator": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html",
+      "verification_visibility": "public"
+    },
+    {
+      "statement": "Clinical patient-safety handoff syntheses identify passive one-way information transfer as a recurring source of omission errors and recommend structured receiver verification.",
+      "evidence_basis": "reported",
+      "source_locator": "https://psnet.ahrq.gov/primer/handoffs",
+      "verification_visibility": "public"
+    },
+    {
+      "statement": "In continental-scale Earth observation networks, preserving raw time-series files without unbroken calibration and site-change stewardship degrades multi-decadal comparability.",
+      "evidence_basis": "reported",
+      "source_locator": "https://doi.org/10.1175/BAMS-D-26-0091.1",
+      "verification_visibility": "public"
+    },
+    {
+      "statement": "Hypothetical field-station laboratory closure where a receiving curator must interpret three blinded sample histories before senior technician retirement in month 8.",
+      "evidence_basis": "illustrative",
+      "source_locator": "fixture:continuity-review-v4-field-station-archive",
+      "verification_visibility": "fixture"
+    }
+  ],
+  "truth_anchors": [
+    {
+      "fact": "Continuity Review Checklist Version 4 operationalizes successor record interpretation as Section 4 Item 3.",
+      "citation": "https://doi.org/10.5281/zenodo.24571958"
+    },
+    {
+      "fact": "Calibration-chain stewardship synthesis published in Bulletin of the American Meteorological Society (2026).",
+      "citation": "https://doi.org/10.1175/BAMS-D-26-0091.1"
+    }
+  ],
+  "mechanism": "Outgoing specialists compress years of exception handling into shorthand during verbal briefings, and incoming staff rarely know which unstated assumptions they lack. Blinded interpretation of real historical records forces implicit assumptions into observable errors while the outgoing specialist is still available to correct them.",
+  "applies_when": "A capability depends on longitudinal records, calibration history, exception rules, or operational judgment accumulated across schema or equipment changes, and the outgoing holder is still reachable during a bounded transition window.",
+  "breaks_when": "The outgoing specialist has already departed, the selected test records omit rare seasonal or crisis-mode exceptions, or management treats a scripted rehearsal on trivial records as demonstrated readiness.",
+  "counterexample": "Routine replacement of standardized, stateless network hardware covered by automated configuration-as-code tests where zero historical interpretation is required to restore service.",
+  "edge_case": "Emergency continuity transfers after sudden incapacitation where no outgoing steward is available to grade the readback; in that case, readback shifts into forensic cross-checking against independent partner records.",
+  "positive_examples": "Before closing a field station laboratory, requiring the receiving regional repository curator to interpret three blinded historical sample series surfaces missing acid-wash and storm-batch caveats while the retiring technician can still document them.",
+  "failure_modes": "Performative readback: selecting three clean, recent records with zero anomalies so the gate passes quickly without testing pre-migration or compromised batches.",
+  "signals": "Transfer plan tracks crate shipment dates, repository folder permissions, and briefing attendance, while naming zero specific historical anomalies the successor must explain.",
+  "tests": "Select three non-trivial historical records spanning at least one method, schema, or leadership change; ask the incoming steward to explain fitness for use and exclusions using only transferred documentation; verify conclusions with the outgoing steward.",
+  "decision_implications": "Gate final transfer sign-off (Mitigate exit with transfer hold) on documented readback completion ahead of the outgoing specialist's departure date rather than on physical asset delivery.",
+  "uncertainty": "Observational practitioner synthesis and cross-domain analogy; does not establish a quantified error-reduction percentage across institutional archives or guarantee that three sampled records capture every latent edge case.",
+  "prohibited_claims": [
+    "Do not claim that passing a three-record operational readback guarantees zero post-transfer interpretation errors.",
+    "Do not present this claim as a statistically validated empirical trial.",
+    "Do not infer bad faith or negligence from an organization's reliance on standard inventory checklists."
+  ],
+  "source_urls": [
+    "https://anthonyveltri.com/continuity-review-checklist/",
+    "https://doi.org/10.5281/zenodo.24571958",
+    "https://doi.org/10.1175/BAMS-D-26-0091.1"
+  ]
+}

@@ -1,0 +1,87 @@
+cff-version: 1.2.0
+title: "durable-governance: Decision Gates for Commitment Delivery, Durability, and Operational Continuity"
+message: >-
+  Cite this repository metadata for the combined durable-governance toolkit and
+  validation suite. When citing a specific governance instrument in an assessment
+  or publication, cite that instrument's own edition and DOI (listed under
+  references and on each instrument page) rather than the repository version.
+  Original specifications, schemas, templates, examples, and documentation are
+  licensed under CC BY 4.0; validation scripts under scripts/ are licensed under MIT.
+type: software
+version: "0.1.0"
+date-released: "2026-11-29"
+abstract: >-
+  Tools for testing what a commitment delivers in practice and whether it will
+  hold through change. Worksheets, worked cases, and JSON Schemas. Developed by
+  Anthony Veltri.
+authors:
+  - family-names: Veltri
+    given-names: Anthony
+    orcid: "https://orcid.org/0009-0009-8697-6103"
+    website: "https://anthonyveltri.com/"
+repository-code: "https://github.com/anthonyveltri/durable-governance"
+url: "https://anthonyveltri.github.io/durable-governance/"
+keywords:
+  - governance
+  - baseline delivery comparison
+  - operational continuity
+  - commitment durability
+  - stewardship
+  - enterprise AI governance
+  - scientific infrastructure
+  - json-schema
+references:
+  - type: generic
+    title: "Continuity Review Checklist (Version 4)"
+    authors:
+      - family-names: Veltri
+        given-names: Anthony
+        orcid: "https://orcid.org/0009-0009-8697-6103"
+    year: 2026
+    version: "Version 4 (machine alias 4.0)"
+    doi: "10.5281/zenodo.24571958"
+    identifiers:
+      - type: doi
+        value: "10.5281/zenodo.24571957"
+        description: "Concept DOI resolving to the latest edition of Continuity Review Checklist"
+    url: "https://anthonyveltri.com/continuity-review-checklist/"
+    license: CC-BY-4.0
+  - type: generic
+    title: "Commitment Durability Assessment: Specification (1.0 Draft)"
+    authors:
+      - family-names: Veltri
+        given-names: Anthony
+        orcid: "https://orcid.org/0009-0009-8697-6103"
+    year: 2026
+    version: "1.0 Draft"
+    url: "https://anthonyveltri.github.io/durable-governance/commitment-durability/"
+    notes: "Public preview draft prior to Zenodo v1.0 deposit; derived from Doctrine 18 Companion."
+    license: CC-BY-4.0
+  - type: article
+    title: "Federation Cannot Replace Stewardship: Governing the Calibration Chain in Continental-Scale Observation Networks"
+    authors:
+      - family-names: Veltri
+        given-names: Anthony
+        orcid: "https://orcid.org/0009-0009-8697-6103"
+    journal: "Bulletin of the American Meteorological Society"
+    year: 2026
+    doi: "10.1175/BAMS-D-26-0091.1"
+  - type: article
+    title: "Governance of Long-Term Scientific Infrastructure: Public Value Does Not Protect Itself"
+    authors:
+      - family-names: Veltri
+        given-names: Anthony
+        orcid: "https://orcid.org/0009-0009-8697-6103"
+    journal: "Perspectives of Earth and Space Scientists"
+    year: 2026
+    doi: "10.1029/2026CN000346"
+  - type: article
+    title: "The Governance Gap Threatening Long-Term Ecological Archives"
+    authors:
+      - family-names: Veltri
+        given-names: Anthony
+        orcid: "https://orcid.org/0009-0009-8697-6103"
+    journal: "Eos"
+    year: 2026
+    doi: "10.1029/2026EO260172"
+    notes: "Opinion article (editorially reviewed)"

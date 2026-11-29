@@ -1,0 +1,23 @@
+# Python virtual environments and caches
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local static site staging output
+_site/
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Private/source working files never published in repository
+*.docx
+*.jsonl
+*.bak
+

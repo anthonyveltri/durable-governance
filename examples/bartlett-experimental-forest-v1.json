@@ -1,0 +1,172 @@
+{
+  "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/commitment-durability-v1.schema.json",
+  "instrument_edition": "1.0 Draft",
+  "case_label": "Bartlett Experimental Forest (Public-Record Snapshot as of 2026-11-26)",
+  "headline_commitment": "USDA Forest Service public statement that no experimental forests will be shut down and retention table entry listing 'Bartlett (housing only)'.",
+  "assessment_date": "2026-11-26",
+  "assessment_period": {
+    "start_date": "2026-11-26",
+    "end_date": "2027-01-31",
+    "rationale": "Captures the December 11, 2026 scheduled expiration of continuing-resolution appropriations restrictions (Pub. L. 119-103) underlying the Section 705 stay analysis in AFGE v. USDA, No. 3:26-cv-09976-VC (N.D. Cal., Dkt. No. 107), and the near-term reorganization window. October 13, 2026 Section 705 stay order (Dkt. No. 107) reviewed in full text; subsequent district-court denial of USDA's request to lift or stay the order pending appeal confirmed through contemporaneous reporting (Government Executive, November 6, 2026); later docket filings not reviewed in full text sit outside this 2026-11-26 snapshot."
+  },
+  "actor": "U.S. Department of Agriculture (USDA) and USDA Forest Service",
+  "capability": "Continue onsite long-term ecological and forest management research at Bartlett Experimental Forest, New Hampshire, including laboratory support, field staffing, and continuous data custody.",
+  "material_impairment_threshold": "Any closure of non-housing research facilities, loss or out-of-area reassignment of essential onsite personnel without replacement, or interruption of operating funds that halts continuous field measurement or laboratory processing.",
+  "interdependencies": [
+    "Onsite scientific and technical personnel familiar with long-term plot histories",
+    "Laboratory and non-housing support facilities at Bartlett",
+    "Site-level operating funds allocated within Forest Service research accounts",
+    "Active judicial restraint under AFGE v. USDA, No. 3:26-cv-09976-VC (Dkt. No. 107), and underlying continuing-resolution appropriations restrictions (Pub. L. 119-103)"
+  ],
+  "stewardship_layers": [
+    "operational_capacity",
+    "custodial_integrity",
+    "external_governance_protection"
+  ],
+  "routes": [
+    {
+      "route_id": "bef-r1-formal-closure",
+      "materiality": "material",
+      "route_to_loss": "Formal closure of Bartlett as an experimental forest",
+      "protection_in_effect": "Agency public statement that no experimental forests will be shut down; Bartlett listed on agency reorganization retention table.",
+      "rating": "Level 2",
+      "reversal_and_enforcement": "The agency can revise its public statement or administrative posture. Active external oversight during 2026 includes June 2026 onsite review at Bartlett with Rep. Maggie Goodlander and more than 50 forest experts and supporters, Sen. Jeanne Shaheen pressing USDA Secretary Brooke Rollins on Bartlett staffing and facilities (securing a commitment to review plans and provide an answer while leaving staffing and facility protection open) and visiting Bartlett for USDA updates, and ongoing reporting in InDepthNH, NHPR, and New Hampshire Bulletin.",
+      "timing_comparison": "Documented 2026 congressional, scientific, and regional press oversight is already active; reviewer judgment is that this active external monitoring makes an unannounced formal site decommissioning unlikely to escape pre-loss reputational scrutiny.",
+      "execution": {
+        "execution_applicable": true,
+        "status": "unverified",
+        "steward": "unknown",
+        "evidence": "unknown (no internal implementing directive establishing site-level operating protections on the public record)",
+        "readiness_deadline": "unknown"
+      },
+      "expiry_or_next_decision": "No stated expiry; re-score upon closure of external scrutiny or new reorganization notice.",
+      "evidence_basis": "public_record_instrument",
+      "evidence_anchor": "USDA Forest Service Reorganization page and retained-locations table (https://www.fs.usda.gov/about-agency/reorganization, accessed 2026-11-26); InDepthNH onsite review report (2026-06-02, https://indepthnh.org/2026/06/02/forest-experts-meet-with-goodlander-hoping-to-save-imperiled-bartlett-experimental-forest/); Rep. Maggie Goodlander release (2026-06-25, https://goodlander.house.gov/media/press-releases/goodlander-pappas-introduce-bill-to-protect-forest-service-research-facilities-from-closure/); Sen. Jeanne Shaheen releases on pressing USDA leadership and visiting Bartlett (2026-07-29, https://www.shaheen.senate.gov/news/press/shaheen-raises-concerns-about-usda-rural-development-reorganization; 2026-10-20, https://www.shaheen.senate.gov/news/press/shaheen-receives-award-at-new-hampshire-hospital-association-annual-meeting-visits-bartlett-experimental-forest-to-hear-updates-from-usda); NHPR (2026-10-25, https://www.nhpr.org/nh-news/2026-10-25/bartlett-experimental-forest-still-faces-uncertainty-nh-usda); New Hampshire Bulletin (2026-10-16, https://newhampshirebulletin.com/2026/10/16/after-the-announcement-who-owns-the-promise/)."
+    },
+    {
+      "route_id": "bef-r2-property-disposal",
+      "materiality": "material",
+      "route_to_loss": "Disposal or conveyance of the Bartlett property",
+      "protection_in_effect": "Candidate protection: agency retention statement if read to bar property conveyance; statutory conveyance authorities and bars not confirmed in this public-record pass.",
+      "rating": "Unscored",
+      "reversal_and_enforcement": "Real-property disposal authority and any parcel-specific statutory bar were not confirmed on the public record for this snapshot.",
+      "timing_comparison": "No disposal notice on the public record as of 2026-11-26.",
+      "execution": {
+        "execution_applicable": false,
+        "status": "not_applicable",
+        "inapplicable_reason": "No confirmed property-conveyance control or active disposal proceeding identified on the public record."
+      },
+      "expiry_or_next_decision": "Next real-property or reorganization decision.",
+      "evidence_basis": "public_record_instrument",
+      "evidence_anchor": "USDA Forest Service Reorganization table listing 'Bartlett (housing only)' (https://www.fs.usda.gov/about-agency/reorganization, accessed 2026-11-26)."
+    },
+    {
+      "route_id": "bef-r3-lab-and-nonhousing-facilities",
+      "materiality": "material",
+      "route_to_loss": "Closure of the laboratory and other non-housing research facilities",
+      "protection_in_effect": "Candidate protection: Paragraph 2 of the October 13, 2026 Section 705 stay order in AFGE v. USDA, No. 3:26-cv-09976-VC (Dkt. No. 107), which stays covered USDA component office closures (including the Forest Service, excluding offices empty of staff on the applicable notification date), whereas the Forest Service retained table reads 'Bartlett (housing only)'.",
+      "rating": "Unscored",
+      "reversal_and_enforcement": "Agency management decides facility operations; federal district court enforces Dkt. No. 107 (which carries no automatic end date of its own, though lapse or modification of the Pub. L. 119-103 spending restrictions after 2026-12-11 would let USDA move to lift or narrow the stay). Operative reach to Bartlett's non-housing facilities is unconfirmed on the public record.",
+      "timing_comparison": "Unknown on the public record; depends on whether Bartlett's laboratory qualifies as a covered non-empty office on the applicable notification date under Dkt. No. 107 Paragraph 2.",
+      "execution": {
+        "execution_applicable": true,
+        "status": "unverified",
+        "steward": "unknown",
+        "evidence": "unknown (site-specific facility status under 'Bartlett (housing only)' unresolved in public reporting)",
+        "readiness_deadline": "2026-12-11"
+      },
+      "expiry_or_next_decision": "2026-12-11 scheduled expiration of Pub. L. 119-103 continuing appropriations restrictions (Dkt. No. 107 itself has no automatic sunset unless modified or lifted by court order).",
+      "evidence_basis": "judicial_order",
+      "evidence_anchor": "AFGE v. USDA, No. 3:26-cv-09976-VC, Order Granting Motion for Stay, Dkt. No. 107 Paragraph 2 (2026-10-13, https://www.fs.usda.gov/sites/default/files/107-order-granting-705-stay.pdf); NHPR reporting (2026-10-25, https://www.nhpr.org/nh-news/2026-10-25/bartlett-experimental-forest-still-faces-uncertainty-nh-usda)."
+    },
+    {
+      "route_id": "bef-r4-personnel-reassignment",
+      "materiality": "material",
+      "route_to_loss": "Reorganization-driven out-of-area reassignment of personnel or support functions",
+      "protection_in_effect": "Candidate protection: Paragraph 2 of the October 13, 2026 Section 705 stay order in AFGE v. USDA (Dkt. No. 107), staying out-of-area employee relocations and reassignments (excluding moves inside the National Capital Region); site-specific coverage of Bartlett billets is unresolved on the public record.",
+      "rating": "Unscored",
+      "reversal_and_enforcement": "Federal district court enforces Dkt. No. 107 while in effect (stay pending appeal denied November 6, 2026); trial or appellate court can modify or lift the stay, including on motion if Pub. L. 119-103 restrictions lapse or change after 2026-12-11.",
+      "timing_comparison": "Paragraph 2 restrains covered prospective out-of-area moves before execution, while Paragraph 7 addresses employees who had already begun work at their new duty stations before September 14, 2026 (leaving those completed moves in place and allowing relocation payments to continue), and the public record does not identify affected Bartlett billets.",
+      "execution": {
+        "execution_applicable": true,
+        "status": "unverified",
+        "steward": "unknown",
+        "evidence": "unknown (local billet coverage and duty-station dates relative to 2026-09-14 not published)",
+        "readiness_deadline": "2026-12-11"
+      },
+      "expiry_or_next_decision": "2026-12-11 scheduled expiration of Pub. L. 119-103 continuing appropriations restrictions and ongoing district or appellate proceedings (Dkt. No. 107 carries no automatic end date).",
+      "evidence_basis": "judicial_order",
+      "evidence_anchor": "AFGE v. USDA, No. 3:26-cv-09976-VC, Dkt. No. 107 Paragraphs 2 and 7 (2026-10-13, https://www.fs.usda.gov/sites/default/files/107-order-granting-705-stay.pdf); Government Executive reporting on November 6, 2026 denial of stay pending appeal (https://www.govexec.com/management/2026/11/usdas-request-lift-stay-employee-relocations-denied-federal-judge/417087/)."
+    },
+    {
+      "route_id": "bef-r5-attrition-nonreplacement",
+      "materiality": "material",
+      "route_to_loss": "Failure to replace departing onsite scientific or technical staff",
+      "protection_in_effect": "None identified on the public record (Dkt. No. 107 Paragraph 2 addresses covered office closures and out-of-area relocations/reassignments, not voluntary departures, retirements, or hiring freezes).",
+      "rating": "Unscored",
+      "reversal_and_enforcement": "Agency leadership controls hiring authorizations; internal staffing floors or cooperative staffing agreements are not visible on the public record.",
+      "timing_comparison": "Each unreplaced departure erodes field measurement and tacit plot knowledge as it occurs.",
+      "execution": {
+        "execution_applicable": false,
+        "status": "not_applicable",
+        "inapplicable_reason": "No public-record staffing floor or backfill obligation identified to audit for execution."
+      },
+      "expiry_or_next_decision": "Next staffing authorization or fiscal-year budget allocation.",
+      "evidence_basis": "public_record_instrument",
+      "evidence_anchor": "Public-record comparison of AFGE v. USDA Dkt. No. 107 Paragraph 2 scope and USDA Forest Service Reorganization notice as of 2026-11-26."
+    },
+    {
+      "route_id": "bef-r6-site-operating-funding",
+      "materiality": "material",
+      "route_to_loss": "Loss or non-allocation of site-level operating funds for onsite research",
+      "protection_in_effect": "Continuing appropriations (Pub. L. 119-103) through December 11, 2026 fund the Forest Service generally; no public instrument examined directs protected site-level operating funds to Bartlett.",
+      "rating": "Unscored",
+      "reversal_and_enforcement": "Agency allocates funds within research appropriations accounts subject to statutory reprogramming thresholds not resolved at site granularity on the public record.",
+      "timing_comparison": "Unknown on the public record; depends on internal allotment schedules and seasonal field-sampling intervals.",
+      "execution": {
+        "execution_applicable": false,
+        "status": "not_applicable",
+        "inapplicable_reason": "No site-specific funding earmark or operating directive established on the public record."
+      },
+      "expiry_or_next_decision": "Expiry: 2026-12-11 continuing resolution deadline (Pub. L. 119-103). Next decision: December 2026 congressional appropriations action.",
+      "evidence_basis": "legislative_record",
+      "evidence_anchor": "Continuing appropriations Act (Pub. L. 119-103) schedule as of 2026-11-26 and Doctrine 18 Companion Notes and References (https://anthonyveltri.com/guide/doctrine-18-companion-the-five-levels-of-commitment-durability/#notes-and-references)."
+    }
+  ],
+  "excluded_routes": [],
+  "pending_items": [
+    {
+      "instrument": "H.R. 9464 (119th Congress), introduced bill addressing experimental forest protections",
+      "category": "pending_proposal",
+      "stage_or_effective_date": "Introduced in House; referred to committee (not enacted)",
+      "current_weight": 0,
+      "rescore_on_commencement": true,
+      "source_locator": "https://www.govinfo.gov/app/details/BILLS-119hr9464ih"
+    }
+  ],
+  "rescore_triggers": [
+    {
+      "trigger_type": "scheduled_expiry",
+      "condition": "Arrival of the December 11, 2026 expiration of continuing-resolution appropriations restrictions (Pub. L. 119-103) or subsequent appropriations enactment permitting a motion to lift or narrow Dkt. No. 107."
+    },
+    {
+      "trigger_type": "clock_change",
+      "condition": "Any district or appellate order modifying, narrowing, or lifting the October 13, 2026 stay in AFGE v. USDA (including rulings on late-November 2026 docket filings regarding emptied offices not reviewed in full text for this 2026-11-26 snapshot), or any agency notice clarifying 'Bartlett (housing only)'."
+    },
+    {
+      "trigger_type": "closure_of_external_scrutiny",
+      "condition": "Decline of congressional, scientific, and regional press oversight supporting the Level 2 public retention pledge."
+    },
+    {
+      "trigger_type": "principal_or_sponsor_departure",
+      "condition": "Departure or reassignment of onsite research leads holding tacit plot and laboratory context."
+    }
+  ],
+  "summary": {
+    "summary_status": "withheld",
+    "overall_rating": null,
+    "withheld_reason": "One material route is rated Level 2 while five material routes are Unscored on the public record; resolving any Unscored route to Unprotected or Level 1 would lower the summary.",
+    "profile_accompanies_summary": true,
+    "derivation_note": "Public-record assessment frozen as of 2026-11-26 by Anthony Veltri (CC BY 4.0). October 13, 2026 Section 705 stay order (Dkt. No. 107) reviewed in full text; subsequent district-court denial of USDA's request to lift or stay the order pending appeal confirmed through contemporaneous reporting (Government Executive, November 6, 2026); later docket filings not reviewed in full text sit outside this 2026-11-26 snapshot."
+  }
+}

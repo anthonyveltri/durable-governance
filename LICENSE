@@ -1,0 +1,27 @@
+Licensing and Reuse Overview for durable-governance
+Copyright (c) 2026 Anthony Veltri (https://orcid.org/0009-0009-8697-6103)
+
+This repository separates licensing between governance instruments and validation code:
+
+1. Creative Commons Attribution 4.0 International (CC BY 4.0)
+   Applies to original specifications, JSON Schemas (`schemas/`), portable Markdown and CSV worksheets (`templates/`), worked JSON examples (`examples/`), conformance test fixtures (`tests/`), release metadata (`release-manifest.json`), and site documentation (`README.md`, `site/`).
+   Full license text: see `LICENSE-CC-BY-4.0.txt` or https://creativecommons.org/licenses/by/4.0/
+
+2. MIT License
+   Applies to executable validation code under `scripts/`.
+   Full license text: see `LICENSE-MIT.txt`.
+
+Scope and Third-Party Sources
+These licenses apply only to original material authored by Anthony Veltri that he has authority to license. External contracts, commercial vendor terms, international standards (including ISO/IEC 42001:2023 and ISO/IEC 22989), journal publications, government agency publications, legislative bills, and judicial orders referenced or summarized in worked cases remain subject to their respective authors', publishers', or public-domain terms. Nothing in this repository claims endorsement, certification, or sponsorship by ISO, IEC, NIST, AICPA, any government agency, or any commercial vendor.
+
+Attribution and Adaptation Credit
+You may copy, redistribute, and adapt the worksheets, schemas, and specifications for institutional or commercial use under CC BY 4.0, provided you retain attribution, link the source and license, state any modifications, and do not imply endorsement by the author.
+
+Copy-paste credit for adapted Continuity Review Checklist templates:
+"Adapted from Continuity Review Checklist (Version 4) by Anthony Veltri (https://orcid.org/0009-0009-8697-6103), https://doi.org/10.5281/zenodo.24571958, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes include: [describe modifications]."
+
+Copy-paste credit for adapted Commitment Durability Assessment templates (pre-deposit draft):
+"Adapted from Commitment Durability Assessment: Specification (1.0 Draft) by Anthony Veltri (https://orcid.org/0009-0009-8697-6103), https://anthonyveltri.github.io/durable-governance/commitment-durability/, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes include: [describe modifications]."
+
+Schema $id Interoperability Recommendation
+Under CC BY 4.0, you are free to adapt any JSON Schema in `schemas/` so long as you indicate modifications and do not imply endorsement by the original author. As a technical interoperability practice for JSON Schema resolvers, if you publish a modified schema that changes validation rules, we recommend assigning a new `$id` URI in a domain or namespace you control rather than serving modified rules under `https://anthonyveltri.github.io/durable-governance/schemas/`.

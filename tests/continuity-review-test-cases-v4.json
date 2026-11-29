@@ -1,0 +1,1203 @@
+{
+  "suite_id": "continuity-review-v4-conformance",
+  "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/continuity-review-v4.schema.json",
+  "instrument_edition": "4.0",
+  "author": "Anthony Veltri (https://orcid.org/0009-0009-8697-6103)",
+  "license": "CC BY 4.0",
+  "must_pass": [
+    {
+      "case_id": "cr4-pass-demonstrate",
+      "description": "Recorded Demonstrate gate exit with verified exposure evidence, verified successor readback, and transfer clearance.",
+      "record": {
+        "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/continuity-review-v4.schema.json",
+        "instrument_edition": "4.0",
+        "evidence_context": "hypothetical_worked_case",
+        "header": {
+          "capability_under_review": "Regional stream-gauge telemetry calibration pipeline",
+          "pending_action": "Transfer operational hosting from research branch to regional operations center",
+          "reviewer": "Lead Hydrologist and Regional Operations Chief",
+          "action_date": "2027-03-01"
+        },
+        "what_must_continue": {
+          "capability_one_sentence": "Deliver continuous stage-discharge ratings with unbroken datum-shift and sensor-drift corrections across 18 gauges.",
+          "who_relies_and_what_depends": "Flood-forecasting desk, state dam-safety engineers, and multi-decade watershed trend studies.",
+          "consulted_status": "Flood-forecasting desk and state dam-safety engineers consulted on 2026-11-12; partner sign-off archived."
+        },
+        "exposure_layers": {
+          "translation": {
+            "status": "verified",
+            "evidence_reference": "Transition Impact Brief OPS-2026-19 signed by Regional Operations Chief."
+          },
+          "external_protection": {
+            "status": "verified",
+            "evidence_reference": "Interagency Flood Warning MOU Section 4.3 requiring uninterrupted 15-minute rating feeds."
+          },
+          "internal_governance": {
+            "status": "verified",
+            "evidence_reference": "Change Control Board Charter Section 2.1 requiring pre-cutover continuity gate."
+          },
+          "custody": {
+            "status": "verified",
+            "evidence_reference": "Repository Custody Receipt CAL-2026-88 covering rating tables and sensor-replacement logs."
+          },
+          "operations": {
+            "status": "verified",
+            "evidence_reference": "FY2027 Operations Staffing Roster assigning primary and backup hydrographers."
+          }
+        },
+        "dependencies": {
+          "people": {
+            "current_holder": "Research branch hydrographer",
+            "action_weakens_it": "Transfers day-to-day duty to regional operations center.",
+            "fallback_if_lost": "Two cross-trained regional hydrographers plus 90-day escalation retainer with outgoing lead."
+          },
+          "facilities_and_equipment": {
+            "current_holder": "Field telemetry relays and dual redundant ingest servers",
+            "action_weakens_it": "No physical gauge change; parallel ingest run completed for 30 days.",
+            "fallback_if_lost": "Automated failover to secondary ingest node."
+          },
+          "agreements_and_permits": {
+            "current_holder": "Regional Research Office",
+            "action_weakens_it": "No; landowner gauge permits remain under unified agency authority.",
+            "fallback_if_lost": "Existing 5-year right-of-entry permits remain valid through 2029."
+          },
+          "funding": {
+            "current_holder": "Research instrumentation line",
+            "action_weakens_it": "Shifts funding line to core operations.",
+            "fallback_if_lost": "Executed FY2027 base budget transfer memo FIN-2026-44."
+          },
+          "interpretive_context": {
+            "current_holder": "Datum-shift ledger and ice-affected rating notes",
+            "action_weakens_it": "Risk of misreading winter backwater flags mitigated via blinded readback test.",
+            "fallback_if_lost": "Annotated rating-curve repository plus recorded readback protocol."
+          }
+        },
+        "record_and_context": {
+          "data_and_samples_survival": {
+            "planned": true,
+            "verified": true,
+            "evidence_reference": "Checksum audit log CHK-2026-11-20 across all 18 station histories."
+          },
+          "method_and_calibration_history_documented": {
+            "planned": true,
+            "verified": true,
+            "evidence_reference": "Calibration History Compendium v3.2 deposited in operations repository."
+          },
+          "successor_demonstrated_interpretation": {
+            "planned": true,
+            "verified": true,
+            "evidence_reference": "Readback Verification Record RB-2026-11-22: incoming hydrographers accurately diagnosed three historical ice-jam and datum-reset events unassisted."
+          }
+        },
+        "last_recoverable_decision_point": {
+          "readiness_deadline": "2027-02-15 ahead of research server decommission on 2027-03-01",
+          "readiness_deadline_date": "2027-02-15",
+          "irreversible_exposure": "Decommissioning primary ingest server before parallel feed validation would create an unrecoverable gap during spring snowmelt.",
+          "accountable_role_through_transfer": "Regional Operations Chief",
+          "acknowledged_on": "2026-11-24"
+        },
+        "decision_gate": {
+          "decision_status": "recorded",
+          "selected_exit": "demonstrate",
+          "escalation_triggered": false,
+          "readiness_finding_withheld": false,
+          "transfer_clearance_claimed": true,
+          "evidence_reference": "Parallel Ingest Sign-Off OPS-2026-91 and Readback Verification Record RB-2026-11-22.",
+          "specification_or_acceptance_criteria_reference": "Stream-Gauge Handover Acceptance Standard SG-STD-04.",
+          "approving_role_and_date": {
+            "approving_role": "Deputy Regional Director",
+            "approval_date": "2026-11-25"
+          },
+          "escalation_route_if_unresolved": "Regional Director",
+          "revisit_when": "2027-09-01 post-melt season review or prior to any telemetry vendor change."
+        }
+      }
+    },
+    {
+      "case_id": "cr4-pass-accept-defined-loss",
+      "description": "Recorded Accept Defined Loss exit with plain-language loss statement, verified absence of legal barriers, and named approving authority.",
+      "record": {
+        "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/continuity-review-v4.schema.json",
+        "instrument_edition": "Version 4",
+        "evidence_context": "hypothetical_worked_case",
+        "header": {
+          "capability_under_review": "Experimental high-frequency phenology camera sub-study at Ridge Plot 4",
+          "pending_action": "Retire camera tower upon expiration of 3-year exploratory grant",
+          "reviewer": "Site Principal Investigator and Forest Supervisor",
+          "action_date": "2027-01-15"
+        },
+        "what_must_continue": {
+          "capability_one_sentence": "Capture 30-minute canopy greenness imagery at Ridge Plot 4.",
+          "who_relies_and_what_depends": "One exploratory postdoc project (completed); core manual budburst observations continue separately.",
+          "consulted_status": "Postdoc researcher and regional phenology network coordinator consulted on 2026-11-10; both confirmed 2024-2026 imagery is archived and ongoing live feed is not required."
+        },
+        "exposure_layers": {
+          "translation": {
+            "status": "verified",
+            "evidence_reference": "Closeout Decision Memo PHEN-2026-03."
+          },
+          "external_protection": {
+            "status": "verified",
+            "evidence_reference": "Grant Award Closeout Checklist confirming zero post-award live-collection obligation once 2024-2026 dataset is deposited."
+          },
+          "internal_governance": {
+            "status": "verified",
+            "evidence_reference": "Station Research Committee minutes 2026-11-14."
+          },
+          "custody": {
+            "status": "verified",
+            "evidence_reference": "Public repository deposit receipt for 2024-2026 imagery archive."
+          },
+          "operations": {
+            "status": "not_applicable",
+            "notes": "Live collection intentionally terminating; archived dataset static."
+          }
+        },
+        "dependencies": {
+          "people": {
+            "current_holder": "Grant-funded technician",
+            "action_weakens_it": "Ends live camera maintenance.",
+            "fallback_if_lost": "None; live sub-study intentionally retired."
+          },
+          "facilities_and_equipment": {
+            "current_holder": "Ridge Plot 4 solar mast",
+            "action_weakens_it": "Mast removed to prevent winter ice hazard.",
+            "fallback_if_lost": "Manual weekly ground phenology transect continues."
+          },
+          "agreements_and_permits": {
+            "current_holder": "Internal station plot permit",
+            "action_weakens_it": "Site restoration required at removal.",
+            "fallback_if_lost": "Standard plot closeout inspection."
+          },
+          "funding": {
+            "current_holder": "Exploratory grant (expiring 2026-12-31)",
+            "action_weakens_it": "Grant ends with no renewal.",
+            "fallback_if_lost": "None sought."
+          },
+          "interpretive_context": {
+            "current_holder": "Sensor white-balance log",
+            "action_weakens_it": "Preserved alongside static archive.",
+            "fallback_if_lost": "README and calibration CSV bundled in public deposit."
+          }
+        },
+        "record_and_context": {
+          "data_and_samples_survival": {
+            "planned": true,
+            "verified": true,
+            "evidence_reference": "Archive deposit receipt PHEN-DATA-2026."
+          },
+          "method_and_calibration_history_documented": {
+            "planned": true,
+            "verified": true,
+            "evidence_reference": "Sensor replacement notes included in archive metadata."
+          },
+          "successor_demonstrated_interpretation": {
+            "planned": false,
+            "verified": false,
+            "notes": "No active operational successor; dataset frozen."
+          }
+        },
+        "last_recoverable_decision_point": {
+          "readiness_deadline": "2027-01-15 tower dismantling date",
+          "readiness_deadline_date": "2027-01-15",
+          "irreversible_exposure": "Dismantling tower ends continuous sub-daily imagery after 2027-01-15 while preserving 2024-2026 archive.",
+          "accountable_role_through_transfer": "Site Principal Investigator",
+          "acknowledged_on": "2026-11-15"
+        },
+        "decision_gate": {
+          "decision_status": "recorded",
+          "selected_exit": "accept_defined_loss",
+          "escalation_triggered": false,
+          "readiness_finding_withheld": false,
+          "transfer_clearance_claimed": false,
+          "defined_loss_statement": "Automated 30-minute canopy camera collection at Ridge Plot 4 terminates permanently after 2027-01-15; 2024-2026 archive and manual weekly transects are retained.",
+          "obligations_checked": true,
+          "specification_or_acceptance_criteria_reference": "Grant Closeout Verification PHEN-2026-03.",
+          "approving_role_and_date": {
+            "approving_role": "Station Director",
+            "approval_date": "2026-11-18"
+          },
+          "escalation_route_if_unresolved": "Regional Research Director",
+          "revisit_when": "Only if a new funded canopy-imaging proposal requests tower reactivation."
+        }
+      }
+    },
+    {
+      "case_id": "cr4-pass-escalated-pending",
+      "description": "Open escalated review with decision_status 'pending', no selected_exit, readiness_finding_withheld true, and transfer_clearance_claimed false.",
+      "record": {
+        "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/continuity-review-v4.schema.json",
+        "instrument_edition": "4.0",
+        "evidence_context": "hypothetical_worked_case",
+        "header": {
+          "capability_under_review": "Legacy geospatial boundary reconciliation service",
+          "pending_action": "Consolidate agency GIS team into central IT shared service",
+          "reviewer": "Geospatial Data Steward and Branch Chief",
+          "action_date": "2027-04-01"
+        },
+        "what_must_continue": {
+          "capability_one_sentence": "Resolve conflicting county, tribal, and federal parcel boundary updates prior to emergency-dispatch map publication.",
+          "who_relies_and_what_depends": "Interagency wildfire dispatch centers and regional land-status adjudicators.",
+          "consulted_status": "Internal GIS analysts consulted; tribal and county data contributors not yet consulted."
+        },
+        "exposure_layers": {
+          "translation": {
+            "status": "unresolved"
+          },
+          "external_protection": {
+            "status": "unresolved"
+          },
+          "internal_governance": {
+            "status": "unresolved"
+          },
+          "custody": {
+            "status": "unresolved"
+          },
+          "operations": {
+            "status": "unresolved"
+          }
+        },
+        "dependencies": {
+          "people": {
+            "current_holder": "Two domain GIS adjudicators",
+            "action_weakens_it": "Reassigns billets to generic IT ticket queue.",
+            "fallback_if_lost": "None identified."
+          },
+          "facilities_and_equipment": {
+            "current_holder": "Topology validation workstation",
+            "action_weakens_it": "Unclear whether specialized validation scripts are approved on central IT image.",
+            "fallback_if_lost": "None."
+          },
+          "agreements_and_permits": {
+            "current_holder": "Program office data-exchange MOUs",
+            "action_weakens_it": "Central IT is not named custodian on partner MOUs.",
+            "fallback_if_lost": "Requires MOU amendments."
+          },
+          "funding": {
+            "current_holder": "Program mission funds",
+            "action_weakens_it": "Unclear whether chargeback model covers pre-fire-season surge reconciliation.",
+            "fallback_if_lost": "None."
+          },
+          "interpretive_context": {
+            "current_holder": "Adjudication precedent notes for disputed parcel seams",
+            "action_weakens_it": "Generic ticket handlers lack legal-boundary context.",
+            "fallback_if_lost": "None."
+          }
+        },
+        "record_and_context": {
+          "data_and_samples_survival": {
+            "planned": true,
+            "verified": false
+          },
+          "method_and_calibration_history_documented": {
+            "planned": false,
+            "verified": false
+          },
+          "successor_demonstrated_interpretation": {
+            "planned": false,
+            "verified": false
+          }
+        },
+        "last_recoverable_decision_point": {
+          "readiness_deadline": "2027-02-15 ahead of spring fire-dispatch map lock",
+          "readiness_deadline_date": "2027-02-15",
+          "irreversible_exposure": "Publishing un-adjudicated parcel seams into active dispatch base maps creates operational jurisdiction errors.",
+          "accountable_role_through_transfer": "Unassigned between CIO transition lead and Program Director",
+          "acknowledged_on": "unacknowledged",
+          "latest_mitigation_authorization_date": "2027-01-10"
+        },
+        "decision_gate": {
+          "decision_status": "pending",
+          "escalation_triggered": true,
+          "readiness_finding_withheld": true,
+          "transfer_clearance_claimed": false,
+          "escalation_route_if_unresolved": "Executive Operations Governance Board",
+          "revisit_when": "2027-01-10 escalation hearing before Executive Operations Governance Board."
+        }
+      }
+    },
+    {
+      "case_id": "cr4-pass-demonstrate-scoped-na-with-reason",
+      "description": "Recorded Demonstrate clearance for a pure software routing rulebook transfer where physical sample/sensor calibration history genuinely does not apply (not_applicable: true with non-placeholder inapplicable_reason, planned: false, verified: false) while data survival and successor readback are verified: true.",
+      "record": {
+        "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/continuity-review-v4.schema.json",
+        "instrument_edition": "4.0",
+        "evidence_context": "hypothetical_worked_case",
+        "header": {
+          "capability_under_review": "Interagency emergency-dispatch escalation routing rulebook",
+          "pending_action": "Transfer rulebook maintenance from retiring dispatch coordinator to regional operations desk",
+          "reviewer": "Outgoing Dispatch Coordinator and Regional Operations Supervisor",
+          "action_date": "2027-02-01"
+        },
+        "what_must_continue": {
+          "capability_one_sentence": "Maintain accurate mutual-aid escalation rules and exception overrides across six county dispatch jurisdictions.",
+          "who_relies_and_what_depends": "Duty dispatchers, county emergency managers, and regional duty officers.",
+          "consulted_status": "All six county dispatch leads and regional duty officers consulted on 2026-11-20; concurrence logged."
+        },
+        "exposure_layers": {
+          "translation": {
+            "status": "verified",
+            "evidence_reference": "Operations Handover Memo DISP-2026-14 signed by Regional Operations Supervisor."
+          },
+          "external_protection": {
+            "status": "verified",
+            "evidence_reference": "Six-County Mutual Aid Dispatch Compact Section 5.1."
+          },
+          "internal_governance": {
+            "status": "verified",
+            "evidence_reference": "Regional Dispatch SOP Change Charter v2.4."
+          },
+          "custody": {
+            "status": "verified",
+            "evidence_reference": "Git repository custody transfer receipt DISP-REPO-2026-11."
+          },
+          "operations": {
+            "status": "verified",
+            "evidence_reference": "FY2027 Duty Supervisor Roster assigning primary and backup rulebook stewards."
+          }
+        },
+        "dependencies": {
+          "people": {
+            "current_holder": "Retiring dispatch coordinator",
+            "action_weakens_it": "Transfers primary rulebook maintenance duty.",
+            "fallback_if_lost": "Two certified duty supervisors cross-trained via tabletop readback."
+          },
+          "facilities_and_equipment": {
+            "current_holder": "Redundant dispatch configuration repository",
+            "action_weakens_it": "No infrastructure change.",
+            "fallback_if_lost": "Offline signed PDF and JSON rulebook mirror at backup dispatch center."
+          },
+          "agreements_and_permits": {
+            "current_holder": "Regional Operations Division",
+            "action_weakens_it": "No; compact remains with Regional Operations Division.",
+            "fallback_if_lost": "Mutual Aid Compact active through 2030."
+          },
+          "funding": {
+            "current_holder": "Core dispatch operations budget",
+            "action_weakens_it": "No change to funded duty-supervisor billets.",
+            "fallback_if_lost": "Core regional operations appropriation."
+          },
+          "interpretive_context": {
+            "current_holder": "Jurisdictional boundary-exception notes for winter road closures",
+            "action_weakens_it": "Tested via unassisted scenario readback.",
+            "fallback_if_lost": "Annotated rulebook decision log plus verified readback record."
+          }
+        },
+        "record_and_context": {
+          "data_and_samples_survival": {
+            "planned": true,
+            "verified": true,
+            "evidence_reference": "Signed repository replication verification log DISP-CHK-2026-11-24."
+          },
+          "method_and_calibration_history_documented": {
+            "planned": false,
+            "verified": false,
+            "not_applicable": true,
+            "inapplicable_reason": "Pure administrative dispatch routing rulebook with no physical samples, laboratory assays, or sensor calibration chains."
+          },
+          "successor_demonstrated_interpretation": {
+            "planned": true,
+            "verified": true,
+            "evidence_reference": "Tabletop Readback Record DISP-RB-2026-11-25: incoming supervisors resolved four historical winter-closure mutual-aid routing exceptions unassisted."
+          }
+        },
+        "last_recoverable_decision_point": {
+          "readiness_deadline": "2027-01-15 ahead of coordinator retirement on 2027-02-01",
+          "readiness_deadline_date": "2027-01-15",
+          "irreversible_exposure": "Coordinator departure without verified exception-rule readback.",
+          "accountable_role_through_transfer": "Regional Operations Supervisor",
+          "acknowledged_on": "2026-11-25"
+        },
+        "decision_gate": {
+          "decision_status": "recorded",
+          "selected_exit": "demonstrate",
+          "escalation_triggered": false,
+          "readiness_finding_withheld": false,
+          "transfer_clearance_claimed": true,
+          "evidence_reference": "Tabletop Readback Record DISP-RB-2026-11-25 and Repository Verification DISP-CHK-2026-11-24.",
+          "specification_or_acceptance_criteria_reference": "Dispatch Continuity Standard DISP-STD-02.",
+          "approving_role_and_date": {
+            "approving_role": "Regional Emergency Operations Director",
+            "approval_date": "2026-11-26"
+          },
+          "escalation_route_if_unresolved": "Deputy Agency Director",
+          "revisit_when": "2027-05-01 pre-wildfire-season dispatch audit."
+        }
+      }
+    }
+  ],
+  "must_fail": [
+    {
+      "case_id": "cr4-fail-verified-missing-evidence",
+      "description": "Complete 6-section field-station review where ONLY exposure_layers.custody is marked 'verified' with an empty evidence_reference string.",
+      "expected_error_focus": "exposure_layers.custody.evidence_reference",
+      "record": {
+        "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/continuity-review-v4.schema.json",
+        "instrument_edition": "4.0",
+        "evidence_context": "hypothetical_worked_case",
+        "header": {
+          "capability_under_review": "40-year watershed soil and water sample archive and analytical context",
+          "pending_action": "Close field station laboratory and relocate physical sample archive to regional repository",
+          "reviewer": "Field Station Lead Scientist and Regional Research Program Officer",
+          "action_date": "2027-09-01"
+        },
+        "what_must_continue": {
+          "capability_one_sentence": "Preserve retrievable physical watershed samples alongside the calibration, batch-compromise, and method-change history required for valid multi-decade chemical reanalysis.",
+          "who_relies_and_what_depends": "Station hydrologists, three external university biogeochemistry groups, and regional water-quality baseline assessments.",
+          "consulted_status": "Internal station staff and receiving repository director consulted; external university investigators not yet consulted."
+        },
+        "exposure_layers": {
+          "translation": { "status": "unresolved" },
+          "external_protection": {
+            "status": "verified",
+            "evidence_reference": "Cooperative Watershed Research Agreement Section 6.2 (2022-2029)."
+          },
+          "internal_governance": { "status": "unresolved" },
+          "custody": { "status": "verified", "evidence_reference": "" },
+          "operations": { "status": "unresolved" }
+        },
+        "dependencies": {
+          "people": {
+            "current_holder": "Senior laboratory technician (retiring 2027-07-31)",
+            "action_weakens_it": "Yes; laboratory closure eliminates the technician billet.",
+            "fallback_if_lost": "No trained backup able to reconcile legacy sample codes."
+          },
+          "facilities_and_equipment": {
+            "current_holder": "Field station climate-controlled archive room",
+            "action_weakens_it": "Yes; decommissions station storage.",
+            "fallback_if_lost": "Regional repository Vault B once shelf allocation is confirmed."
+          },
+          "agreements_and_permits": {
+            "current_holder": "Station administration under Cooperative Watershed Research Agreement",
+            "action_weakens_it": "Yes; draft custody memo covers physical crate storage only.",
+            "fallback_if_lost": "Amend inter-unit custody memorandum before shipment."
+          },
+          "funding": {
+            "current_holder": "Field station operating line item",
+            "action_weakens_it": "Yes; operating funds terminate at closure.",
+            "fallback_if_lost": "Regional repository curation budget must absorb retrieval labor."
+          },
+          "interpretive_context": {
+            "current_holder": "Paper sample logs and tacit batch-anomaly knowledge",
+            "action_weakens_it": "Yes; shipping boxes without readback severs pre-2008 usability.",
+            "fallback_if_lost": "None once technician departs without verified successor readback."
+          }
+        },
+        "record_and_context": {
+          "data_and_samples_survival": { "planned": true, "verified": false },
+          "method_and_calibration_history_documented": { "planned": true, "verified": false },
+          "successor_demonstrated_interpretation": { "planned": true, "verified": false }
+        },
+        "last_recoverable_decision_point": {
+          "readiness_deadline": "2027-07-15 (two weeks prior to technician retirement)",
+          "readiness_deadline_date": "2027-07-15",
+          "irreversible_exposure": "Crate shipment or technician departure without reconciled logs and successor readback.",
+          "accountable_role_through_transfer": "Regional Repository Curator",
+          "acknowledged_on": "2026-11-28",
+          "latest_mitigation_authorization_date": "2027-02-01"
+        },
+        "decision_gate": {
+          "decision_status": "recorded",
+          "selected_exit": "mitigate",
+          "escalation_triggered": false,
+          "readiness_finding_withheld": false,
+          "transfer_clearance_claimed": false,
+          "mitigation_action": "Hold shipment until Section 6.2 notice check, custody memo amendment, inventory reconciliation, and blinded readback complete.",
+          "mitigation_owner": "Regional Repository Curator and Field Station Lead Scientist",
+          "verified_complete_target_date": "2027-07-15",
+          "transfer_hold_until_verified": true,
+          "specification_or_acceptance_criteria_reference": "Archive Transfer Acceptance Protocol FS-ARC-2027-04",
+          "approving_role_and_date": {
+            "approving_role": "Regional Research Director",
+            "approval_date": "2026-11-28"
+          },
+          "escalation_route_if_unresolved": "Associate Deputy Director for Research Operations",
+          "revisit_when": "2027-05-15 midpoint check or 2027-07-15 verification gate"
+        }
+      }
+    },
+    {
+      "case_id": "cr4-fail-record-context-verified-no-evidence",
+      "description": "Section 4 successor_demonstrated_interpretation is marked verified: true with whitespace-only evidence_reference.",
+      "expected_error_focus": "record_and_context.successor_demonstrated_interpretation.evidence_reference",
+      "record": {
+        "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/continuity-review-v4.schema.json",
+        "instrument_edition": "4.0",
+        "header": {
+          "capability_under_review": "Sample archive",
+          "pending_action": "Transfer",
+          "reviewer": "Curator",
+          "action_date": "2026-12-15"
+        },
+        "what_must_continue": {
+          "capability_one_sentence": "Preserve sample series.",
+          "who_relies_and_what_depends": "Research partners.",
+          "consulted_status": "Consulted."
+        },
+        "exposure_layers": {
+          "translation": {
+            "status": "unresolved"
+          },
+          "external_protection": {
+            "status": "unresolved"
+          },
+          "internal_governance": {
+            "status": "unresolved"
+          },
+          "custody": {
+            "status": "unresolved"
+          },
+          "operations": {
+            "status": "unresolved"
+          }
+        },
+        "dependencies": {
+          "people": {
+            "current_holder": "Staff",
+            "action_weakens_it": "Yes",
+            "fallback_if_lost": "None"
+          },
+          "facilities_and_equipment": {
+            "current_holder": "Lab",
+            "action_weakens_it": "Yes",
+            "fallback_if_lost": "Vault"
+          },
+          "agreements_and_permits": {
+            "current_holder": "Lab",
+            "action_weakens_it": "No",
+            "fallback_if_lost": "Existing MOU"
+          },
+          "funding": {
+            "current_holder": "Lab",
+            "action_weakens_it": "Yes",
+            "fallback_if_lost": "None"
+          },
+          "interpretive_context": {
+            "current_holder": "Logs",
+            "action_weakens_it": "Yes",
+            "fallback_if_lost": "None"
+          }
+        },
+        "record_and_context": {
+          "data_and_samples_survival": {
+            "planned": true,
+            "verified": false
+          },
+          "method_and_calibration_history_documented": {
+            "planned": true,
+            "verified": false
+          },
+          "successor_demonstrated_interpretation": {
+            "planned": true,
+            "verified": true,
+            "evidence_reference": "   "
+          }
+        },
+        "last_recoverable_decision_point": {
+          "readiness_deadline": "2026-12-01",
+          "irreversible_exposure": "Loss of sample context",
+          "accountable_role_through_transfer": "Curator",
+          "acknowledged_on": "2026-11-28"
+        },
+        "decision_gate": {
+          "decision_status": "pending",
+          "escalation_triggered": false,
+          "readiness_finding_withheld": true,
+          "transfer_clearance_claimed": false,
+          "escalation_route_if_unresolved": "Director",
+          "revisit_when": "2026-12-01"
+        }
+      }
+    },
+    {
+      "case_id": "cr4-fail-pending-claims-exit",
+      "description": "Open review with decision_status 'pending' illegally specifies selected_exit and claims transfer_clearance_claimed: true.",
+      "expected_error_focus": "decision_gate",
+      "record": {
+        "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/continuity-review-v4.schema.json",
+        "instrument_edition": "4.0",
+        "header": {
+          "capability_under_review": "Sample archive",
+          "pending_action": "Transfer",
+          "reviewer": "Curator",
+          "action_date": "2026-12-15"
+        },
+        "what_must_continue": {
+          "capability_one_sentence": "Preserve sample series.",
+          "who_relies_and_what_depends": "Research partners.",
+          "consulted_status": "Not yet consulted."
+        },
+        "exposure_layers": {
+          "translation": {
+            "status": "unresolved"
+          },
+          "external_protection": {
+            "status": "unresolved"
+          },
+          "internal_governance": {
+            "status": "unresolved"
+          },
+          "custody": {
+            "status": "unresolved"
+          },
+          "operations": {
+            "status": "unresolved"
+          }
+        },
+        "dependencies": {
+          "people": {
+            "current_holder": "Staff",
+            "action_weakens_it": "Yes",
+            "fallback_if_lost": "None"
+          },
+          "facilities_and_equipment": {
+            "current_holder": "Lab",
+            "action_weakens_it": "Yes",
+            "fallback_if_lost": "Vault"
+          },
+          "agreements_and_permits": {
+            "current_holder": "Lab",
+            "action_weakens_it": "No",
+            "fallback_if_lost": "MOU"
+          },
+          "funding": {
+            "current_holder": "Lab",
+            "action_weakens_it": "Yes",
+            "fallback_if_lost": "None"
+          },
+          "interpretive_context": {
+            "current_holder": "Logs",
+            "action_weakens_it": "Yes",
+            "fallback_if_lost": "None"
+          }
+        },
+        "record_and_context": {
+          "data_and_samples_survival": {
+            "planned": false,
+            "verified": false
+          },
+          "method_and_calibration_history_documented": {
+            "planned": false,
+            "verified": false
+          },
+          "successor_demonstrated_interpretation": {
+            "planned": false,
+            "verified": false
+          }
+        },
+        "last_recoverable_decision_point": {
+          "readiness_deadline": "2026-12-01",
+          "irreversible_exposure": "Loss of sample context",
+          "accountable_role_through_transfer": "Curator",
+          "acknowledged_on": "unacknowledged"
+        },
+        "decision_gate": {
+          "decision_status": "pending",
+          "selected_exit": "demonstrate",
+          "escalation_triggered": true,
+          "readiness_finding_withheld": false,
+          "transfer_clearance_claimed": true,
+          "escalation_route_if_unresolved": "Director",
+          "revisit_when": "2026-12-01"
+        }
+      }
+    },
+    {
+      "case_id": "cr4-fail-mitigate-without-hold",
+      "description": "Recorded Mitigate exit fails to hold transfer (transfer_hold_until_verified: false and transfer_clearance_claimed: true).",
+      "expected_error_focus": "decision_gate.transfer_hold_until_verified",
+      "record": {
+        "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/continuity-review-v4.schema.json",
+        "instrument_edition": "4.0",
+        "header": {
+          "capability_under_review": "Sample archive",
+          "pending_action": "Transfer",
+          "reviewer": "Curator",
+          "action_date": "2026-12-15"
+        },
+        "what_must_continue": {
+          "capability_one_sentence": "Preserve sample series.",
+          "who_relies_and_what_depends": "Research partners.",
+          "consulted_status": "Consulted."
+        },
+        "exposure_layers": {
+          "translation": {
+            "status": "unresolved"
+          },
+          "external_protection": {
+            "status": "unresolved"
+          },
+          "internal_governance": {
+            "status": "unresolved"
+          },
+          "custody": {
+            "status": "unresolved"
+          },
+          "operations": {
+            "status": "unresolved"
+          }
+        },
+        "dependencies": {
+          "people": {
+            "current_holder": "Staff",
+            "action_weakens_it": "Yes",
+            "fallback_if_lost": "None"
+          },
+          "facilities_and_equipment": {
+            "current_holder": "Lab",
+            "action_weakens_it": "Yes",
+            "fallback_if_lost": "Vault"
+          },
+          "agreements_and_permits": {
+            "current_holder": "Lab",
+            "action_weakens_it": "No",
+            "fallback_if_lost": "MOU"
+          },
+          "funding": {
+            "current_holder": "Lab",
+            "action_weakens_it": "Yes",
+            "fallback_if_lost": "None"
+          },
+          "interpretive_context": {
+            "current_holder": "Logs",
+            "action_weakens_it": "Yes",
+            "fallback_if_lost": "None"
+          }
+        },
+        "record_and_context": {
+          "data_and_samples_survival": {
+            "planned": true,
+            "verified": false
+          },
+          "method_and_calibration_history_documented": {
+            "planned": true,
+            "verified": false
+          },
+          "successor_demonstrated_interpretation": {
+            "planned": true,
+            "verified": false
+          }
+        },
+        "last_recoverable_decision_point": {
+          "readiness_deadline": "2026-12-10",
+          "irreversible_exposure": "Loss of sample context",
+          "accountable_role_through_transfer": "Curator",
+          "acknowledged_on": "2026-11-28"
+        },
+        "decision_gate": {
+          "decision_status": "recorded",
+          "selected_exit": "mitigate",
+          "escalation_triggered": false,
+          "readiness_finding_withheld": false,
+          "transfer_clearance_claimed": true,
+          "mitigation_action": "Run successor readback",
+          "mitigation_owner": "Curator",
+          "verified_complete_target_date": "2026-12-10",
+          "transfer_hold_until_verified": false,
+          "specification_or_acceptance_criteria_reference": "Protocol v1",
+          "approving_role_and_date": {
+            "approving_role": "Director",
+            "approval_date": "2026-11-28"
+          },
+          "escalation_route_if_unresolved": "VP Research",
+          "revisit_when": "2026-12-10"
+        }
+      }
+    },
+    {
+      "case_id": "cr4-fail-invalid-date-format",
+      "description": "Non-ISO date string in header.action_date rejected by active FormatChecker.",
+      "expected_error_focus": "header.action_date",
+      "record": {
+        "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/continuity-review-v4.schema.json",
+        "instrument_edition": "4.0",
+        "header": {
+          "capability_under_review": "Sample archive",
+          "pending_action": "Transfer",
+          "reviewer": "Curator",
+          "action_date": "December 15, 2026"
+        },
+        "what_must_continue": {
+          "capability_one_sentence": "Preserve sample series.",
+          "who_relies_and_what_depends": "Research partners.",
+          "consulted_status": "Consulted."
+        },
+        "exposure_layers": {
+          "translation": {
+            "status": "unresolved"
+          },
+          "external_protection": {
+            "status": "unresolved"
+          },
+          "internal_governance": {
+            "status": "unresolved"
+          },
+          "custody": {
+            "status": "unresolved"
+          },
+          "operations": {
+            "status": "unresolved"
+          }
+        },
+        "dependencies": {
+          "people": {
+            "current_holder": "Staff",
+            "action_weakens_it": "Yes",
+            "fallback_if_lost": "None"
+          },
+          "facilities_and_equipment": {
+            "current_holder": "Lab",
+            "action_weakens_it": "Yes",
+            "fallback_if_lost": "Vault"
+          },
+          "agreements_and_permits": {
+            "current_holder": "Lab",
+            "action_weakens_it": "No",
+            "fallback_if_lost": "MOU"
+          },
+          "funding": {
+            "current_holder": "Lab",
+            "action_weakens_it": "Yes",
+            "fallback_if_lost": "None"
+          },
+          "interpretive_context": {
+            "current_holder": "Logs",
+            "action_weakens_it": "Yes",
+            "fallback_if_lost": "None"
+          }
+        },
+        "record_and_context": {
+          "data_and_samples_survival": {
+            "planned": false,
+            "verified": false
+          },
+          "method_and_calibration_history_documented": {
+            "planned": false,
+            "verified": false
+          },
+          "successor_demonstrated_interpretation": {
+            "planned": false,
+            "verified": false
+          }
+        },
+        "last_recoverable_decision_point": {
+          "readiness_deadline": "2026-12-01",
+          "irreversible_exposure": "Loss",
+          "accountable_role_through_transfer": "Curator",
+          "acknowledged_on": "unacknowledged"
+        },
+        "decision_gate": {
+          "decision_status": "pending",
+          "escalation_triggered": false,
+          "readiness_finding_withheld": true,
+          "transfer_clearance_claimed": false,
+          "escalation_route_if_unresolved": "Director",
+          "revisit_when": "2026-12-01"
+        }
+      }
+    },
+    {
+      "case_id": "cr4-fail-contradictory-demonstrate-flags",
+      "description": "Recorded Demonstrate exit sets contradictory readiness_finding_withheld: true and transfer_hold_until_verified: true.",
+      "expected_error_focus": "decision_gate",
+      "record": {
+        "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/continuity-review-v4.schema.json",
+        "instrument_edition": "4.0",
+        "header": {
+          "capability_under_review": "Stream-gauge telemetry calibration pipeline",
+          "pending_action": "Transfer operational hosting",
+          "reviewer": "Lead Hydrologist and Regional Operations Chief",
+          "action_date": "2027-03-01"
+        },
+        "what_must_continue": {
+          "capability_one_sentence": "Deliver continuous stage-discharge ratings across 18 gauges.",
+          "who_relies_and_what_depends": "Flood-forecasting desk and dam-safety engineers.",
+          "consulted_status": "Consulted on 2026-11-12."
+        },
+        "exposure_layers": {
+          "translation": { "status": "verified", "evidence_reference": "Impact Brief OPS-2026-19" },
+          "external_protection": { "status": "verified", "evidence_reference": "MOU Section 4.3" },
+          "internal_governance": { "status": "verified", "evidence_reference": "Charter Section 2.1" },
+          "custody": { "status": "verified", "evidence_reference": "Custody Receipt CAL-2026-88" },
+          "operations": { "status": "verified", "evidence_reference": "Staffing Roster FY2027" }
+        },
+        "dependencies": {
+          "people": { "current_holder": "Hydrographer", "action_weakens_it": "Transfers duty", "fallback_if_lost": "Two cross-trained staff" },
+          "facilities_and_equipment": { "current_holder": "Dual ingest servers", "action_weakens_it": "Parallel run done", "fallback_if_lost": "Failover node" },
+          "agreements_and_permits": { "current_holder": "Regional Office", "action_weakens_it": "No", "fallback_if_lost": "Valid through 2029" },
+          "funding": { "current_holder": "Research line", "action_weakens_it": "Shifts to ops", "fallback_if_lost": "Memo FIN-2026-44" },
+          "interpretive_context": { "current_holder": "Datum-shift ledger", "action_weakens_it": "Tested via readback", "fallback_if_lost": "Annotated repo" }
+        },
+        "record_and_context": {
+          "data_and_samples_survival": { "planned": true, "verified": true, "evidence_reference": "Checksum audit CHK-2026-11-20" },
+          "method_and_calibration_history_documented": { "planned": true, "verified": true, "evidence_reference": "Compendium v3.2" },
+          "successor_demonstrated_interpretation": { "planned": true, "verified": true, "evidence_reference": "Readback Record RB-2026-11-22" }
+        },
+        "last_recoverable_decision_point": {
+          "readiness_deadline": "2027-02-15",
+          "readiness_deadline_date": "2027-02-15",
+          "irreversible_exposure": "Server decommission gap",
+          "accountable_role_through_transfer": "Regional Operations Chief",
+          "acknowledged_on": "2026-11-24"
+        },
+        "decision_gate": {
+          "decision_status": "recorded",
+          "selected_exit": "demonstrate",
+          "escalation_triggered": false,
+          "readiness_finding_withheld": true,
+          "transfer_clearance_claimed": true,
+          "transfer_hold_until_verified": true,
+          "evidence_reference": "Sign-Off OPS-2026-91",
+          "specification_or_acceptance_criteria_reference": "Standard SG-STD-04",
+          "approving_role_and_date": {
+            "approving_role": "Deputy Regional Director",
+            "approval_date": "2026-11-25"
+          },
+          "escalation_route_if_unresolved": "Regional Director",
+          "revisit_when": "2027-09-01"
+        }
+      }
+    },
+    {
+      "case_id": "cr4-fail-clearance-with-unverified-checks",
+      "description": "Claims selected_exit 'demonstrate' and transfer_clearance_claimed: true while Section 2 layers remain unresolved and Section 4 items remain verified: false.",
+      "expected_error_focus": "record_and_context",
+      "record": {
+        "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/continuity-review-v4.schema.json",
+        "instrument_edition": "4.0",
+        "header": {
+          "capability_under_review": "Watershed sample archive",
+          "pending_action": "Transfer to regional repository",
+          "reviewer": "Lead Scientist and Program Officer",
+          "action_date": "2027-09-01"
+        },
+        "what_must_continue": {
+          "capability_one_sentence": "Preserve sample series and calibration context.",
+          "who_relies_and_what_depends": "University partners.",
+          "consulted_status": "Internal only."
+        },
+        "exposure_layers": {
+          "translation": { "status": "unresolved" },
+          "external_protection": { "status": "verified", "evidence_reference": "Agreement Section 6.2" },
+          "internal_governance": { "status": "unresolved" },
+          "custody": { "status": "unresolved" },
+          "operations": { "status": "unresolved" }
+        },
+        "dependencies": {
+          "people": { "current_holder": "Technician", "action_weakens_it": "Yes", "fallback_if_lost": "None" },
+          "facilities_and_equipment": { "current_holder": "Station room", "action_weakens_it": "Yes", "fallback_if_lost": "Vault B" },
+          "agreements_and_permits": { "current_holder": "Station", "action_weakens_it": "Yes", "fallback_if_lost": "Amend memo" },
+          "funding": { "current_holder": "Station line", "action_weakens_it": "Yes", "fallback_if_lost": "None" },
+          "interpretive_context": { "current_holder": "Paper logs", "action_weakens_it": "Yes", "fallback_if_lost": "None" }
+        },
+        "record_and_context": {
+          "data_and_samples_survival": { "planned": true, "verified": false },
+          "method_and_calibration_history_documented": { "planned": true, "verified": false },
+          "successor_demonstrated_interpretation": { "planned": true, "verified": false }
+        },
+        "last_recoverable_decision_point": {
+          "readiness_deadline": "2027-07-15",
+          "readiness_deadline_date": "2027-07-15",
+          "irreversible_exposure": "Unreconciled move",
+          "accountable_role_through_transfer": "Curator",
+          "acknowledged_on": "2026-11-28"
+        },
+        "decision_gate": {
+          "decision_status": "recorded",
+          "selected_exit": "demonstrate",
+          "escalation_triggered": false,
+          "readiness_finding_withheld": false,
+          "transfer_clearance_claimed": true,
+          "evidence_reference": "Verbal assurance at meeting",
+          "specification_or_acceptance_criteria_reference": "Protocol FS-ARC-2027-04",
+          "approving_role_and_date": {
+            "approving_role": "Regional Research Director",
+            "approval_date": "2026-11-28"
+          },
+          "escalation_route_if_unresolved": "Deputy Director",
+          "revisit_when": "2027-07-15"
+        }
+      }
+    },
+    {
+      "case_id": "cr4-fail-mitigation-target-after-readiness-deadline",
+      "description": "Mitigate exit sets verified_complete_target_date (2027-08-01) past readiness_deadline_date (2027-07-15).",
+      "expected_error_focus": "decision_gate.verified_complete_target_date",
+      "record": {
+        "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/continuity-review-v4.schema.json",
+        "instrument_edition": "4.0",
+        "header": {
+          "capability_under_review": "Watershed sample archive",
+          "pending_action": "Transfer to regional repository",
+          "reviewer": "Lead Scientist and Program Officer",
+          "action_date": "2027-09-01"
+        },
+        "what_must_continue": {
+          "capability_one_sentence": "Preserve sample series and calibration context.",
+          "who_relies_and_what_depends": "University partners.",
+          "consulted_status": "Internal consulted."
+        },
+        "exposure_layers": {
+          "translation": { "status": "unresolved" },
+          "external_protection": { "status": "verified", "evidence_reference": "Agreement Section 6.2" },
+          "internal_governance": { "status": "unresolved" },
+          "custody": { "status": "unresolved" },
+          "operations": { "status": "unresolved" }
+        },
+        "dependencies": {
+          "people": { "current_holder": "Technician", "action_weakens_it": "Yes", "fallback_if_lost": "None" },
+          "facilities_and_equipment": { "current_holder": "Station room", "action_weakens_it": "Yes", "fallback_if_lost": "Vault B" },
+          "agreements_and_permits": { "current_holder": "Station", "action_weakens_it": "Yes", "fallback_if_lost": "Amend memo" },
+          "funding": { "current_holder": "Station line", "action_weakens_it": "Yes", "fallback_if_lost": "None" },
+          "interpretive_context": { "current_holder": "Paper logs", "action_weakens_it": "Yes", "fallback_if_lost": "None" }
+        },
+        "record_and_context": {
+          "data_and_samples_survival": { "planned": true, "verified": false },
+          "method_and_calibration_history_documented": { "planned": true, "verified": false },
+          "successor_demonstrated_interpretation": { "planned": true, "verified": false }
+        },
+        "last_recoverable_decision_point": {
+          "readiness_deadline": "2027-07-15 ahead of technician retirement",
+          "readiness_deadline_date": "2027-07-15",
+          "irreversible_exposure": "Technician departure on 2027-07-31",
+          "accountable_role_through_transfer": "Regional Repository Curator",
+          "acknowledged_on": "2026-11-28",
+          "latest_mitigation_authorization_date": "2027-02-01"
+        },
+        "decision_gate": {
+          "decision_status": "recorded",
+          "selected_exit": "mitigate",
+          "escalation_triggered": false,
+          "readiness_finding_withheld": false,
+          "transfer_clearance_claimed": false,
+          "mitigation_action": "Complete inventory reconciliation and successor readback.",
+          "mitigation_owner": "Regional Repository Curator",
+          "verified_complete_target_date": "2027-08-01",
+          "transfer_hold_until_verified": true,
+          "specification_or_acceptance_criteria_reference": "Protocol FS-ARC-2027-04",
+          "approving_role_and_date": {
+            "approving_role": "Regional Research Director",
+            "approval_date": "2026-11-28"
+          },
+          "escalation_route_if_unresolved": "Deputy Director",
+          "revisit_when": "2027-05-15"
+        }
+      }
+    },
+    {
+      "case_id": "cr4-fail-verified-placeholder-not-reviewed",
+      "description": "Verified exposure layer and verified Section 4 item supply placeholder strings ('not reviewed' and 'UNKNOWN ') rejected by nonPlaceholderString.",
+      "expected_error_focus": "exposure_layers.custody.evidence_reference",
+      "record": {
+        "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/continuity-review-v4.schema.json",
+        "instrument_edition": "4.0",
+        "header": {
+          "capability_under_review": "Watershed sample archive",
+          "pending_action": "Transfer to regional repository",
+          "reviewer": "Lead Scientist and Program Officer",
+          "action_date": "2027-09-01"
+        },
+        "what_must_continue": {
+          "capability_one_sentence": "Preserve sample series and calibration context.",
+          "who_relies_and_what_depends": "University partners.",
+          "consulted_status": "Consulted."
+        },
+        "exposure_layers": {
+          "translation": { "status": "unresolved" },
+          "external_protection": { "status": "not_applicable" },
+          "internal_governance": { "status": "unresolved" },
+          "custody": { "status": "verified", "evidence_reference": "not reviewed" },
+          "operations": { "status": "unresolved" }
+        },
+        "dependencies": {
+          "people": { "current_holder": "Technician", "action_weakens_it": "Yes", "fallback_if_lost": "None" },
+          "facilities_and_equipment": { "current_holder": "Station room", "action_weakens_it": "Yes", "fallback_if_lost": "Vault B" },
+          "agreements_and_permits": { "current_holder": "Station", "action_weakens_it": "Yes", "fallback_if_lost": "Amend memo" },
+          "funding": { "current_holder": "Station line", "action_weakens_it": "Yes", "fallback_if_lost": "None" },
+          "interpretive_context": { "current_holder": "Paper logs", "action_weakens_it": "Yes", "fallback_if_lost": "None" }
+        },
+        "record_and_context": {
+          "data_and_samples_survival": { "planned": true, "verified": true, "evidence_reference": "UNKNOWN " },
+          "method_and_calibration_history_documented": { "planned": false, "verified": false },
+          "successor_demonstrated_interpretation": { "planned": false, "verified": false }
+        },
+        "last_recoverable_decision_point": {
+          "readiness_deadline": "2027-07-15",
+          "readiness_deadline_date": "2027-07-15",
+          "irreversible_exposure": "Unreconciled move",
+          "accountable_role_through_transfer": "Curator",
+          "acknowledged_on": "2026-11-28"
+        },
+        "decision_gate": {
+          "decision_status": "pending",
+          "escalation_triggered": false,
+          "readiness_finding_withheld": true,
+          "transfer_clearance_claimed": false,
+          "escalation_route_if_unresolved": "Director",
+          "revisit_when": "2027-05-15"
+        }
+      }
+    },
+    {
+      "case_id": "cr4-fail-demonstrate-na-without-reason",
+      "description": "Demonstrate clearance illegally marks Section 4 items not_applicable: true without inapplicable_reason and marks all three Section 4 items not_applicable at once (leaving zero verified: true items).",
+      "expected_error_focus": "record_and_context",
+      "record": {
+        "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/continuity-review-v4.schema.json",
+        "instrument_edition": "4.0",
+        "header": {
+          "capability_under_review": "Dispatch routing rulebook",
+          "pending_action": "Transfer maintenance",
+          "reviewer": "Coordinator and Supervisor",
+          "action_date": "2027-02-01"
+        },
+        "what_must_continue": {
+          "capability_one_sentence": "Maintain mutual-aid escalation rules.",
+          "who_relies_and_what_depends": "County dispatchers.",
+          "consulted_status": "Consulted."
+        },
+        "exposure_layers": {
+          "translation": { "status": "verified", "evidence_reference": "Memo DISP-2026-14" },
+          "external_protection": { "status": "verified", "evidence_reference": "Compact Section 5.1" },
+          "internal_governance": { "status": "verified", "evidence_reference": "Charter v2.4" },
+          "custody": { "status": "verified", "evidence_reference": "Receipt DISP-REPO-11" },
+          "operations": { "status": "verified", "evidence_reference": "Roster FY2027" }
+        },
+        "dependencies": {
+          "people": { "current_holder": "Coordinator", "action_weakens_it": "Transfers duty", "fallback_if_lost": "Two supervisors" },
+          "facilities_and_equipment": { "current_holder": "Repo", "action_weakens_it": "No", "fallback_if_lost": "Mirror" },
+          "agreements_and_permits": { "current_holder": "Division", "action_weakens_it": "No", "fallback_if_lost": "Compact" },
+          "funding": { "current_holder": "Ops budget", "action_weakens_it": "No", "fallback_if_lost": "Core line" },
+          "interpretive_context": { "current_holder": "Exception notes", "action_weakens_it": "Yes", "fallback_if_lost": "Annotated log" }
+        },
+        "record_and_context": {
+          "data_and_samples_survival": { "planned": false, "verified": false, "not_applicable": true },
+          "method_and_calibration_history_documented": { "planned": false, "verified": false, "not_applicable": true, "inapplicable_reason": "n/a" },
+          "successor_demonstrated_interpretation": { "planned": false, "verified": false, "not_applicable": true, "inapplicable_reason": "Skipped readback." }
+        },
+        "last_recoverable_decision_point": {
+          "readiness_deadline": "2027-01-15",
+          "readiness_deadline_date": "2027-01-15",
+          "irreversible_exposure": "Unverified handoff",
+          "accountable_role_through_transfer": "Supervisor",
+          "acknowledged_on": "2026-11-25"
+        },
+        "decision_gate": {
+          "decision_status": "recorded",
+          "selected_exit": "demonstrate",
+          "escalation_triggered": false,
+          "readiness_finding_withheld": false,
+          "transfer_clearance_claimed": true,
+          "evidence_reference": "Meeting notes",
+          "specification_or_acceptance_criteria_reference": "DISP-STD-02",
+          "approving_role_and_date": {
+            "approving_role": "Operations Director",
+            "approval_date": "2026-11-26"
+          },
+          "escalation_route_if_unresolved": "Deputy Director",
+          "revisit_when": "2027-05-01"
+        }
+      }
+    }
+  ]
+}

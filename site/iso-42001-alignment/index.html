@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Examples of Operational Evidence for Selected ISO/IEC 42001:2023 Requirements and Controls</title>
+  <meta name="description" content="Tools for testing what a commitment delivers in practice and whether it will hold through change. Worksheets, worked cases, and JSON Schemas. Developed by Anthony Veltri.">
+  <meta name="author" content="Anthony Veltri">
+  <link rel="canonical" href="https://anthonyveltri.github.io/durable-governance/iso-42001-alignment/">
+  <link rel="me" href="https://anthonyveltri.com/">
+  <link rel="me" href="https://orcid.org/0009-0009-8697-6103">
+  <link rel="me" href="https://github.com/anthonyveltri">
+  <link rel="stylesheet" href="/durable-governance/assets/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "Examples of Operational Evidence for Selected ISO/IEC 42001:2023 Requirements and Controls",
+    "url": "https://anthonyveltri.github.io/durable-governance/iso-42001-alignment/",
+    "author": {
+      "@type": "Person",
+      "@id": "https://anthonyveltri.com#person",
+      "name": "Anthony Veltri",
+      "url": "https://anthonyveltri.com/",
+      "sameAs": [
+        "https://orcid.org/0009-0009-8697-6103",
+        "https://github.com/anthonyveltri",
+        "https://scholar.google.com/citations?user=OX9BCIEAAAAJ&hl=en",
+        "https://www.linkedin.com/in/anthonyveltri/",
+        "https://eos.org/author/anthony-veltri",
+        "https://newhampshirebulletin.com/author/anthony-veltri/"
+      ]
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-block">
+        <a class="brand-title" href="/durable-governance/">Durable Governance</a>
+        <span class="brand-sub">Decision gates, worksheets, and JSON Schemas by Anthony Veltri</span>
+      </div>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="/durable-governance/">Overview</a>
+        <a href="/durable-governance/continuity-review/">Continuity Review</a>
+        <a href="/durable-governance/commitment-durability/">Commitment Durability</a>
+        <a href="/durable-governance/iso-42001-alignment/" aria-current="page">ISO/IEC 42001 Evidence</a>
+        <a href="/durable-governance/blueprint/">Blueprint</a>
+        <a href="https://github.com/anthonyveltri/durable-governance">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero-block" aria-labelledby="page-title">
+      <h1 id="page-title">Examples of Operational Evidence for Selected ISO/IEC 42001:2023 Requirements and Controls</h1>
+      <p class="byline-bar">
+        <strong>Developed by Anthony Veltri</strong>
+        (<a href="https://anthonyveltri.com/">anthonyveltri.com</a> &middot;
+        <a href="https://orcid.org/0009-0009-8697-6103">ORCID 0009-0009-8697-6103</a>)
+      </p>
+
+      <div class="contributions-box">
+        <p class="contributions-label">Core Methodological Contributions</p>
+        <ol class="contributions-list">
+          <li>Assessing institutional and vendor commitments route by route rather than as a single headline promise.</li>
+          <li>Testing whether an enforcement mechanism can intervene before a loss becomes irreversible.</li>
+          <li>Requiring a successor to demonstrate correct interpretation of selected records (operational readback) rather than merely attending a handoff meeting or signing an inventory sheet.</li>
+        </ol>
+      </div>
+
+      <p>
+        Organizations implementing an Artificial Intelligence Management System (AIMS) under ISO/IEC 42001:2023 frequently establish high-level governance policies while lacking structured, reproducible decision records for supplier commitments, model-transition handoffs, and bounded operational claims. This page is an <strong>informative operational evidence guide</strong> showing where records produced with the instruments in this repository can contribute concrete evidence alongside broader AIMS processes.
+      </p>
+    </section>
+
+    <section id="scope-and-soa" aria-labelledby="scope-heading">
+      <h2 id="scope-heading">Scope, Statement of Applicability (6.1.3), and Mapping Basis</h2>
+      <p>
+        Annex A of ISO/IEC 42001:2023 contains <strong>38 reference controls</strong> organized across Annex A control objectives. Under <strong>Clause 6.1.3</strong>, each organization determines the controls necessary to address its AI risks and opportunities, compares them against Annex A to verify none have been overlooked, and justifies every inclusion and exclusion in its <strong>Statement of Applicability (SoA)</strong>.
+      </p>
+      <div class="callout-note">
+        <strong>Basis and boundary notice:</strong> Completing a <a href="/durable-governance/continuity-review/">Continuity Review Checklist</a>, a <a href="/durable-governance/commitment-durability/">Commitment Durability Assessment</a>, or a <a href="/durable-governance/schemas/practitioner-claim-v1.schema.json">Practitioner Claim Record</a> supplies point-in-time decision and verification records for selected activities; it never substitutes for an AIMS, risk methodology, or impact assessment process. This guide paraphrases public clause topics from ISO/IEC 42001:2023 and role terminology referenced in ISO/IEC 22989 without reproducing copyrighted standard text. Implementing teams should verify exact requirements against an authorized copy of ISO/IEC 42001:2023. Nothing in this repository is endorsed by ISO or IEC, or confers conformity or certification status.
+      </div>
+    </section>
+
+    <section id="evidence-crosswalk" aria-labelledby="crosswalk-heading">
+      <h2 id="crosswalk-heading">Selected Clause and Annex A Evidence Crosswalk</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>ISO/IEC 42001:2023 References</th>
+              <th>Repository Record or Instrument</th>
+              <th>When Relevant (Applicability Condition)</th>
+              <th>Examples of Additional AIMS Evidence</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Clauses 4.1 and 4.2</strong><br><small>Context of the organization, AI roles, and interested parties</small></td>
+              <td>
+                <a href="/durable-governance/continuity-review/">Continuity Review v4</a> Section 1 (<code>what_must_continue</code>, <code>consulted_status</code>) and <a href="/durable-governance/commitment-durability/">Commitment Durability</a> Step 1 (<code>actor</code>, <code>capability</code>, <code>interdependencies</code>).
+              </td>
+              <td>
+                Relevant when scoping an AI system&rsquo;s operational purpose, external dependencies, and organizational role (provider, producer, developer, partner, or customer/user; Clause 4.1 requires determining roles and its note points to ISO/IEC 22989 for role descriptions).
+              </td>
+              <td>
+                Examples include an enterprise-wide AIMS context analysis, a broader register of interested parties and statutory or regulatory obligations under 4.2, and documented AIMS scope boundaries under 4.3.
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Clauses 6.1.2, 8.2, 6.1.3, and 8.3</strong><br><small>AI risk assessment and AI risk treatment</small></td>
+              <td>
+                <a href="/durable-governance/commitment-durability/">Commitment Durability</a> seven-column route profile, <code>rescore_triggers</code>, and <a href="/durable-governance/examples/enterprise-ai-service-agreement-v1.json">Enterprise AI Service Agreement JSON</a>; <a href="/durable-governance/continuity-review/">Continuity Review v4</a> Section 6 <code>mitigate</code> holds and <code>accept_defined_loss</code> approvals.
+              </td>
+              <td>
+                Relevant when evaluating failure scenarios across vendor commitments, custody boundaries, or organizational changes, and when Clause 8.2 triggers risk assessments at planned intervals or when significant changes are proposed or occur.
+              </td>
+              <td>
+                Examples include the organization&rsquo;s documented AI risk assessment criteria, likelihood and consequence analysis under 6.1.2, Statement of Applicability control selections and residual-risk approvals under 6.1.3, and ongoing treatment effectiveness records under 8.3.
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Clauses 6.1.4, 8.4, and Controls A.5.2 to A.5.5</strong><br><small>AI system impact assessment</small></td>
+              <td>
+                <a href="/durable-governance/continuity-review/">Continuity Review v4</a> Section 1 (downstream users relying on the capability and unconsulted outside users) and <a href="/durable-governance/commitment-durability/">Commitment Durability</a> routes identifying lost recourse, human-review exposure, or unrestrained irreversible loss.
+              </td>
+              <td>
+                Relevant when loss of an AI capability, silent calibration drift, or loss of contractual recourse affects downstream individuals, partner groups, or public-interest records in the deployment context.
+              </td>
+              <td>
+                Examples include a documented AI impact assessment methodology under 6.1.4, scheduled and change-triggered impact assessment records under 8.4, and evaluations of individual, group, and societal consequences (such as safety, fairness, and human rights) where applicable under A.5.2 through A.5.5.
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Clauses 6.3 and 8.1</strong><br><small>Planning of changes and operational planning and control</small></td>
+              <td>
+                <a href="/durable-governance/continuity-review/">Continuity Review v4</a> header, Section 5 (<code>readiness_deadline</code>, companion <code>latest_mitigation_authorization_date</code>), and Section 6 transfer-hold gate; <a href="/durable-governance/commitment-durability/">Commitment Durability</a> pre-cutover readiness deadlines.
+              </td>
+              <td>
+                Use Clause 6.3 when a reorganization, staffing transfer, or governance restructuring alters the AI management system itself. Use Clause 8.1 when enforcing pre-cutover operating criteria, change control on AI workflows, or control of externally provided AI services.
+              </td>
+              <td>
+                Examples include AIMS change-planning records under 6.3, operational release-control procedures, baseline configuration records, and engineering change logs across the AI lifecycle under 8.1.
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Clause 5.3 and Controls A.3.2 and A.3.3</strong><br><small>Organizational roles, responsibilities, authorities, and reporting of concerns</small></td>
+              <td>
+                <a href="/durable-governance/continuity-review/">Continuity Review v4</a> Section 5 (<code>accountable_role_through_transfer</code> with dated acknowledgment) and Section 6 (<code>approving_role_and_date</code>, <code>escalation_route_if_unresolved</code>); <a href="/durable-governance/commitment-durability/">Commitment Durability</a> Column 6 <code>steward</code> and <code>buyer_verification_needed.responsible_owner</code>.
+              </td>
+              <td>
+                Relevant where named accountability through completed transfer and explicit escalation authorities are formally assigned and communicated. Map to A.3.3 only when the documented escalation route connects to the organization&rsquo;s established AI concern-reporting channel.
+              </td>
+              <td>
+                Examples include leadership role charters under 5.3, responsibility assignment records (such as role descriptions or responsibility matrices) under A.3.2, and confidential concern-reporting, non-retaliation, and triage workflows under A.3.3.
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Clause 7.2 and Controls A.4.2 to A.4.6</strong><br><small>Competence and AI resources (data, tooling, system/compute, human resources)</small></td>
+              <td>
+                <a href="/durable-governance/continuity-review/">Continuity Review v4</a> Section 3 (five-row dependency inventory across people, facilities/equipment, agreements, funding, and interpretive context) and Section 4 Item 3 (<code>successor_demonstrated_interpretation</code> operational readback).
+              </td>
+              <td>
+                A recorded blinded readback can support one defined competence verification requirement under 7.2 during role transitions. Map Section 3 rows to A.4.2 through A.4.6 only where the inventory documents actual AI data, tooling, compute/system infrastructure, and human resources.
+              </td>
+              <td>
+                Examples include role competence criteria and training or qualification records under 7.2, together with broader AI data, model, tooling, compute, and human-resource documentation where applicable under A.4.2 through A.4.6.
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Clauses 7.5.2, 7.5.3, and 9.1</strong><br><small>Creating, updating, and controlling documented information; monitoring and evaluation</small></td>
+              <td>
+                Versioned JSON records validated by <code>scripts/validate_conformance.py</code>, <a href="/durable-governance/release-manifest.json">release-manifest.json</a>, and explicit <code>revisit_when</code> / <code>rescore_triggers</code> fields.
+              </td>
+              <td>
+                Reviewed creation, author identification, and schema-versioned updates support 7.5.2. Map to 7.5.3 where repository/archive storage enforces actual access, version, retention, and disposition controls. Map to 9.1 only where re-score findings feed an established monitoring and evaluation cycle.
+              </td>
+              <td>
+                Examples include document-control procedures, repository access and retention records under 7.5.3, and defined monitoring metrics, evaluation methods, and management-review inputs under 9.1 and 9.3.
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Controls A.7.5 and A.9.2 to A.9.4</strong><br><small>Data provenance and responsible / intended use of AI systems</small></td>
+              <td>
+                <a href="/durable-governance/schemas/practitioner-claim-v1.schema.json">Practitioner Claim Record</a> (<code>evidence_items</code>, <code>truth_anchors</code>, <code>applies_when</code>, <code>breaks_when</code>, <code>prohibited_claims</code>) and <a href="/durable-governance/blueprint/#applying-readback-gates-to-ai-agents">AI Agent Readback Protocol</a>.
+              </td>
+              <td>
+                Citation trails support documented claims; apply A.7.5 only where actual AI training, evaluation, or grounding data carries tracked provenance. Map the agent readback gate to A.9.2 when adopted as an operational responsible-use procedure and to A.9.4 where guardrails enforce intended-use boundaries.
+              </td>
+              <td>
+                Examples include dataset provenance records for model training or grounding inputs (A.7.5), documented responsible-use objectives (A.9.3), and intended-use guidance or operating procedures (A.9.2, A.9.4).
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Controls A.10.2, A.10.3, and A.10.4</strong><br><small>Allocating responsibilities across the AI lifecycle, suppliers, and customers</small></td>
+              <td>
+                <a href="/durable-governance/commitment-durability/#enterprise-ai-case">Enterprise AI Service Agreement Profile</a> (<a href="/durable-governance/examples/enterprise-ai-service-agreement-v1.json">JSON</a>) separating provider vs. buyer controls across training, retention, human review, CMKs, plaintext inference, subprocessors, and unilateral terms; <a href="/durable-governance/continuity-review/">Continuity Review v4</a> external user consultation prompt.
+              </td>
+              <td>
+                Relevant when allocating responsibility between an AI provider, cloud subprocessor, and enterprise customer (A.10.2), evaluating whether supplier contract terms and operating controls meet organizational requirements (A.10.3), and checking downstream customer/user continuity expectations (A.10.4).
+              </td>
+              <td>
+                Examples include executed supplier agreements and Data Processing Addenda, supplier assurance evidence (such as independent audit reports or key-management records) for A.10.3, and customer communication and notice workflows for A.10.4.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="pilot-box" id="pilot" aria-labelledby="pilot-heading">
+      <h2 id="pilot-heading">Discuss a Pilot or Implementation</h2>
+      <p>
+        I can lead a scoped pilot with your team. We will choose one pending decision, agree what evidence would change it, and run the review together. You leave with a completed decision record naming the owner for each open exposure, the specific evidence to obtain, the readiness deadline, and the explicit condition for proceeding or holding.
+      </p>
+      <ul>
+        <li><strong>Warm introductions (preferred):</strong> <a href="https://anthonyveltri.com/introductions/">anthonyveltri.com/introductions/</a></li>
+        <li><strong>Direct inquiries:</strong> <a href="https://anthonyveltri.com/contact/">anthonyveltri.com/contact/</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        Developed by <strong>Anthony Veltri</strong> (<a href="https://orcid.org/0009-0009-8697-6103">ORCID 0009-0009-8697-6103</a>).
+        Informative guide licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. ISO and IEC are registered trademarks of their respective organizations; no endorsement or certification claim is made.
+      </div>
+      <div class="footer-links">
+        <a href="/durable-governance/">Overview</a>
+        <a href="/durable-governance/commitment-durability/">Commitment Durability</a>
+        <a href="/durable-governance/continuity-review/">Continuity Review</a>
+        <a href="/durable-governance/llms.txt">llms.txt</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Commitment Durability Assessment: Specification (1.0 Draft)</title>
+  <meta name="description" content="Tools for testing what a commitment delivers in practice and whether it will hold through change. Worksheets, worked cases, and JSON Schemas. Developed by Anthony Veltri.">
+  <meta name="author" content="Anthony Veltri">
+  <link rel="canonical" href="https://anthonyveltri.github.io/durable-governance/commitment-durability/">
+  <link rel="me" href="https://anthonyveltri.com/">
+  <link rel="me" href="https://orcid.org/0009-0009-8697-6103">
+  <link rel="me" href="https://github.com/anthonyveltri">
+  <link rel="stylesheet" href="/durable-governance/assets/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "Commitment Durability Assessment: Specification (1.0 Draft)",
+    "version": "1.0 Draft",
+    "url": "https://anthonyveltri.github.io/durable-governance/commitment-durability/",
+    "isBasedOn": "https://anthonyveltri.com/guide/doctrine-18-companion-the-five-levels-of-commitment-durability/",
+    "author": {
+      "@type": "Person",
+      "@id": "https://anthonyveltri.com#person",
+      "name": "Anthony Veltri",
+      "url": "https://anthonyveltri.com/",
+      "sameAs": [
+        "https://orcid.org/0009-0009-8697-6103",
+        "https://github.com/anthonyveltri",
+        "https://scholar.google.com/citations?user=OX9BCIEAAAAJ&hl=en",
+        "https://www.linkedin.com/in/anthonyveltri/",
+        "https://eos.org/author/anthony-veltri",
+        "https://newhampshirebulletin.com/author/anthony-veltri/"
+      ]
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-block">
+        <a class="brand-title" href="/durable-governance/">Durable Governance</a>
+        <span class="brand-sub">Tools for testing commitment delivery, durability, and continuity</span>
+      </div>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="/durable-governance/">Overview</a>
+        <a href="/durable-governance/continuity-review/">Continuity Review</a>
+        <a href="/durable-governance/commitment-durability/" aria-current="page">Commitment Durability</a>
+        <a href="/durable-governance/iso-42001-alignment/">ISO/IEC 42001 Evidence</a>
+        <a href="/durable-governance/blueprint/">Blueprint</a>
+        <a href="https://github.com/anthonyveltri/durable-governance">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero-block" aria-labelledby="page-title">
+      <h1 id="page-title">Commitment Durability Assessment: Specification (1.0 Draft)</h1>
+      <p class="byline-bar">
+        <strong>Developed by Anthony Veltri</strong>
+        (<a href="https://anthonyveltri.com/">anthonyveltri.com</a> &middot;
+        <a href="https://orcid.org/0009-0009-8697-6103">ORCID 0009-0009-8697-6103</a> &middot;
+        Public Preview Edition: <code>1.0 Draft</code>, pre-Zenodo deposit)
+      </p>
+
+      <div class="contributions-box">
+        <p class="contributions-label">Core Methodological Contributions</p>
+        <ol class="contributions-list">
+          <li>Assessing institutional and vendor commitments route by route rather than as a single headline promise.</li>
+          <li>Testing whether an enforcement mechanism can intervene before a loss becomes irreversible.</li>
+          <li>Requiring a successor to demonstrate correct interpretation of selected records (operational readback) rather than merely attending a handoff meeting or signing an inventory sheet.</li>
+        </ol>
+      </div>
+
+      <p>
+        Before testing how hard a commitment is to reverse, first ask what fulfilling its written words actually delivers in practice. Once you identify the specific protections the outcome depends on, this specification rates how hard it is for an actor to abandon or disable those protections, route by route, on a stated date.
+      </p>
+
+      <div class="meta-row">
+        <a class="btn-link" href="#compare-delivery">1. Compare Delivery First</a>
+        <a class="btn-link btn-secondary" href="/durable-governance/examples/required-baseline-delivery-comparison.json">Delivery Comparison JSON</a>
+        <a class="btn-link btn-secondary" href="/durable-governance/templates/commitment-durability-v1.md">Markdown Worksheet</a>
+        <a class="btn-link btn-secondary" href="/durable-governance/templates/commitment-durability-v1.csv">CSV Template</a>
+        <a class="btn-link btn-secondary" href="/durable-governance/schemas/commitment-durability-v1.schema.json">Draft 2020-12 JSON Schema</a>
+        <a class="btn-link btn-secondary" href="https://anthonyveltri.com/commitment-durability-diagnostic/">Interactive Diagnostic</a>
+        <a class="btn-link btn-secondary" href="https://anthonyveltri.com/guide/doctrine-18-companion-the-five-levels-of-commitment-durability/">Doctrine 18 Companion</a>
+      </div>
+    </section>
+
+    <section id="compare-delivery" aria-labelledby="compare-delivery-heading">
+      <h2 id="compare-delivery-heading">Compare Delivery Before Assessing Durability</h2>
+      <p>
+        A written requirement can be satisfied in full while the everyday outcome people count on stays exposed. Before scoring legal or technical friction, compare the ways a baseline requirement can be delivered, what observable check distinguishes them, and what still remains unknown (<a href="/durable-governance/examples/required-baseline-delivery-comparison.json">required-baseline-delivery-comparison.json</a>).
+      </p>
+
+      <article class="evidence-card">
+        <div class="evidence-header">
+          <h3>Everyday Illustration: School Physical Therapy Consultation</h3>
+          <span class="date-stamp">Companion Fixture: Synthetic Case</span>
+        </div>
+        <p>
+          Suppose a student&rsquo;s fictional support plan requires one start-of-term consultative physical therapy visit to instruct classroom staff on safe positioning and activity-transition setup, documented by a session note. Both variants below satisfy every word of that plan:
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Delivery Choice</th>
+                <th>How the Requirement Is Met</th>
+                <th>Observable Check (<code>delivery_check</code>)</th>
+                <th>What the Evidence Tells the Family, and Its Limit (<code>evidence_limit</code>)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Variant A: Teach and Document</strong></td>
+                <td>The physical therapist explains the classroom routine during the consultative visit and files the session note.</td>
+                <td>Filed PT consultation note recording date, attendees, and summary of instructions given.</td>
+                <td>
+                  <strong>What it shows:</strong> The visit happened on schedule and instructions were communicated.<br>
+                  <strong>What stays unknown:</strong> Whether classroom staff can run the routine during live classroom transitions, what happens when a substitute takes over, and what the child experiences day to day.
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Variant B: Classroom Demonstration and Stand-In Handoff Check</strong></td>
+                <td>The therapist teaches and documents the session, a classroom staff member demonstrates the routine during the actual classroom activity, and a second staff member or stand-in aide who did not observe the initial instruction uses the one-page substitute handoff card to set up the transition.</td>
+                <td>Filed PT note recording (1) live classroom demonstration by a named staff member during the activity and (2) location of the one-page substitute handoff card plus verification that a second staff member or stand-in aide who did not observe the initial instruction located the card and used it to set up the transition accurately.</td>
+                <td>
+                  <strong>What it shows:</strong> At least one classroom adult carried out the routine accurately in real room conditions, and a stand-in staff member who was not in the teaching session could find and follow the written handoff card.<br>
+                  <strong>What stays unknown:</strong> Even Variant B&rsquo;s single demonstration and stand-in handoff check do not establish the child&rsquo;s ongoing day-to-day comfort, fatigue across full weeks, or consistency across unscheduled staffing shifts without a scheduled review.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          <strong>Concrete question to bring to the team:</strong> <em>&ldquo;Who will demonstrate the routine during the school day, what will we look for, and when can we review how it&rsquo;s working?&rdquo;</em>
+        </p>
+        <p>
+          <small>Clinical workflow details in this synthetic consultation were informed by discussion with a practicing Doctor of Physical Therapy (DPT). The scenario, plan, and roles are illustrative and do not represent the policies, records, or endorsement of any clinic, school system, or employer.</small>
+        </p>
+      </article>
+
+      <h3 id="usability-acceptance-check">Four-Part Usability Acceptance Check</h3>
+      <p>
+        Before moving from delivery comparison into formal durability scoring, verify that a reader or decision participant can answer four plain-language questions from the record:
+      </p>
+      <ol>
+        <li><strong>What is required:</strong> Can you point to the exact written baseline obligation and what counts as baseline compliance?</li>
+        <li><strong>What can vary:</strong> Can you see at least two ways of satisfying those same words that produce different practical support?</li>
+        <li><strong>What evidence would matter (and where it stops):</strong> Can you name the specific check that distinguishes the variants alongside what that check still cannot prove (<code>evidence_limit</code>)?</li>
+        <li><strong>One concrete question for the decision-maker:</strong> Does the comparison end with one actionable question asking who owns delivery, what will be observed, and when the team will revisit it?</li>
+      </ol>
+
+      <h3>The Same Question Applied to Research Infrastructure and Enterprise AI</h3>
+      <p>
+        Institutional and commercial commitments leave the exact same gap open when obligations are stated as headline outcomes:
+      </p>
+      <ul>
+        <li>
+          <strong>When a research site is &ldquo;kept open&rdquo;:</strong> What does keeping the site open actually establish about onsite staffing, laboratory operations, sample handling, or uninterrupted multi-decade data collection? In our primary dated public-record anchor (<a href="#bartlett-case">Bartlett Experimental Forest as of 2026-11-26</a>), the Forest Service <a href="https://www.fs.usda.gov/about-agency/reorganization">reorganization table</a> retains Bartlett as <code>&ldquo;Bartlett (housing only)&rdquo;</code> while Paragraph 2 of the October 13, 2026 stay in <em>AFGE v. USDA</em> (<a href="https://www.fs.usda.gov/sites/default/files/107-order-granting-705-stay.pdf">Dkt. No. 107</a>) stays covered office closures (excluding offices empty of staff on the applicable notification date) and out-of-area relocations/reassignments, with Paragraph 7 leaving pre-September-14 completed moves in place. Similarly, public reporting and commentary on neighboring Hubbard Brook (<a href="https://newhampshirebulletin.com/2026/04/08/the-governance-failure-at-hubbard-brook-why-new-hampshire-must-demand-a-transition-plan/"><em>New Hampshire Bulletin</em>, April 8, 2026</a>; <a href="https://newhampshirebulletin.com/2026/10/16/after-the-announcement-who-owns-the-promise/">October 16, 2026</a>) showed why keeping a flagship site from immediate closure without an explicit transition and stewardship plan leaves facility leases, technician continuity, and long-term archive custody exposed.
+        </li>
+        <li>
+          <strong>When an AI vendor pledges &ldquo;we never train on customer data&rdquo;:</strong> Two enterprise offerings can both satisfy that headline clause while differing completely on 30-day prompt retention defaults, contractor human review of classifier flags, plaintext memory diagnostics during inference, and unilateral 15-day edits to URL-hosted supplemental terms. Once the buyer decides which delivery protections must be made explicit, the <strong>Commitment Durability Assessment</strong> tests whether each protection will hold under pressure.
+        </li>
+      </ul>
+    </section>
+
+    <section id="enterprise-ai-case" aria-labelledby="ai-case-heading">
+      <h2 id="ai-case-heading">Lead Durability Case: Authorizing Production Enterprise AI Use</h2>
+      <p>
+        Before an enterprise architecture, security, or procurement team authorizes regulated business records in an external AI workspace or API, the vendor typically points to a single headline commitment: <em>&ldquo;Customer data will never be used to train our models.&rdquo;</em>
+      </p>
+      <p>
+        Even when that model-training prohibition is backed by uncapped contractual liability (<span class="badge badge-high">Level 5A</span>) and archived workspace ciphertext is protected by customer-managed HSM keys (<span class="badge badge-high">Level 5B</span>), adjacent routes determine whether customer data actually stays under customer control. Below is the composite pre-production assessment from <a href="/durable-governance/examples/enterprise-ai-service-agreement-v1.json">enterprise-ai-service-agreement-v1.json</a> (assessment date <code>2026-11-26</code> ahead of a proposed <code>2026-12-15</code> production cutover through renewal on <code>2027-11-26</code>).
+      </p>
+      <div class="callout-note">
+        <strong>Evidentiary scope of this composite example:</strong> Public commercial terms and API retention documentation patterns establish the plausibility of each route. Actual findings on contract enforceability or technical controls for a named vendor always require inspecting the governing agreement, incorporated schedules, and live operating evidence.
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>1. Route to loss</th>
+              <th>2. Protection in effect</th>
+              <th>3. Rating</th>
+              <th>4. Who can reverse it; who can enforce it</th>
+              <th>5. Time to irreversible loss vs. time to restrain</th>
+              <th>6. Execution (Verified, Unverified, or Failed)</th>
+              <th>7. Expiry or next decision</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Model training</strong> on customer prompts, outputs, or uploaded files</td>
+              <td>Bilateral MSA Section 4.1 barring training, with termination for cause and uncapped confidentiality indemnity against a solvent provider</td>
+              <td><span class="badge badge-high">Level 5A</span></td>
+              <td>Provider cannot amend Section 4.1 unilaterally; buyer enforces via termination and uncapped damages</td>
+              <td>Weight ingestion is irreversible; known pre-loss financial liability deters unauthorized training runs</td>
+              <td><strong>Unverified.</strong> Steward: Buyer AI Platform Lead. Readiness deadline: <code>2026-12-10</code> (ahead of <code>2026-12-15</code> cutover)</td>
+              <td>Verify tenant opt-out by <code>2026-12-10</code>; renewal <code>2027-11-26</code></td>
+            </tr>
+            <tr>
+              <td><strong>Prompt and telemetry retention</strong> (30-day default abuse logs)</td>
+              <td>None in force against 30-day logging: provider&rsquo;s default online API data-usage policy expressly permits 30-day abuse-monitoring retention starting on the first production API call unless a Zero-Data-Retention (ZDR) addendum is executed (currently unexecuted in <code>pending_items</code> at <code>0</code> weight)</td>
+              <td><span class="badge badge-low">Unprotected</span></td>
+              <td>Default API terms authorize 30-day logging and draft ZDR carries <code>0</code> weight until signed; buyer&rsquo;s sole pre-loss action is withholding production API traffic</td>
+              <td>Server-side logging begins on first production API call (<code>2026-12-15</code>) with zero pre-loss restraint in effect</td>
+              <td><strong>Unverified.</strong> Steward: Cloud Security Architect. Readiness deadline: <code>2026-12-10</code></td>
+              <td>Execute binding ZDR schedule by <code>2026-12-10</code> prior to first traffic; re-score upon ZDR commencement</td>
+            </tr>
+            <tr>
+              <td><strong>Human reviewer access</strong> to flagged prompts</td>
+              <td>Candidate: incorporated Data Processing Addendum (DPA) and safety schedule not yet furnished; main MSA body silent</td>
+              <td><span class="badge badge-neutral">Unscored</span></td>
+              <td>Unknown until incorporated DPA and contractor escalation rules are read</td>
+              <td>Exposure begins on first classifier flag after <code>2026-12-15</code> cutover</td>
+              <td><strong>Unverified.</strong> Steward: Buyer Privacy Officer. Readiness deadline: <code>2026-12-09</code></td>
+              <td>Obtain and score DPA by <code>2026-12-09</code> before production sign-off</td>
+            </tr>
+            <tr>
+              <td><strong>Archived ciphertext decryption</strong> at rest</td>
+              <td>Customer-managed encryption keys (CMK) held in buyer HSM; covers archived ciphertext at rest only</td>
+              <td><span class="badge badge-high">Level 5B</span></td>
+              <td>Buyer exclusively controls HSM key grants; provider cannot disable or bypass key check in ordinary operation</td>
+              <td>Cryptographic check acts before decryption; revocation takes effect within 5-minute TTL</td>
+              <td><strong>Unverified.</strong> Steward: Cryptography &amp; IAM Lead. Readiness deadline: <code>2026-12-11</code></td>
+              <td>Run CMK revocation drill by <code>2026-12-11</code>; rotation <code>2027-06-01</code></td>
+            </tr>
+            <tr>
+              <td><strong>Authorized plaintext processing</strong> in worker memory during inference</td>
+              <td>Candidate: SOC 2 Type II runtime isolation controls (report requested, unreviewed). At-rest CMKs do not cover live inference plaintext</td>
+              <td><span class="badge badge-neutral">Unscored</span></td>
+              <td>Provider engineering controls worker memory and crash dumps; audit visibility unknown until report is inspected</td>
+              <td>Plaintext exposure occurs in milliseconds during live inference starting <code>2026-12-15</code></td>
+              <td><strong>Unverified.</strong> Steward: Cloud Security Architect. Readiness deadline: <code>2026-12-10</code></td>
+              <td>Inspect SOC 2 Type II runtime controls by <code>2026-12-10</code></td>
+            </tr>
+            <tr>
+              <td><strong>Subprocessor addition</strong> or routing change</td>
+              <td>Binding MSA Section 9.3 requiring 90 days&rsquo; advance written notice with buyer right to object and exit with pro-rata refund</td>
+              <td><span class="badge badge-high">Level 4</span></td>
+              <td>Provider must complete 90-day notice window before routing data; buyer enforces by objecting or migrating</td>
+              <td>90-day notice exceeds buyer&rsquo;s stipulated 60-day endpoint migration window</td>
+              <td><strong>Unverified.</strong> Steward: Third-Party Risk Manager. Readiness deadline: <code>2026-12-08</code></td>
+              <td>Wire subprocessor notice webhook to group risk queue by <code>2026-12-08</code></td>
+            </tr>
+            <tr>
+              <td><strong>Unilateral modification of URL-incorporated Supplemental AI or Acceptable Use terms</strong> degrading non-training data protections on 15 days&rsquo; web posting</td>
+              <td>None in force able to restrain amended URL terms ahead of migration: Order Form incorporates URL-hosted Supplemental AI and Acceptable Use terms modifiable on 15 days&rsquo; web posting with no bilateral consent gate, termination refund, or timely pre-loss deterrent stipulated</td>
+              <td><span class="badge badge-low">Unprotected</span></td>
+              <td>Provider can amend URL-hosted terms unilaterally on 15 days&rsquo; posting without buyer agreement, and no pre-loss mechanism restrains amended terms during the 45-day migration gap. Context on breach remedies: even if supplemental terms are frozen into a static Order Form exhibit before cutover, the three-month general fee cap is too small during initial low-spend ramp-up to qualify for <code>Level 5A</code>; reaching <code>Level 3</code> (as in Normative Case 9) would depend separately on a binding bilateral duty whose breach requires a deliberate, auditable override creating real compliance or operational friction</td>
+              <td>15-day unilateral web-posting notice is 45 days shorter than buyer&rsquo;s stipulated 60-day minimum endpoint migration window</td>
+              <td><strong>Unverified.</strong> Steward: General Counsel. Readiness deadline: <code>2026-12-05</code></td>
+              <td>Freeze supplemental terms as static Order Form exhibit by <code>2026-12-05</code></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Buyer Verification Log and Assertion Evidence Basis</h3>
+      <p>
+        Every route assertion in <a href="/durable-governance/examples/enterprise-ai-service-agreement-v1.json">enterprise-ai-service-agreement-v1.json</a> carries an explicit <code>evidence_basis</code> tag and assigns an internal owner ahead of first production exposure (<code>2026-12-15</code>). Even with <code>Level 5A</code> model-training indemnity and <code>Level 5B</code> at-rest HSM keys, two <code>Unprotected</code> material routes (<code>eai-r2-prompt-retention</code>, where default API terms expressly permit 30-day logging while the draft ZDR addendum sits unexecuted at <code>0</code> weight, and <code>eai-r7-unilateral-terms-and-fee-cap</code>, where 15-day unilateral URL amendments take effect 45 days faster than the buyer&rsquo;s 60-day migration minimum) trigger the <strong><code>Unprotected</code> summary floor</strong> ahead of cutover under Normative Case 8, while keeping the two <code>Unscored</code> routes (<code>eai-r3</code> human review and <code>eai-r5</code> plaintext inference) visible in the profile until the ZDR addendum and static terms redline are executed and DPA and SOC 2 checks complete:
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Route ID</th>
+              <th>Evidence Basis Tag</th>
+              <th>Fixture / Source Anchor</th>
+              <th>Question Buyer Must Resolve Before Cutover</th>
+              <th>Responsible Buyer Owner</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>eai-r1-model-training</code></td>
+              <td><code>stipulated_agreement_fact</code></td>
+              <td><code>fixture:composite-enterprise-ai-msa-2026-11-26#sec-4.1</code></td>
+              <td>Confirm Order Form excludes URL-hosted feedback telemetry carve-outs and archive tenant opt-out screenshot by <code>2026-12-10</code>.</td>
+              <td>Enterprise AI Platform Lead &amp; Procurement Counsel</td>
+            </tr>
+            <tr>
+              <td><code>eai-r2-prompt-retention</code></td>
+              <td><code>api_retention_documentation_pattern</code></td>
+              <td><code>fixture:composite-enterprise-ai-api-docs-2026-11-26#default-30d-abuse-retention</code></td>
+              <td>Execute binding Zero-Data-Retention addendum and verify production organization ID entitlement by <code>2026-12-10</code>.</td>
+              <td>Cloud Security Architect &amp; Vendor Manager</td>
+            </tr>
+            <tr>
+              <td><code>eai-r3-human-review-access</code></td>
+              <td><code>stipulated_agreement_fact</code></td>
+              <td><code>fixture:composite-enterprise-ai-msa-2026-11-26#unfurnished-dpa-schedule</code></td>
+              <td>Obtain and score incorporated DPA to verify whether classifier false positives allow contractor review without consent by <code>2026-12-09</code>.</td>
+              <td>Privacy Officer &amp; Procurement Counsel</td>
+            </tr>
+            <tr>
+              <td><code>eai-r4-archived-ciphertext-decryption</code></td>
+              <td><code>stipulated_agreement_fact</code></td>
+              <td><code>fixture:composite-enterprise-ai-security-arch-2026-11-26#cmk-at-rest-scope</code></td>
+              <td>Execute pre-production HSM key-revocation drill confirming ciphertext inaccessibility within 5 minutes by <code>2026-12-11</code>.</td>
+              <td>Cryptography &amp; IAM Lead</td>
+            </tr>
+            <tr>
+              <td><code>eai-r5-authorized-plaintext-processing</code></td>
+              <td><code>public_commercial_terms_pattern</code></td>
+              <td><code>fixture:composite-enterprise-ai-security-arch-2026-11-26#plaintext-inference-boundary</code></td>
+              <td>Review SOC 2 Type II control test results for inference worker memory isolation and crash-dump sanitization by <code>2026-12-10</code>.</td>
+              <td>Cloud Security Architect</td>
+            </tr>
+            <tr>
+              <td><code>eai-r6-subprocessor-addition</code></td>
+              <td><code>public_commercial_terms_pattern</code></td>
+              <td><code>fixture:composite-enterprise-ai-msa-2026-11-26#sec-9.3-subprocessors</code></td>
+              <td>Bind subprocessor notice webhook to shared procurement risk mailbox and test 60-day secondary endpoint cutover runbook by <code>2026-12-08</code>.</td>
+              <td>Third-Party Risk Manager</td>
+            </tr>
+            <tr>
+              <td><code>eai-r7-unilateral-terms-and-fee-cap</code></td>
+              <td><code>public_commercial_terms_pattern</code></td>
+              <td><code>fixture:composite-enterprise-ai-order-form-2026-11-26#url-incorporation-and-cap</code></td>
+              <td>Attach static PDF snapshot of Supplemental Terms with MSA precedence and align super-cap liability before <code>2026-12-05</code> signature.</td>
+              <td>General Counsel</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="specification" aria-labelledby="spec-heading">
+      <h2 id="spec-heading">Normative Specification (1.0 Draft)</h2>
+      <p>
+        This public preview fixes the rules for scoring commitment durability in <code>1.0 Draft</code> (prepared from internal review draft <code>1.02</code> dated November 26, 2026 plus Round 2 peer-review refinements). In this specification, &ldquo;shall&rdquo; marks a requirement for a conforming assessment, &ldquo;should&rdquo; marks a recommendation, and &ldquo;may&rdquo; marks a permitted option. It does not judge sincerity, provide legal advice, or predict outcomes; it rates the instruments in force and records operating evidence alongside them. Execution is recorded alongside the rating, never folded into it.
+      </p>
+
+      <h3>1. Definitions and Token Boundaries</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Term</th>
+              <th>Normative Definition</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Capability</strong></td><td>What the commitment exists to protect, stated in operational terms: the staff, data, equipment, funding, keys, and access that make it work.</td></tr>
+            <tr><td><strong>Actor</strong></td><td>The party that could cause the loss: an agency, provider, developer, operator, or governing board.</td></tr>
+            <tr><td><strong>Route to loss</strong></td><td>A specific action or omission by which the actor could abandon or disable the capability.</td></tr>
+            <tr><td><strong>Material route</strong></td><td>A route that could plausibly be taken within the assessment period, where the resulting loss would substantially impair the capability.</td></tr>
+            <tr><td><strong>Instrument</strong></td><td>Anything carrying a commitment: an assurance, public statement, directive, procedure, statute, court order, contract clause, or system control.</td></tr>
+            <tr><td><strong>Coverage</strong></td><td>What an instrument actually protects: the actor, action or omission, dependency, and deadline to which its controlling provision or enforced system behavior applies.</td></tr>
+            <tr><td><strong>Established</strong></td><td>Shown by evidence to be in force and to cover the route. Applies to instruments; <code>Verified</code>, <code>Unverified</code>, and <code>Failed</code> describe execution only.</td></tr>
+            <tr><td><strong>Unprotected</strong></td><td>Evidence establishes that no operative protection covers the route, or that none can credibly deter or restrain the loss before its deadline. Later relief is recorded separately, not credited as prevention.</td></tr>
+            <tr><td><strong>Unscored</strong></td><td>A missing or unresolved fact prevents a finding of either a level or <code>Unprotected</code>. It marks an open evidentiary question, never a finding of safety.</td></tr>
+            <tr><td><strong>Pending</strong></td><td>A proposal not yet in effect (bill in committee, draft contract, planned control) or an enacted instrument with a future effective date. Listed separately by stage at <strong>zero current weight</strong>; never used as a route rating token.</td></tr>
+            <tr><td><strong>Constraint clock vs. Ratchet clock</strong></td><td>Under a constraint clock, oversight, courts, and budget cycles act before irreversible harm so instrument form predicts friction. Under a ratchet clock, operational action creates irreversible facts faster than external remedies respond (<a href="https://anthonyveltri.com/field-note-loosely-coupled-power-grabs/">Field Note: Loosely Coupled Power Grabs</a>).</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout-note">
+        <strong>Distinguishing <code>Unscored</code>, <code>Unprotected</code>, and <code>Level 1</code>:</strong> Use <code>Unscored</code> when missing documents or unconfirmed facts prevent determining whether coverage exists. Use <code>Unprotected</code> when the inspected record establishes that no operative rule covers the route or that the earliest intervention arrives after irreversible loss with zero pre-loss deterrence. Assign <code>Level 1</code> only when an operative interpersonal assurance or unilaterally amendable written term exists and carries at least minimal timely personal or authorial deterrence while the author chooses to honor it.
+      </div>
+
+      <h3>2. The Five Levels of Commitment Durability</h3>
+      <p>
+        An instrument shall be rated at the highest level whose reversal friction it actually demonstrates on the route and deadline, never at a higher level suggested merely by document title.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Rating Token</th>
+              <th>Name</th>
+              <th>Typical Instrument Form</th>
+              <th>Friction to Reverse</th>
+              <th>Qualifying Test</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>Level 1</code></td>
+              <td>Interpersonal assurance</td>
+              <td>Verbal assurance, handshake, or any written term its author can withdraw, rewrite, or amend on routine notice without another party&rsquo;s agreement and at minimal cost</td>
+              <td>Minimal</td>
+              <td>Survives only while the person or author chooses to honor it, providing minimal timely personal or authorial deterrence</td>
+            </tr>
+            <tr>
+              <td><code>Level 2</code></td>
+              <td>Reputational commitment</td>
+              <td>Press release, public pledge, congressional hearing assurance, publicly posted policy</td>
+              <td>Low</td>
+              <td>Reversal carries a credible, meaningful reputational consequence observable by an identifiable external audience <em>before</em> the loss; private contracts do not default to Level 2</td>
+            </tr>
+            <tr>
+              <td><code>Level 3</code></td>
+              <td>Administrative directive</td>
+              <td>Internal memorandum, written instruction, active policy, recorded staff assignment, or bilateral contract duty whose breach requires deliberate override leaving a discoverable record</td>
+              <td>Moderate</td>
+              <td>Assigns staff time, alters procedures, and creates a discoverable administrative or compliance record when overridden</td>
+            </tr>
+            <tr>
+              <td><code>Level 4</code></td>
+              <td>Procedural anchor</td>
+              <td>Mandated transition review, decision gate, binding notice-and-objection window, exit-assistance duty, or third-party audit gate</td>
+              <td>High</td>
+              <td>Actor must complete a defined step or meet a binding deadline before acting; omission is detectable and an authorized party can require correction in time to restrain the loss</td>
+            </tr>
+            <tr>
+              <td><code>Level 5A</code></td>
+              <td>Legal or financial restriction</td>
+              <td>Statutory bar, funding restriction, active court order, or bilateral contract obligation with a material, collectible, non-waivable consequence</td>
+              <td>Highest</td>
+              <td>Passes the shared Level 5 test through external legal or financial authority</td>
+            </tr>
+            <tr>
+              <td><code>Level 5B</code></td>
+              <td>Architectural or physical restriction</td>
+              <td>Separately controlled cryptographic authorization, physically separated runtimes, customer-held HSM keys</td>
+              <td>Highest</td>
+              <td>Passes the shared Level 5 test through system or physical design for a strictly specified operation and data state</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <ul>
+        <li><strong>Shared Level 5 test and checks:</strong> Qualifies only when the actor has no ordinary path to cause the specified loss without independent authorization, a material and collectible enforceable consequence it cannot waive, or substantial system redesign. Nominal service credits and unilateral amendment rights fail Level 5A. Level 5B applies strictly to the operation blocked (such as decrypting archived ciphertext at rest, not plaintext in active processing) and fails if the operator can disable enforcement via a routine configuration change. When both 5A and 5B independently restrain the same route and deadline, display <code>Level 5A</code> and document both in Column 2.</li>
+        <li><strong>Contracts below Level 5:</strong> Rate by demonstrated friction: <code>Level 1</code> when nonperformance or routine amendment carries minimal friction; <code>Level 3</code> when breaching a non-amendable duty requires a deliberate decision leaving a discoverable record that creates practical compliance or operational friction; <code>Level 4</code> when a detectable pre-loss notice, objection, or transition gate allows timely restraint.</li>
+        <li><strong>Coverage rule:</strong> Friction protects only the noun an instrument covers. Protecting a parcel, building title, or headline training clause leaves unmentioned staffing, laboratory, funding, retention, or plaintext routes uncovered unless incorporated schedules or enforced system behavior cover them through the relevant deadline.</li>
+        <li><strong>Materiality threshold and reviewer disagreement:</strong> The decision owner sets <code>material_impairment_threshold</code> up front before route scoring begins. When two reviewers disagree on materiality or coverage, they keep the route visible (<code>unresolved_materiality</code> or <code>Unscored</code>) and record the specific assumption or missing evidence that would change the rating rather than averaging scores or dropping the row.</li>
+        <li><strong>Summary rule:</strong> Rank order lowest first: <code>Unprotected &lt; Level 1 &lt; Level 2 &lt; Level 3 &lt; Level 4 &lt; Level 5</code> (<code>Level 5A</code> and <code>Level 5B</code> rank equally and summarize as <code>Level 5</code>). When reported alongside the full route profile, the summary equals the weakest rating across material routes. If any material route is <code>Unprotected</code>, the summary is <code>Unprotected</code> (keeping <code>Unscored</code> routes visible). Withhold the summary when zero material routes are rated, when an <code>Unscored</code> material route could lower a <code>Level 1</code> to <code>Level 5</code> ceiling, or when a route with <code>unresolved_materiality</code> could lower it. Never report a summary without the full seven-column profile beneath it.</li>
+        <li><strong>Independent execution rule:</strong> Record execution in Column 6 as <code>Verified</code>, <code>Unverified</code>, or <code>Failed</code> (with steward, evidence, and readiness deadline, marking <code>unknown</code> where unestablished), or mark <code>Not applicable</code> with a reason only where no recurring operational or procedural obligation applies (never to mask an active <code>Level 3</code> or <code>Level 4</code> obligation).</li>
+      </ul>
+
+      <h3>3. Six Mandatory Re-score Triggers</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Trigger</th>
+              <th>Event Requiring Affected Routes to Be Re-scored</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Principal or sponsor departure</strong></td><td>The leader or sponsor backing a Level 1, 2, or 3 commitment leaves the role or loses authority.</td></tr>
+            <tr><td><strong>Entity or custody transfer</strong></td><td>A reorganization, corporate acquisition, subprocessor change, or transfer of the obligation to a new legal entity.</td></tr>
+            <tr><td><strong>Silent upstream drift</strong></td><td>A schema change, model update, or budget cut starves the staffing or telemetry behind a Level 4 gate.</td></tr>
+            <tr><td><strong>Closure of external scrutiny</strong></td><td>The legislative cycle, audit window, or press attention holding a Level 2 commitment in place moves on.</td></tr>
+            <tr><td><strong>Scheduled expiry</strong></td><td>A sunset clause, continuing-resolution cutoff, interim judicial stay expiration, contract renewal, or termination window arrives.</td></tr>
+            <tr><td><strong>Clock change</strong></td><td>Time to irreversible loss shortens, intervention time grows, or the actor narrows what it treats as binding.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="normative-tests" aria-labelledby="tests-heading">
+      <h2 id="tests-heading">12 Normative Acceptance Test Cases</h2>
+      <p>
+        Any conforming worksheet, review process, or software validator shall produce these 12 readings (encoded in <a href="https://github.com/anthonyveltri/durable-governance/blob/main/tests/normative-test-cases-v1.json">tests/normative-test-cases-v1.json</a>). Schema validation enforces populated non-placeholder fields while human reviewers verify substantive adequacy; <code>scripts/validate_conformance.py</code> verifies that the reported or withheld summary follows normatively from the supplied route ratings and materiality flags, while the 12 cases also illustrate substantive coverage, timing, and materiality judgments that code cannot derive from raw text alone:
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Case</th>
+              <th>Situation</th>
+              <th>Required Conforming Reading</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1</strong></td>
+              <td>A statute bars disposal of a research site. Evidence shows nothing covers withdrawal of staff. A visitor parking lot is excluded because its loss would not impair the research.</td>
+              <td>Disposal route <code>Level 5A</code>; staffing route <code>Unprotected</code>; parking lot recorded in <code>excluded_routes</code> with reason; summary <code>Unprotected</code> with full profile.</td>
+            </tr>
+            <tr>
+              <td><strong>2</strong></td>
+              <td>A program charter covers a function via an incorporated schedule. Amending the charter takes a board vote recorded in minutes.</td>
+              <td>Function is covered; rated <code>Level 3</code> by demonstrated reversal friction (deliberate recorded decision). Incorporation alone does not raise the level.</td>
+            </tr>
+            <tr>
+              <td><strong>3</strong></td>
+              <td>A protective bill sits in committee, and a second enacted statute takes effect after the assessment date, with no current protection in force.</td>
+              <td>Both carry <code>0</code> current weight in <code>pending_items</code>; route is <code>Unprotected</code> as of the assessment date; re-score upon statutory commencement.</td>
+            </tr>
+            <tr>
+              <td><strong>4</strong></td>
+              <td>A sampling obligation is binding under a funding restriction. Staffing for the June 1 collection date has not been confirmed.</td>
+              <td>Rating <code>Level 5A</code> (summary <code>Level 5</code>). Before June 1, execution <code>Unverified</code> (readiness deadline June 1). If missed after June 1, execution <code>Failed</code> while rating stays <code>Level 5A</code>.</td>
+            </tr>
+            <tr>
+              <td><strong>5a</strong></td>
+              <td>A binding court order arrives after the covered loss has already become irreversible.</td>
+              <td><code>Unprotected</code> for that deadline. Record the order and its prospective class separately as later relief, never as timely prevention.</td>
+            </tr>
+            <tr>
+              <td><strong>5b</strong></td>
+              <td>An order expressly leaves in place losses completed before a stated cutoff date while barring subsequent losses.</td>
+              <td>Completed pre-cutoff losses are outside the restraint&rsquo;s time boundary (<code>Unprotected</code> for that deadline); prospective post-cutoff actions on the route rate <code>Level 5A</code>.</td>
+            </tr>
+            <tr>
+              <td><strong>6</strong></td>
+              <td>A binding order covers two routes. Forty-eight hours is stipulated as the earliest effective intervention and no earlier deterrent applies to the 24-hour loss. Route A (data deletion) is irreversible in 72 hours; Route B (server wipe) is irreversible in 24 hours.</td>
+              <td>Route A <code>Level 5A</code>; Route B <code>Unprotected</code> for its 24-hour deadline (order noted as later relief); summary <code>Unprotected</code>.</td>
+            </tr>
+            <tr>
+              <td><strong>7</strong></td>
+              <td>A private contract term carries an exclusive nominal service credit and can be rewritten by the provider on routine notice.</td>
+              <td>Fails <code>Level 5A</code> and lacks public pre-loss reputational cost for <code>Level 2</code>; rated <code>Level 1</code>.</td>
+            </tr>
+            <tr>
+              <td><strong>8</strong></td>
+              <td>One material route is <code>Unprotected</code>; two other material routes are <code>Unscored</code>.</td>
+              <td>Summary <code>Unprotected</code> under the floor rule; both <code>Unscored</code> routes remain visible in the profile and do not withhold the summary.</td>
+            </tr>
+            <tr>
+              <td><strong>9</strong></td>
+              <td>A non-amendable bilateral clause bars a breach route, caps damages at three months of fees (immaterial in initial low-spend deployment), and requires an auditable internal override creating compliance friction. A second clause requires 90 days&rsquo; advance subprocessor notice and right to object/exit ahead of transfer.</td>
+              <td>Breach route <code>Level 3</code> (fee cap fails Level 5 materiality, while deliberate recorded breach creates practical administrative friction above Level 1); subprocessor route <code>Level 4</code>; summary <code>Level 3</code>.</td>
+            </tr>
+            <tr>
+              <td><strong>10</strong></td>
+              <td>Customer-held keys block decryption of archived ciphertext, while authorized plaintext processing is unaddressed in reviewed documents.</td>
+              <td>Archive ciphertext <code>Level 5B</code>; plaintext route <code>Unscored</code>; summary <code>Withheld</code>. (Routine provider bypass drops 5B; confirmed unguarded plaintext yields <code>Unprotected</code>; verified 5A on plaintext yields <code>Level 5</code> summary equivalence.)</td>
+            </tr>
+            <tr>
+              <td><strong>11</strong></td>
+              <td>An active court order restrains relocations through February 15 unless extended. A relocation is scheduled for March 1. Readings are taken on January 10, February 20 (lapsed), and March 5 (relocation completed).</td>
+              <td>January 10: pre-Feb-15 moves rate <code>Level 5A</code> (expiry Feb 15), while the scheduled March 1 relocation lacks coverage under the order&rsquo;s stated terms and rates <code>Unprotected</code> (prospect of extension recorded in <code>pending_items</code> at <code>0</code> weight). February 20: <code>Unprotected</code>. March 5: completed loss irreversible (<code>Unprotected</code>; any later order is later relief).</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="bartlett-case" aria-labelledby="bartlett-case-heading">
+      <h2 id="bartlett-case-heading">Worked Public-Record Case: Bartlett Experimental Forest (2026-11-26)</h2>
+      <p>
+        <em>Assessment date: <code>2026-11-26</code>. Period: <code>2026-11-26</code> to <code>2027-01-31</code> (capturing the December 11, 2026 scheduled expiration of <code>Pub. L. 119-103</code> continuing appropriations restrictions and Section 705 stay proceedings in <em>AFGE v. USDA</em>, No. 3:26-cv-09976-VC, N.D. Cal.). October 13, 2026 Section 705 stay order (<code>Dkt. No. 107</code>) reviewed in full text; subsequent district-court denial of USDA&rsquo;s request to lift or stay the order pending appeal confirmed through contemporaneous reporting (<em>Government Executive</em>, November 6, 2026); later docket filings not reviewed in full text sit outside this <code>2026-11-26</code> snapshot. Machine-readable file: <a href="/durable-governance/examples/bartlett-experimental-forest-v1.json">bartlett-experimental-forest-v1.json</a>.</em>
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>1. Route to loss</th>
+              <th>2. Protection in effect</th>
+              <th>3. Rating</th>
+              <th>4. Who can reverse it; who can enforce it</th>
+              <th>5. Time to irreversible loss vs. time to restrain</th>
+              <th>6. Execution</th>
+              <th>7. Expiry or next decision</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Formal closure of Bartlett as an experimental forest</td>
+              <td>Agency public statement that no experimental forests will be shut down; Bartlett listed on <a href="https://www.fs.usda.gov/about-agency/reorganization">reorganization table</a></td>
+              <td><span class="badge badge-mid">Level 2</span></td>
+              <td>Agency can revise its statement; active 2026 scrutiny includes <a href="https://indepthnh.org/2026/06/02/forest-experts-meet-with-goodlander-hoping-to-save-imperiled-bartlett-experimental-forest/">June onsite review with Rep. Maggie Goodlander and more than 50 forest experts and supporters</a> (<a href="https://goodlander.house.gov/media/press-releases/goodlander-pappas-introduce-bill-to-protect-forest-service-research-facilities-from-closure/">June 25 release</a>), Sen. Jeanne Shaheen <a href="https://www.shaheen.senate.gov/news/press/shaheen-raises-concerns-about-usda-rural-development-reorganization">pressing USDA Secretary Brooke Rollins on Bartlett staffing and facilities</a> (securing a commitment to review plans and provide an answer while leaving staffing and facility protection open) and <a href="https://www.shaheen.senate.gov/news/press/shaheen-receives-award-at-new-hampshire-hospital-association-annual-meeting-visits-bartlett-experimental-forest-to-hear-updates-from-usda">visiting Bartlett for USDA updates</a>, and ongoing <a href="https://www.nhpr.org/nh-news/2026-10-25/bartlett-experimental-forest-still-faces-uncertainty-nh-usda">NHPR</a> and <a href="https://newhampshirebulletin.com/2026/10/16/after-the-announcement-who-owns-the-promise/"><em>New Hampshire Bulletin</em></a> reporting</td>
+              <td>Documented 2026 oversight is already active; reviewer judgment is that this active external monitoring makes an unannounced formal site decommissioning unlikely to escape pre-loss reputational scrutiny</td>
+              <td><strong>Unverified.</strong> No internal implementing directive on the public record</td>
+              <td>No stated expiry; re-score on closure of external scrutiny</td>
+            </tr>
+            <tr>
+              <td>Disposal or conveyance of the property</td>
+              <td>Candidate: retention statement if read to bar conveyance; statutory conveyance bars unconfirmed in public-record pass</td>
+              <td><span class="badge badge-neutral">Unscored</span></td>
+              <td>Disposal authority and statutory bars not confirmed for this snapshot</td>
+              <td>No disposal notice on the public record</td>
+              <td><strong>Not applicable.</strong> No active conveyance control identified on public record</td>
+              <td>Next real-property or reorganization decision</td>
+            </tr>
+            <tr>
+              <td>Closure of laboratory and non-housing facilities</td>
+              <td>Candidate: Paragraph 2 of October 13, 2026 stay (<a href="https://www.fs.usda.gov/sites/default/files/107-order-granting-705-stay.pdf">Dkt. No. 107</a>) staying covered USDA component office closures (including the Forest Service, excluding offices empty of staff on the applicable notification date); table reads &ldquo;Bartlett (housing only)&rdquo;</td>
+              <td><span class="badge badge-neutral">Unscored</span></td>
+              <td>Agency manages facilities; district court enforces <code>Dkt. No. 107</code> (no automatic end date of its own, though lapse or change of <code>Pub. L. 119-103</code> riders after <code>2026-12-11</code> lets USDA move to lift or narrow); reach to Bartlett non-housing facilities unconfirmed (<a href="https://www.nhpr.org/nh-news/2026-10-25/bartlett-experimental-forest-still-faces-uncertainty-nh-usda">NHPR, Oct. 25, 2026</a>)</td>
+              <td>Unknown on the public record; depends on covered non-empty office status on notification date</td>
+              <td><strong>Unverified.</strong> Local steward unknown; readiness check <code>2026-12-11</code></td>
+              <td><code>2026-12-11</code> <code>Pub. L. 119-103</code> rider sunset; monitor court action separately</td>
+            </tr>
+            <tr>
+              <td>Out-of-area reassignment of supporting personnel or functions</td>
+              <td>Candidate: Paragraph 2 of October 13, 2026 stay (<code>Dkt. No. 107</code>) staying out-of-area relocations/reassignments (excluding moves inside the National Capital Region); site-specific billet coverage unresolved</td>
+              <td><span class="badge badge-neutral">Unscored</span></td>
+              <td>District court enforces stay (<a href="https://www.govexec.com/management/2026/11/usdas-request-lift-stay-employee-relocations-denied-federal-judge/417087/">denial of request to lift or stay pending appeal reported Nov. 6, 2026</a>); court can modify or lift</td>
+              <td>Paragraph 2 acts before covered prospective moves; Paragraph 7 leaves in place moves of employees who had already begun work at their new duty stations before September 14, 2026 (allowing relocation payments to continue)</td>
+              <td><strong>Unverified.</strong> Local billet list and duty-station dates relative to <code>2026-09-14</code> unknown</td>
+              <td><code>2026-12-11</code> <code>Pub. L. 119-103</code> sunset and ongoing district/appellate proceedings</td>
+            </tr>
+            <tr>
+              <td>Failure to replace departing onsite workers</td>
+              <td>None identified on public record (Paragraph 2 blocks covered office closures and out-of-area relocations/reassignments, not voluntary departures or hiring freezes)</td>
+              <td><span class="badge badge-neutral">Unscored</span></td>
+              <td>Agency controls hiring authorizations; internal staffing floors unknown</td>
+              <td>Each unreplaced departure erodes field capacity as it occurs</td>
+              <td><strong>Not applicable.</strong> No public staffing floor identified</td>
+              <td>Next staffing or budget decision</td>
+            </tr>
+            <tr>
+              <td>Loss of site-level operating funds</td>
+              <td>Continuing appropriations (<code>Pub. L. 119-103</code>) through <code>2026-12-11</code> fund agency generally; no public instrument examined directs funds to Bartlett</td>
+              <td><span class="badge badge-neutral">Unscored</span></td>
+              <td>Agency allocates within research accounts</td>
+              <td>Unknown on the public record</td>
+              <td><strong>Not applicable.</strong> No site-specific public allotment directive</td>
+              <td>Expiry <code>2026-12-11</code> (<code>Pub. L. 119-103</code>); December funding decision</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        <strong>Pending proposals (zero current weight):</strong> <a href="https://www.govinfo.gov/app/details/BILLS-119hr9464ih">H.R. 9464</a> (introduced House bill).
+        <strong>Summary:</strong> <code>Withheld</code> (five material routes <code>Unscored</code>). Further background appears in <a href="https://newhampshirebulletin.com/2026/10/16/after-the-announcement-who-owns-the-promise/">New Hampshire Bulletin (October 16, 2026)</a> and <a href="https://anthonyveltri.com/guide/doctrine-18-companion-the-five-levels-of-commitment-durability/#notes-and-references">Doctrine 18 Companion Notes and References</a>.
+      </p>
+    </section>
+
+    <section id="version-history" aria-labelledby="history-heading">
+      <h2 id="history-heading">Specification Revision History</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Version</th>
+              <th>Date</th>
+              <th>Summary of Changes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>1.0 Draft</code></td>
+              <td>2026-11-29</td>
+              <td>Public pre-deposit preview. Sequences Baseline Delivery Comparison ahead of durability scoring; incorporates Round 2 peer-review refinements over internal draft 1.02 (clarifying <code>Unscored</code> vs. <code>Unprotected</code> vs. <code>Level 1</code>; scoring default 30-day API logging without an executed ZDR schedule and unilateral 15-day URL amendments shorter than the 60-day migration window as <code>Unprotected</code> under the Floor Rule; recording reviewer disagreement visibly via <code>unresolved_materiality</code> or <code>Unscored</code>; tightening Normative Tests 6, 9, and 11; pairing with Draft 2020-12 JSON Schema, non-placeholder verification checks, and normative Python summary consistency checks).</td>
+            </tr>
+            <tr>
+              <td><code>1.02</code></td>
+              <td>2026-11-26</td>
+              <td>Internal review draft. Defined operative coverage; required observable pre-loss public consequence for Level 2; rated contracts below Level 5 by demonstrated friction with Level 1 default; added Level 5 checks; separated pre-loss deterrence from later relief; added Step 1 assessment period, exclusions, and sunsets; added Normative Tests 10 and 11.</td>
+            </tr>
+            <tr>
+              <td><code>1.01</code></td>
+              <td>2026-11-26</td>
+              <td>Internal review draft. Defined <code>Constraint clock</code> and <code>Established</code>; extended <code>Unprotected</code> to restraints unable to act before the deadline; stated summary rank order and floor rule; converted worked cases to the seven-column profile; added Tests 8 and 9.</td>
+            </tr>
+            <tr>
+              <td><code>1.0</code></td>
+              <td>2026-11-26</td>
+              <td>Initial internal specification derived from the November 2026 revision of the <a href="https://anthonyveltri.com/guide/doctrine-18-companion-the-five-levels-of-commitment-durability/">Doctrine 18 Companion</a>. Not deposited.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="cite-box" id="cite" aria-labelledby="cite-heading">
+      <h2 id="cite-heading">Cite This Instrument and Portable Adaptation Credit</h2>
+      <p>
+        <strong>Recommended citation while Zenodo v1.0 deposit is pending:</strong><br>
+        Veltri, A. (2026). <em>Commitment Durability Assessment: Specification (1.0 Draft)</em>. Durable Governance Repository (Release 0.1.0, <a href="https://github.com/anthonyveltri/durable-governance/tree/v0.1.0">tag <code>v0.1.0</code></a>; GitHub Release <code>v0.1.0</code> also records the full 40-character commit SHA permalink). <a href="https://anthonyveltri.github.io/durable-governance/commitment-durability/">https://anthonyveltri.github.io/durable-governance/commitment-durability/</a>. Derived from <a href="https://anthonyveltri.com/guide/doctrine-18-companion-the-five-levels-of-commitment-durability/">Doctrine 18 Companion: The Five Levels of Commitment Durability</a>. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. I intend to keep this <code>1.0 Draft</code> schema available at its published URL (<a href="/durable-governance/schemas/commitment-durability-v1.schema.json">commitment-durability-v1.schema.json</a>).
+      </p>
+      <p>
+        <strong>Copy-paste credit when adapting this specification or worksheet:</strong>
+      </p>
+      <pre><code>Adapted from Commitment Durability Assessment: Specification (1.0 Draft) by Anthony Veltri (https://orcid.org/0009-0009-8697-6103), https://anthonyveltri.github.io/durable-governance/commitment-durability/, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes include: [describe modifications].</code></pre>
+    </section>
+
+    <section class="pilot-box" id="pilot" aria-labelledby="pilot-heading">
+      <h2 id="pilot-heading">Discuss a Pilot or Implementation</h2>
+      <p>
+        I can lead a scoped pilot with your team. We will choose one pending decision, agree what evidence would change it, and run the review together. You leave with a completed decision record naming the owner for each open exposure, the specific evidence to obtain, the readiness deadline, and the explicit condition for proceeding or holding.
+      </p>
+      <ul>
+        <li><strong>Warm introductions (preferred):</strong> <a href="https://anthonyveltri.com/introductions/">anthonyveltri.com/introductions/</a></li>
+        <li><strong>Direct inquiries:</strong> <a href="https://anthonyveltri.com/contact/">anthonyveltri.com/contact/</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        Developed by <strong>Anthony Veltri</strong> (<a href="https://orcid.org/0009-0009-8697-6103">ORCID 0009-0009-8697-6103</a>).
+        Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> (specifications, schemas, worksheets, worked cases, and companion fixtures) and MIT (validation scripts).
+      </div>
+      <div class="footer-links">
+        <a href="/durable-governance/">Overview</a>
+        <a href="https://anthonyveltri.com/commitment-durability-diagnostic/">Commitment Durability Diagnostic</a>
+        <a href="https://anthonyveltri.com/guide/doctrine-18-companion-the-five-levels-of-commitment-durability/">Doctrine 18 Companion</a>
+        <a href="/durable-governance/llms.txt">llms.txt</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

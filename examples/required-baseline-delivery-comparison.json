@@ -1,0 +1,93 @@
+{
+  "fixture_id": "companion-baseline-delivery-comparison-school-pt-v1",
+  "fixture_role": "companion_fixture",
+  "fixture_version": "1.0.0",
+  "title": "Required Baseline vs. Delivered Support Comparison (Synthetic School PT Consultation)",
+  "author": {
+    "name": "Anthony Veltri",
+    "person_id": "https://anthonyveltri.com#person",
+    "orcid": "https://orcid.org/0009-0009-8697-6103"
+  },
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution_and_non_endorsement": "Clinical workflow details in this synthetic consultation were informed by discussion with a practicing Doctor of Physical Therapy (DPT). The scenario, plan, and roles are illustrative and do not represent the policies, records, or endorsement of any clinic, school system, or employer.",
+  "required_baseline": {
+    "statement": "Fictional student support plan requires one 30-minute consultative physical therapy visit at the start of the term to instruct classroom staff on safe positioning and activity-transition setup, plus a written consultation note filed in the student record.",
+    "statement_basis": "illustrative_assumption"
+  },
+  "baseline_evidence": {
+    "statement": "Signed consultative session note dated at the start of term recording that the physical therapist reviewed positioning and transition steps with available classroom personnel.",
+    "statement_basis": "illustrative_assumption"
+  },
+  "intended_outcome": {
+    "statement": "The student participates safely and consistently in daily classroom activities and transitions, including on days when a paraprofessional rotates or a substitute teacher covers the room.",
+    "statement_basis": "illustrative_assumption"
+  },
+  "choices_left_open": [
+    {
+      "choice_id": "open-choice-1-demonstration",
+      "statement": "Whether classroom staff only hear an explanation during a planning period or actively demonstrate the positioning and transition routine during the actual classroom activity.",
+      "statement_basis": "professional_judgment"
+    },
+    {
+      "choice_id": "open-choice-2-substitute-coverage",
+      "statement": "Whether the written routine is tested against substitute-teacher or rotating-aide handoffs rather than stored only in the main teacher's folder.",
+      "statement_basis": "professional_judgment"
+    },
+    {
+      "choice_id": "open-choice-3-follow-up-check",
+      "statement": "Whether the team schedules a specific follow-up date to check how the routine works in daily classroom flow after the initial consultation closes.",
+      "statement_basis": "professional_judgment"
+    }
+  ],
+  "delivery_variants": [
+    {
+      "variant_id": "variant-a-teach-and-document",
+      "label": "Variant A: Verbal Instruction and Session Note",
+      "satisfies_required_baseline": true,
+      "summary": {
+        "statement": "Stipulated to satisfy the fictional plan: the physical therapist teaches the classroom routine during the consultative visit and documents the session in the student file.",
+        "statement_basis": "illustrative_assumption"
+      },
+      "delivery_check": {
+        "statement": "Inspect the filed PT consultation note confirming date, attendees, and summary of the positioning and transition instructions provided.",
+        "statement_basis": "observation"
+      },
+      "what_evidence_tells_relying_party": {
+        "statement": "Confirms for the family and school team that the consultative visit occurred on schedule and that instructions were communicated and recorded.",
+        "statement_basis": "professional_judgment"
+      },
+      "evidence_limit": {
+        "statement": "Does not show whether classroom staff could perform the setup in real classroom timing, how transitions work when a substitute takes over, or what the child actually experiences day to day after the therapist leaves.",
+        "statement_basis": "professional_judgment"
+      }
+    },
+    {
+      "variant_id": "variant-b-classroom-readback-and-substitute-check",
+      "label": "Variant B: Live Classroom Demonstration and Stand-In Handoff Check",
+      "satisfies_required_baseline": true,
+      "summary": {
+        "statement": "Stipulated to satisfy the same fictional plan: the physical therapist teaches and documents the session, a classroom staff member demonstrates the routine during the actual classroom activity, and a second staff member or stand-in aide who did not observe the initial instruction uses the one-page substitute handoff card to set up the transition.",
+        "statement_basis": "illustrative_assumption"
+      },
+      "delivery_check": {
+        "statement": "Inspect the PT consultation note recording (1) live demonstration of the positioning and transition steps by a named classroom staff member during the actual classroom activity and (2) location of the one-page substitute handoff card plus verification that a second staff member or stand-in aide who did not observe the initial instruction located the card and used it to set up the transition accurately.",
+        "statement_basis": "observation"
+      },
+      "what_evidence_tells_relying_party": {
+        "statement": "Tells the family that at least one classroom adult carried out the routine accurately under real room layout and timing constraints, and that a stand-in staff member who was not in the teaching session could find and follow the written handoff card.",
+        "statement_basis": "professional_judgment"
+      },
+      "evidence_limit": {
+        "statement": "A single demonstrated session and stand-in handoff check still leave the child's ongoing day-to-day comfort, fatigue across full weeks, and consistency across unscheduled staffing shifts unknown unless the team sets a follow-up check.",
+        "statement_basis": "professional_judgment"
+      }
+    }
+  ],
+  "decision_owner": null,
+  "revisit_when": null,
+  "next_question_or_action": {
+    "statement": "Who will demonstrate the routine during the school day, what will we look for, and when can we review how it's working?",
+    "statement_basis": "professional_judgment"
+  }
+}

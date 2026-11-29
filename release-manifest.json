@@ -1,0 +1,121 @@
+{
+  "manifest_format": "1.0.0",
+  "repository_name": "durable-governance",
+  "repository_version": "0.1.0",
+  "release_date": "2026-11-29",
+  "repository_description": "Tools for testing what a commitment delivers in practice and whether it will hold through change. Worksheets, worked cases, and JSON Schemas. Developed by Anthony Veltri.",
+  "repository_url": "https://github.com/anthonyveltri/durable-governance",
+  "pages_root_url": "https://anthonyveltri.github.io/durable-governance/",
+  "schema_base_uri": "https://anthonyveltri.github.io/durable-governance/schemas/",
+  "author": {
+    "name": "Anthony Veltri",
+    "person_id": "https://anthonyveltri.com#person",
+    "orcid": "https://orcid.org/0009-0009-8697-6103",
+    "website": "https://anthonyveltri.com/",
+    "github": "https://github.com/anthonyveltri"
+  },
+  "licenses": {
+    "specifications_schemas_templates_examples_docs": {
+      "spdx": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "file": "LICENSE-CC-BY-4.0.txt"
+    },
+    "validation_scripts": {
+      "spdx": "MIT",
+      "file": "LICENSE-MIT.txt"
+    }
+  },
+  "citation_guidance": {
+    "repository_bundle_template": "Veltri, A. (2026). durable-governance: Decision Gates for Commitment Delivery, Durability, and Operational Continuity (Release 0.1.0, tag v0.1.0). https://github.com/anthonyveltri/durable-governance/tree/v0.1.0",
+    "tag_permalink": "https://github.com/anthonyveltri/durable-governance/tree/v0.1.0",
+    "instrument_preference": "Cite individual instrument editions and DOIs when referencing a specific assessment method; use the v0.1.0 tag permalink (https://github.com/anthonyveltri/durable-governance/tree/v0.1.0) to reproduce exact Release 0.1.0 contents (GitHub Release v0.1.0 also records the full 40-character commit SHA permalink)."
+  },
+  "instruments": [
+    {
+      "id": "continuity-review-checklist",
+      "title": "Continuity Review Checklist",
+      "instrument_edition": "Version 4",
+      "machine_edition_alias": "4.0",
+      "edition_note": "Issued PDF is Version 4 (Continuity_Review_Checklist_v4.pdf); Zenodo record 24571958 metadata version is 4.0.",
+      "schema_version": "4.0.0",
+      "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/continuity-review-v4.schema.json",
+      "schema_file": "schemas/continuity-review-v4.schema.json",
+      "canonical_url": "https://anthonyveltri.com/continuity-review-checklist/",
+      "pages_url": "https://anthonyveltri.github.io/durable-governance/continuity-review/",
+      "doi_status": "verified_zenodo_record_24571958",
+      "zenodo_deposited_file": "Continuity_Review_Checklist_v4.pdf",
+      "version_doi": "10.5281/zenodo.24571958",
+      "version_doi_url": "https://doi.org/10.5281/zenodo.24571958",
+      "concept_doi": "10.5281/zenodo.24571957",
+      "concept_doi_url": "https://doi.org/10.5281/zenodo.24571957",
+      "templates": [
+        "templates/continuity-review-v4.md",
+        "templates/continuity-review-v4.csv"
+      ],
+      "examples": [
+        "examples/continuity-review-field-station-v4.json"
+      ],
+      "conformance_tests": "tests/continuity-review-test-cases-v4.json"
+    },
+    {
+      "id": "commitment-durability-assessment",
+      "title": "Commitment Durability Assessment: Specification",
+      "instrument_edition": "1.0 Draft",
+      "internal_source_revision": "1.02",
+      "edition_note": "Public preview draft prior to Zenodo v1.0 deposit; incorporates Round 2 peer-review refinements over internal draft 1.02.",
+      "schema_version": "1.0.0-draft.1",
+      "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/commitment-durability-v1.schema.json",
+      "schema_uri_stability_policy": "I intend to keep this 1.0 Draft schema available at its published URL (https://anthonyveltri.github.io/durable-governance/schemas/commitment-durability-v1.schema.json). If the post-Zenodo final edition changes instrument_edition, it will either widen the allowed enum backward-compatibly or publish at a new edition-specific schema URI.",
+      "schema_file": "schemas/commitment-durability-v1.schema.json",
+      "canonical_diagnostic_url": "https://anthonyveltri.com/commitment-durability-diagnostic/",
+      "living_source_url": "https://anthonyveltri.com/guide/doctrine-18-companion-the-five-levels-of-commitment-durability/",
+      "pages_url": "https://anthonyveltri.github.io/durable-governance/commitment-durability/",
+      "doi_status": "pending_zenodo_deposit",
+      "version_doi": null,
+      "concept_doi": null,
+      "templates": [
+        "templates/commitment-durability-v1.md",
+        "templates/commitment-durability-v1.csv"
+      ],
+      "examples": [
+        "examples/bartlett-experimental-forest-v1.json",
+        "examples/enterprise-ai-service-agreement-v1.json"
+      ],
+      "conformance_tests": "tests/normative-test-cases-v1.json"
+    },
+    {
+      "id": "practitioner-claim-record",
+      "title": "Practitioner Claim Record",
+      "instrument_edition": "1.0",
+      "schema_version": "1.0.0",
+      "schema_id": "https://anthonyveltri.github.io/durable-governance/schemas/practitioner-claim-v1.schema.json",
+      "schema_file": "schemas/practitioner-claim-v1.schema.json",
+      "canonical_url": "https://anthonyveltri.com/concepts/what-is-a-practitioner-archive/",
+      "pages_url": "https://anthonyveltri.github.io/durable-governance/blueprint/#practitioner-claim-record",
+      "doi_status": "not_deposited_reference_schema",
+      "version_doi": null,
+      "concept_doi": null,
+      "templates": [],
+      "examples": [
+        "examples/practitioner-claim-readback-gate-v1.json",
+        "examples/practitioner-claim-assurance-qualifiers-v1.json"
+      ],
+      "conformance_tests": "tests/practitioner-claim-test-cases-v1.json"
+    }
+  ],
+  "companion_fixtures": [
+    {
+      "id": "required-baseline-delivery-comparison",
+      "title": "Required Baseline vs. Delivered Support Comparison (Companion Fixture)",
+      "fixture_role": "companion_fixture",
+      "fixture_version": "1.0.0",
+      "role_note": "Validated companion fixture comparing delivery variants that satisfy the same written requirement ahead of durability scoring; intentionally kept distinct from the three formal JSON Schemas in schemas/.",
+      "example_file": "examples/required-baseline-delivery-comparison.json",
+      "pages_urls": [
+        "https://anthonyveltri.github.io/durable-governance/commitment-durability/#compare-delivery",
+        "https://anthonyveltri.github.io/durable-governance/blueprint/#baseline-delivery-configuration"
+      ],
+      "conformance_tests": "tests/normative-test-cases-v1.json"
+    }
+  ]
+}

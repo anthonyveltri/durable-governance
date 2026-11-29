@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Continuity Review Checklist (Version 4)</title>
+  <meta name="description" content="Tools for testing what a commitment delivers in practice and whether it will hold through change. Worksheets, worked cases, and JSON Schemas. Developed by Anthony Veltri.">
+  <meta name="author" content="Anthony Veltri">
+  <link rel="canonical" href="https://anthonyveltri.github.io/durable-governance/continuity-review/">
+  <link rel="me" href="https://anthonyveltri.com/">
+  <link rel="me" href="https://orcid.org/0009-0009-8697-6103">
+  <link rel="me" href="https://github.com/anthonyveltri">
+  <link rel="stylesheet" href="/durable-governance/assets/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "Continuity Review Checklist (Version 4)",
+    "version": "Version 4",
+    "url": "https://anthonyveltri.github.io/durable-governance/continuity-review/",
+    "sameAs": [
+      "https://doi.org/10.5281/zenodo.24571958",
+      "https://anthonyveltri.com/continuity-review-checklist/"
+    ],
+    "author": {
+      "@type": "Person",
+      "@id": "https://anthonyveltri.com#person",
+      "name": "Anthony Veltri",
+      "url": "https://anthonyveltri.com/",
+      "sameAs": [
+        "https://orcid.org/0009-0009-8697-6103",
+        "https://github.com/anthonyveltri",
+        "https://scholar.google.com/citations?user=OX9BCIEAAAAJ&hl=en",
+        "https://www.linkedin.com/in/anthonyveltri/",
+        "https://eos.org/author/anthony-veltri",
+        "https://newhampshirebulletin.com/author/anthony-veltri/"
+      ]
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-block">
+        <a class="brand-title" href="/durable-governance/">Durable Governance</a>
+        <span class="brand-sub">Decision gates, worksheets, and JSON Schemas by Anthony Veltri</span>
+      </div>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="/durable-governance/">Overview</a>
+        <a href="/durable-governance/continuity-review/" aria-current="page">Continuity Review</a>
+        <a href="/durable-governance/commitment-durability/">Commitment Durability</a>
+        <a href="/durable-governance/iso-42001-alignment/">ISO/IEC 42001 Evidence</a>
+        <a href="/durable-governance/blueprint/">Blueprint</a>
+        <a href="https://github.com/anthonyveltri/durable-governance">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero-block" aria-labelledby="page-title">
+      <h1 id="page-title">Continuity Review Checklist (Version 4)</h1>
+      <p class="byline-bar">
+        <strong>Developed by Anthony Veltri</strong>
+        (<a href="https://anthonyveltri.com/">anthonyveltri.com</a> &middot;
+        <a href="https://orcid.org/0009-0009-8697-6103">ORCID 0009-0009-8697-6103</a> &middot;
+        Version DOI: <a href="https://doi.org/10.5281/zenodo.24571958">10.5281/zenodo.24571958</a>)
+      </p>
+
+      <div class="contributions-box">
+        <p class="contributions-label">Core Methodological Contributions</p>
+        <ol class="contributions-list">
+          <li>Assessing institutional and vendor commitments route by route rather than as a single headline promise.</li>
+          <li>Testing whether an enforcement mechanism can intervene before a loss becomes irreversible.</li>
+          <li>Requiring a successor to demonstrate correct interpretation of selected records (operational readback) rather than merely attending a handoff meeting or signing an inventory sheet.</li>
+        </ol>
+      </div>
+
+      <p>
+        A first-pass operational gate for scientific infrastructure, enterprise data platforms, and mission systems facing a reorganization, laboratory closure, custody transfer, staffing change, or vendor offboarding. Run it before the decision is finalized, while any loss is still recoverable.
+      </p>
+
+      <div class="meta-row">
+        <a class="btn-link" href="/durable-governance/templates/continuity-review-v4.md">Download Markdown Worksheet</a>
+        <a class="btn-link btn-secondary" href="/durable-governance/templates/continuity-review-v4.csv">Download CSV Template</a>
+        <a class="btn-link btn-secondary" href="/durable-governance/schemas/continuity-review-v4.schema.json">Draft 2020-12 JSON Schema</a>
+        <a class="btn-link btn-secondary" href="/durable-governance/examples/continuity-review-field-station-v4.json">Worked Case JSON</a>
+        <a class="btn-link btn-secondary" href="https://anthonyveltri.com/continuity-review-checklist/">Canonical Tool Page &amp; PDF</a>
+      </div>
+    </section>
+
+    <section id="purpose" aria-labelledby="purpose-heading">
+      <h2 id="purpose-heading">Why This Gate Exists: Surviving a Threat Is Not Protection</h2>
+      <p>
+        When long-term infrastructure survives a proposed cut or closure, the reprieve acts on the immediate threat rather than on the conditions that produced it. Accountability, backup staffing, operating funds, and the tacit knowledge needed to interpret historical records can remain exposed.
+      </p>
+      <p>
+        Physical samples, databases, and service repositories are straightforward to move; the context required to interpret method changes, calibration shifts, and compromised batches is only partly written down. An organization can preserve every file or sample box while losing the ability to use the record safely. This checklist surfaces those gaps ahead of the last recoverable decision point.
+      </p>
+      <div class="callout-note">
+        <strong>Edition mapping note:</strong> The issued print/PDF worksheet is titled <strong>Version 4</strong>. In <a href="/durable-governance/schemas/continuity-review-v4.schema.json">continuity-review-v4.schema.json</a> and <a href="/durable-governance/release-manifest.json">release-manifest.json</a>, the machine token <code>4.0</code> is documented as an exact alias of Version 4.
+      </div>
+    </section>
+
+    <section id="how-to-run" aria-labelledby="how-to-run-heading">
+      <h2 id="how-to-run-heading">Running a First Review in 30 Minutes</h2>
+      <p>
+        Like an aviation cockpit checklist, the worksheet is meant to be completed by two people sitting together: one who understands how the capability operates day to day, and one who knows where decision authority sits.
+      </p>
+      <ol>
+        <li><strong>Pick one capability facing one proposed change</strong> and record the four header fields (capability under review, pending action, reviewers, and proposed action date).</li>
+        <li><strong>Complete Sections 1 to 3</strong> and mark every unresolved exposure layer and every dependency lacking a tested fallback.</li>
+        <li><strong>For each unresolved gap, name one action and one owner</strong> and check whether completion is realistic ahead of the readiness deadline.</li>
+        <li><strong>Complete Sections 4 and 5</strong> (distinguishing planned preservation from verified operational readback) and <strong>record the Section 6 gate state</strong>, even when the honest record is that the review remains pending and escalated up the chain.</li>
+        <li><strong>Set the revisit date or triggering event</strong> before closing the record.</li>
+      </ol>
+    </section>
+
+    <section id="six-sections" aria-labelledby="sections-heading">
+      <h2 id="sections-heading">Structure of Version 4 and Schema Rules</h2>
+      <p>
+        The JSON Schema (<a href="/durable-governance/schemas/continuity-review-v4.schema.json">continuity-review-v4.schema.json</a>) mirrors the four header fields and all six sections of the issued worksheet:
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Section</th>
+              <th>Prompts and Fixed Rows</th>
+              <th>Machine-Enforced Validation Contract</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. What must continue</strong><br><small>Name the capability, not the building</small></td>
+              <td>
+                1. The scientific or operational capability, in one sentence.<br>
+                2. Who relies on it, and what depends on it.<br>
+                3. Consulted / not yet consulted (users, partners, outside data users).
+              </td>
+              <td>All three prompts require non-empty, non-whitespace strings.</td>
+            </tr>
+            <tr>
+              <td><strong>2. Where exposure sits</strong><br><small>Five stewardship layers (<a href="https://anthonyveltri.com/guide/doctrine-25-the-five-stewardship-layers-a-diagnostic-taxonomy/">Doctrine 25</a>)</small></td>
+              <td>
+                <code>translation</code>, <code>external_protection</code>, <code>internal_governance</code>, <code>custody</code>, and <code>operations</code>.
+              </td>
+              <td>Each layer takes <code>verified</code>, <code>unresolved</code>, or <code>not_applicable</code>. Marking any layer <code>verified</code> without a non-empty, non-placeholder <code>evidence_reference</code> fails validation.</td>
+            </tr>
+            <tr>
+              <td><strong>3. Dependencies</strong><br><small>Four columns per row</small></td>
+              <td>
+                <code>people</code>, <code>facilities_and_equipment</code>, <code>agreements_and_permits</code>, <code>funding</code>, and <code>interpretive_context</code>.
+              </td>
+              <td>Every row requires <code>current_holder</code>, <code>action_weakens_it</code>, and <code>fallback_if_lost</code>.</td>
+            </tr>
+            <tr>
+              <td><strong>4. Record and context</strong><br><small>Preservation and operational readback</small></td>
+              <td>
+                1. Data and samples stored where they survive the action, with storage conditions maintained.<br>
+                2. Method changes, calibration history, compromised batches, and site history documented.<br>
+                3. A successor has demonstrated correct interpretation of selected records, not only met the holder.
+              </td>
+              <td>Uses separate boolean <code>planned</code> and <code>verified</code> checkboxes (distinct from Section 2 status tokens). Setting <code>verified: true</code> requires a non-empty, non-placeholder <code>evidence_reference</code>. When an item genuinely does not apply (such as physical samples in a pure software rulebook transfer), setting <code>not_applicable: true</code> requires a non-placeholder <code>inapplicable_reason</code>, enforces <code>planned: false</code> and <code>verified: false</code>, and forbids <code>evidence_reference</code>.</td>
+            </tr>
+            <tr>
+              <td><strong>5. Last recoverable decision point</strong></td>
+              <td>
+                <code>readiness_deadline</code>, <code>irreversible_exposure</code>, and <code>accountable_role_through_transfer</code> with <code>acknowledged_on</code> date (or <code>unacknowledged</code>).<br>
+                <em>Companion schema field:</em> <code>latest_mitigation_authorization_date</code> (accounts for mitigation lead time ahead of the readiness deadline).
+              </td>
+              <td>Active ISO 8601 <code>date</code> format validation and cross-field date ordering (<code>latest_mitigation_authorization_date &lt;= readiness_deadline_date &lt;= action_date</code>); explicit companion label on <code>latest_mitigation_authorization_date</code>.</td>
+            </tr>
+            <tr>
+              <td><strong>6. Decision gate</strong><br><small>Recorded exit vs. pending/escalated hold</small></td>
+              <td>
+                Recorded exits: <code>demonstrate</code>, <code>mitigate</code>, or <code>accept_defined_loss</code>.<br>
+                Open state: <code>decision_status: pending</code> (with <code>escalation_triggered</code> boolean).<br>
+                Footer fields: specification/acceptance reference, approving role and date, escalation route if unresolved, and revisit trigger.
+              </td>
+              <td>
+                <code>readiness_finding_withheld</code> is <code>true</code> while the gate decision remains pending or escalated without an authorized exit, and <code>false</code> once an authorized role records a gate decision (<code>demonstrate</code>, <code>mitigate</code>, or <code>accept_defined_loss</code>). A recorded <code>mitigate</code> decision issues a formal conditional-hold finding (<code>readiness_finding_withheld: false</code>) while still holding the transfer (<code>transfer_hold_until_verified: true</code>, <code>transfer_clearance_claimed: false</code>).<br>
+                <code>demonstrate</code> (or <code>transfer_clearance_claimed: true</code>) requires zero <code>unresolved</code> layers in Section 2, every Section 4 item either <code>verified: true</code> or <code>not_applicable: true</code> (with a non-placeholder <code>inapplicable_reason</code>), and at least one Section 4 item <code>verified: true</code>.<br>
+                <code>mitigate</code> requires action, owner, target verification date (<code>&lt;= readiness_deadline_date</code>), <code>transfer_hold_until_verified: true</code>, and <code>transfer_clearance_claimed: false</code>.<br>
+                <code>accept_defined_loss</code> requires plain-language loss statement, <code>obligations_checked: true</code>, and approving authority.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="worked-case" aria-labelledby="worked-case-heading">
+      <h2 id="worked-case-heading">Worked Case: Field Station 40-Year Sample Archive Transfer</h2>
+      <p>
+        <em>Evidence basis: Hypothetical worked case from Version 4 guidance (<a href="/durable-governance/examples/continuity-review-field-station-v4.json">continuity-review-field-station-v4.json</a>).</em>
+      </p>
+      <div class="evidence-card">
+        <div class="evidence-header">
+          <h3>Proposed Action: Close Field Station Laboratory and Move Sample Archive</h3>
+          <span class="date-stamp">Gate Outcome: Mitigate (Transfer Hold Active)</span>
+        </div>
+        <p>
+          <strong>What the 30-minute review found:</strong> A regional repository agreed to shelve 40 years of watershed soil and water crates, but the closure memorandum budgeted physical shipping only. No role had accepted custody of the paper sample ledger notebooks, freezer-excursion logs, or acid-wash method-change annotations, and the senior technician holding tacit batch-anomaly knowledge retires in month 8 (<code>2027-07-31</code>). Written notice to external university research groups had not yet been sent under the 90-day cooperative agreement clause (which applies before restricting archive access), and no owner had confirmed whether transit and intake suspension trigger that notice requirement ahead of a latest 2027-06-03 deadline.
+        </p>
+        <p>
+          <strong>Recorded Gate Decision (<code>mitigate</code>):</strong> Preparation proceeds, while physical shipment holds (<code>transfer_hold_until_verified: true</code>, <code>transfer_clearance_claimed: false</code>) until four conditions are verified complete by <code>2027-07-15</code> (with companion <code>latest_mitigation_authorization_date</code> set to <code>2027-02-01</code> to preserve lead time):
+        </p>
+        <ol>
+          <li>Station administration and counsel confirm Section 6.2 notice applicability for transit and intake suspension and issue written partner notice to external university research groups no later than <code>2027-06-03</code> (at least 90 days before the <code>2027-09-01</code> move).</li>
+          <li>The inter-unit custody memorandum is amended to cover sample logs, storage temperature history, curation labor, and external researcher loan access.</li>
+          <li>The receiving repository reconciles 100 percent of physical box inventories against the master sample log.</li>
+          <li>The designated incoming curation specialist completes blinded operational readback on three historical sample series (reconstructing provenance, method shifts, and compromised storm-event batch exclusions unassisted) verified by the retiring technician before departure.</li>
+        </ol>
+        <p>
+          The review did not block the laboratory closure; it changed what had to be true before the archive transfer counted as done.
+        </p>
+      </div>
+    </section>
+
+    <section id="sources" aria-labelledby="sources-heading">
+      <h2 id="sources-heading">Methodological Lineage and Sources</h2>
+      <ul>
+        <li>
+          <strong>Conference presentation:</strong> Veltri, A. (2026). <em>When Rescue Is Not Protection: A Continuity Framework for Long-Term Scientific Infrastructure.</em> AGU26 Annual Meeting, Abstract 2070345, Session SY41D (<a href="https://anthonyveltri.com/continuity-review-checklist/">canonical tool page</a>).
+        </li>
+        <li>
+          <strong>Peer-reviewed AGU and AMS journal publications:</strong> Veltri, A. (2026). Federation cannot replace stewardship: Governing the calibration chain in continental-scale observation networks. <em>Bulletin of the American Meteorological Society</em> (<a href="https://doi.org/10.1175/BAMS-D-26-0091.1">doi:10.1175/BAMS-D-26-0091.1</a>); and Veltri, A. (2026). Governance of long-term scientific infrastructure: Public value does not protect itself. <em>Perspectives of Earth and Space Scientists</em> (<a href="https://doi.org/10.1029/2026CN000346">doi:10.1029/2026CN000346</a>).
+        </li>
+        <li>
+          <strong><em>Eos</em> Opinion article (editorially reviewed):</strong> Veltri, A. (2026). The governance gap threatening long-term ecological archives. <em>Eos</em> (<a href="https://doi.org/10.1029/2026EO260172">doi:10.1029/2026EO260172</a>).
+        </li>
+        <li>
+          <strong>Operational readback foundations:</strong> Federal Aviation Administration, <a href="https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html"><em>Aeronautical Information Manual</em> 4-4-7</a> (readback as mutual verification); and Agency for Healthcare Research and Quality (AHRQ) Patient Safety Network, <a href="https://psnet.ahrq.gov/primer/handoffs"><em>Handoffs</em></a> primer.
+        </li>
+        <li>
+          <strong>Archive taxonomy:</strong> <a href="https://anthonyveltri.com/guide/doctrine-25-the-five-stewardship-layers-a-diagnostic-taxonomy/">Doctrine 25: The Five Stewardship Layers</a> and <a href="https://anthonyveltri.com/guide/doctrine-24-stewardship-places-the-burden-on-the-steward-not-the-parties/">Doctrine 24: Stewardship Places the Burden on the Steward, Not the Parties</a>.
+        </li>
+      </ul>
+    </section>
+
+    <section class="cite-box" id="cite" aria-labelledby="cite-heading">
+      <h2 id="cite-heading">Cite This Instrument and Portable Adaptation Credit</h2>
+      <p>
+        <strong>Recommended citation (Version 4):</strong><br>
+        Veltri, A. (2026). <em>Continuity Review Checklist (Version 4)</em>. Zenodo. <a href="https://doi.org/10.5281/zenodo.24571958">https://doi.org/10.5281/zenodo.24571958</a> (Concept DOI for latest version: <a href="https://doi.org/10.5281/zenodo.24571957">https://doi.org/10.5281/zenodo.24571957</a>). Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+      </p>
+      <p>
+        <strong>Copy-paste credit when adapting this checklist for internal governance or client work:</strong>
+      </p>
+      <pre><code>Adapted from Continuity Review Checklist (Version 4) by Anthony Veltri (https://orcid.org/0009-0009-8697-6103), https://doi.org/10.5281/zenodo.24571958, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes include: [describe modifications].</code></pre>
+    </section>
+
+    <section class="pilot-box" id="pilot" aria-labelledby="pilot-heading">
+      <h2 id="pilot-heading">Discuss a Pilot or Implementation</h2>
+      <p>
+        I can lead a scoped pilot with your team. We will choose one pending decision, agree what evidence would change it, and run the review together. You leave with a completed decision record naming the owner for each open exposure, the specific evidence to obtain, the readiness deadline, and the explicit condition for proceeding or holding.
+      </p>
+      <ul>
+        <li><strong>Warm introductions (preferred):</strong> <a href="https://anthonyveltri.com/introductions/">anthonyveltri.com/introductions/</a></li>
+        <li><strong>Direct inquiries:</strong> <a href="https://anthonyveltri.com/contact/">anthonyveltri.com/contact/</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        Developed by <strong>Anthony Veltri</strong> (<a href="https://orcid.org/0009-0009-8697-6103">ORCID 0009-0009-8697-6103</a>).
+        Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> (worksheets, schemas, and documentation) and MIT (validation scripts).
+      </div>
+      <div class="footer-links">
+        <a href="/durable-governance/">Overview</a>
+        <a href="https://anthonyveltri.com/continuity-review-checklist/">Canonical Checklist Page</a>
+        <a href="https://doi.org/10.5281/zenodo.24571958">Zenodo Version DOI</a>
+        <a href="/durable-governance/llms.txt">llms.txt</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
